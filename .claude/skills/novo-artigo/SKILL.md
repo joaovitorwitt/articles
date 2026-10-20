@@ -1,0 +1,24 @@
+---
+name: novo-artigo
+description: Cria a pasta de um novo artigo (_<ano>/<nome_curto>/ com artigo.md do template, imagens/ e revisoes/) e o adiciona ao arquivo da série. Use quando o usuário quiser começar um artigo novo.
+argument-hint: "<título>" <série>
+---
+
+# Novo artigo
+
+Argumentos: **título** e **série** (nome do arquivo em `series/`, sem extensão, ex.: `matematica-basica`). Se faltar algum, pergunte.
+
+## Passos
+
+1. **Série:** confira se `series/<serie>.md` existe. Se não existir, pergunte se deve criar uma série nova antes de seguir.
+2. **Nome curto:** derive do título um nome curto em snake_case, sem acentos, sem artigos ou preposições desnecessários (ex.: "Frações e porcentagem" → `fracoes_porcentagem`). Mostre o nome ao autor e aceite outro se ele preferir.
+3. **Ano:** use o ano atual (`_<AAAA>`). Crie a pasta do ano se não existir.
+4. **Conflito:** se `_<AAAA>/<nome_curto>/` já existir, pare e avise.
+5. **Criar:**
+   - `_<AAAA>/<nome_curto>/artigo.md` a partir de `_templates/artigo.md`, preenchendo `titulo` com o título, `serie` com a série, `ordem` com o próximo número da série e `status: rascunho`. Deixe `descricao`, `tags` e `data` como no template, para o autor preencher.
+   - `_<AAAA>/<nome_curto>/imagens/.gitkeep`
+   - `_<AAAA>/<nome_curto>/revisoes/.gitkeep`
+6. **Série:** em `series/<serie>.md`, adicione uma linha na tabela "Artigos planejados" (ordem, título, pasta, `rascunho`) e uma subseção vazia em "O que cada artigo apresentou" (`### <ordem>. <título> (\`_<AAAA>/<nome_curto>\`), ainda não publicado`). Se o artigo já estava planejado na tabela, atualize a linha em vez de duplicar.
+7. **Resumo:** mostre os caminhos criados e o trecho alterado da série.
+
+Não escreva conteúdo no corpo do artigo além do que o template já traz.
