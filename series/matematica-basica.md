@@ -8,17 +8,18 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 
 | Ordem | Artigo | Pasta | Status |
 |-------|--------|-------|--------|
-| 1 | Axiomas | `_2026/axiomas` | rascunho |
+| 1 | Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética | `_2026/axiomas` | pronto |
 
 Os próximos tópicos ainda não foram definidos.
 
+> **Extensão:** o artigo 1 ficou longo (cerca de 25 minutos de leitura) porque o escopo dele foi fixado no `CLAUDE.md`. Os próximos devem ser mais curtos, um tópico por artigo. *(Origem: axiomas, v2 #7)*
+
 ## O que cada artigo apresentou
 
-### 1. Axiomas (`_2026/axiomas`), ainda não publicado
+### 1. Axiomas (`_2026/axiomas`)
 
-Previsto (confirmar quando o artigo estiver `pronto`):
-
-- **Conceitos:** conjunto numérico; naturais, inteiros, racionais, irracionais e reais; inclusão entre conjuntos; axioma; axiomas da soma (existência e unicidade, comutatividade, associatividade, elemento neutro, oposto); subtração como soma do oposto; axiomas da multiplicação (comutatividade, associatividade, neutro, inverso, distributiva); divisão como produto pelo inverso; igualdades e desigualdades.
-- **Notação:** $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ e o símbolo dos irracionais (a definir); multiplicação com `\cdot` ou `\times`.
-- **Termos:** oposto (aditivo), inverso (multiplicativo), elemento neutro, comutatividade, associatividade.
-- **Convenções em aberto:** ℕ com ou sem zero; conjunto em que os axiomas são enunciados (ver [guia de estilo](../guia-de-estilo.md#a-decidir)).
+- **Conceitos:** conjunto, elemento, conjunto numérico; naturais, inteiros, racionais (incluindo dízimas periódicas), irracionais e reais; reta numérica; inclusão entre conjuntos; axioma, definição e teorema; postulados e noções comuns de Euclides; corpo; axiomas da soma (existência e unicidade, comutatividade, associatividade, elemento neutro, oposto); subtração como soma do oposto; axiomas da multiplicação (existência e unicidade, comutatividade, associatividade, neutro com $1 \neq 0$, inverso para $a \neq 0$, distributividade); divisão como produto pelo inverso; propriedades da igualdade (reflexiva, simétrica, transitiva, operar dos dois lados); axiomas de ordem (tricotomia, transitividade, compatibilidade com a soma e com a multiplicação por positivo); positivo e negativo.
+- **Teoremas provados:** $a \cdot 0 = 0$; por que não se divide por zero; $(-1) \cdot a = -a$; $(-1) \cdot (-1) = 1$; multiplicar uma desigualdade por negativo a inverte; irracionalidade de $\sqrt{2}$ (quadro opcional).
+- **Notação:** $\mathbb{N}$ (com zero), $\mathbb{N}^*$ e o asterisco em geral, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{I}$, $\mathbb{R}$; $\in$, $\subset$, $\cup$; conjunto por propriedade com a barra "tal que"; $a \cdot b$, $a \times b$ e justaposição $3x$; $\frac{1}{a}$ e $a^{-1}$; $<$, $>$, $\leq$, $\geq$.
+- **Termos:** oposto (aditivo), inverso (multiplicativo), elemento neutro, comutatividade, associatividade, distributividade, contraexemplo, sistema posicional e aditivo.
+- **Deixado como desafio ao leitor:** $(-a) \cdot (-b) = a \cdot b$ e $(-a) \cdot b = -(a \cdot b)$.
