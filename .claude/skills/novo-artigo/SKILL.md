@@ -15,7 +15,7 @@ Argumentos: **título** e **série** (nome do arquivo em `series/`, sem extensã
 3. **Ano:** use o ano atual (`_<AAAA>`). Crie a pasta do ano se não existir.
 4. **Conflito:** se `_<AAAA>/<nome_curto>/` já existir, pare e avise.
 5. **Criar:**
-   - `_<AAAA>/<nome_curto>/artigo.md` a partir de `_templates/artigo.md`, preenchendo `titulo` com o título, `serie` com a série, `ordem` com o próximo número da série e `status: rascunho`. Deixe `descricao`, `tags` e `data` como no template, para o autor preencher.
+   - `_<AAAA>/<nome_curto>/artigo.md` a partir de `_templates/artigo.md`, preenchendo `titulo` com o título, `serie` com a série, `ordem` com o próximo número da série e `status: rascunho`. Deixe `descricao`, `tags` e `data` como no template; eles são preenchidos na escrita (skill `escrever-artigo`).
    - `_<AAAA>/<nome_curto>/imagens/.gitkeep`
    - `_<AAAA>/<nome_curto>/revisoes/.gitkeep`
 6. **Série:** em `series/<serie>.md`, adicione uma linha na tabela "Artigos planejados" (ordem, título, pasta, `rascunho`) e uma subseção vazia em "O que cada artigo apresentou" (`### <ordem>. <título> (\`_<AAAA>/<nome_curto>\`), ainda não publicado`). Se o artigo já estava planejado na tabela, atualize a linha em vez de duplicar.

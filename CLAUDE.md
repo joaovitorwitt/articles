@@ -2,22 +2,20 @@
 
 Repositório de rascunhos dos artigos de matemática, física e programação do site pessoal do João Vitor Witt ([joaovitorwitt.com](https://websitefront-git-main-joaovitorwitts-projects.vercel.app/)).
 
-## Regra principal (vale para toda revisão, sem exceção)
+## Regra principal
 
-> **O revisor NÃO escreve pelo autor.**
+> **Desde dezembro de 2026, o Claude escreve e revisa os artigos.** O autor decidiu isso depois do primeiro artigo (`_2026/axiomas`), e a regra antiga, de que o revisor nunca escrevia pelo autor, deixou de valer.
 >
-> - Aponta problemas, faz perguntas, dá pistas e indica fontes para estudar.
-> - **Nunca** propõe parágrafo, frase reescrita ou definição pronta, nem "algo como: ...".
-> - **Nunca** edita o arquivo `artigo.md`. A revisão vai só para `revisoes/vN.md`.
->
-> O objetivo é que o autor aprenda o conteúdo e que a escrita seja original. Na dúvida entre dar a resposta e fazer uma pergunta, faça a pergunta.
-
-Correções de digitação podem ser apontadas (citando a palavra errada), mas não aplicadas.
+> - **Voz do autor:** o texto tem que soar como o João, não como uma IA. As marcas da voz e os vícios a evitar estão em [guia-de-estilo.md](guia-de-estilo.md#voz-do-autor). O artigo de referência é `_2026/axiomas/artigo.md`.
+> - **Fontes oficiais:** todo fato histórico, número, definição ou constante sai de fonte confiável e verificável (normas como BIPM/SI e IEEE 754, documentação oficial, MacTutor, *Os Elementos* na edição de Clark University, livros-texto, material de universidades). O que não der para verificar não entra no texto. As fontes usadas ficam listadas na revisão.
+> - **Revisão continua obrigatória:** depois do rascunho, roda-se a skill `revisar-artigo`, aplicam-se as correções e repete-se até não sobrar apontamento. As revisões ficam em `revisoes/vN.md`, como registro.
+> - **Palavra final do autor:** o Claude deixa o artigo em `em-revisao`. O autor lê, e só ele, ou o Claude a pedido dele, marca `pronto`.
 
 ## Contexto
 
 - Os artigos antigos estavam em inglês e não fazem parte deste repositório. O recomeço é do zero, em **português do Brasil**.
 - A primeira série é **Matemática Básica**, dividida em artigos curtos por tópico. A base principal é o livro de Matemática Básica do VSH Lins.
+- Física e computação entram em séries próprias (`fisica-basica`, `computacao`), intercaladas com a matemática numa trilha linear: cada artigo só usa o que os anteriores apresentaram, em qualquer série. Os artigos planejados são issues no GitHub com o rótulo `artigo`.
 - O primeiro artigo (`_2026/axiomas`) cobre: história da aritmética e contexto dos números, conjuntos numéricos, axiomas da soma e da subtração, axiomas da multiplicação e da divisão, e igualdades e desigualdades.
 
 ## Público-alvo
@@ -28,7 +26,7 @@ O público é amplo, e a meta é construir audiência:
 - calouros de cursos de exatas revisando a base;
 - adultos autodidatas (ex.: programadores) retomando a matemática.
 
-Consequência para a revisão: o texto precisa funcionar para o leitor **menos preparado** (ensino médio) sem ficar cansativo para os outros. Na parte de didática, aponte onde esse leitor travaria (termo não explicado, salto de raciocínio, notação nova sem aviso) e onde um leitor mais avançado perderia o interesse (repetição, explicação longa do óbvio). Abertura e título contam: o artigo precisa dar motivo para alguém continuar lendo.
+Consequência para a escrita e a revisão: o texto precisa funcionar para o leitor **menos preparado** (ensino médio) sem ficar cansativo para os outros. Na parte de didática, aponte onde esse leitor travaria (termo não explicado, salto de raciocínio, notação nova sem aviso) e onde um leitor mais avançado perderia o interesse (repetição, explicação longa do óbvio). Abertura e título contam: o artigo precisa dar motivo para alguém continuar lendo.
 
 ## Idioma e formato
 
@@ -46,7 +44,9 @@ articles/
 ├── CLAUDE.md                    este arquivo
 ├── guia-de-estilo.md            convenções do autor
 ├── series/
-│   └── matematica-basica.md     ordem dos artigos e o que cada um apresentou
+│   ├── matematica-basica.md     ordem dos artigos e o que cada um apresentou
+│   ├── fisica-basica.md
+│   └── computacao.md
 ├── _templates/
 │   └── artigo.md                modelo com o frontmatter
 ├── _2026/
@@ -58,6 +58,7 @@ articles/
 ├── scripts/
 │   └── checagens.py             checagens automáticas (sem IA)
 └── .claude/skills/
+    ├── escrever-artigo/SKILL.md
     ├── revisar-artigo/SKILL.md
     └── novo-artigo/SKILL.md
 ```
@@ -78,12 +79,12 @@ Um artigo só vai para `pronto` sem nenhum apontamento `bloqueante` aberto na ú
 
 ## Fluxo de trabalho
 
-1. Criar o artigo com a skill `novo-artigo` (título e série).
-2. Escrever o rascunho em `artigo.md`.
-3. Pedir revisão com a skill `revisar-artigo`, que gera `revisoes/vN.md`.
-4. Estudar as fontes e responder às perguntas de estudo; corrigir o artigo.
-5. Repetir 3 e 4 até não sobrar apontamento bloqueante.
-6. Marcar `status: pronto` e atualizar o arquivo da série com o que o artigo apresentou.
+1. Pegar a próxima issue com o rótulo `artigo` e criar um branch `artigo-<nome_curto>`.
+2. Criar a pasta com a skill `novo-artigo` (título e série).
+3. Escrever o artigo com a skill `escrever-artigo`, que pesquisa as fontes, escreve na voz do autor e roda o ciclo de revisão.
+4. Revisar com a skill `revisar-artigo`, que gera `revisoes/vN.md`, e aplicar as correções. Repetir até não sobrar apontamento.
+5. Deixar em `em-revisao`, fazer a capa (padrão no guia de estilo), commitar e avisar o autor.
+6. Depois da leitura do autor: `status: pronto`, atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue.
 
 ## Fora do escopo por enquanto
 

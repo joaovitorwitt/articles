@@ -2,7 +2,9 @@
 
 Rascunhos dos artigos de matemática, física e programação do meu site pessoal ([joaovitorwitt.com](https://websitefront-git-main-joaovitorwitts-projects.vercel.app/)), escritos em português do Brasil.
 
-Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em bloco) e passa por revisões no estilo de um orientador revisando um TCC: o revisor aponta problemas, faz perguntas e indica fontes, mas **nunca escreve pelo autor**. As regras completas estão no [CLAUDE.md](CLAUDE.md).
+Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em bloco). Desde o segundo artigo, o Claude escreve na minha voz, com fontes oficiais, e revisa o texto em rodadas até não sobrar apontamento; eu leio e dou a palavra final. As regras completas estão no [CLAUDE.md](CLAUDE.md).
+
+Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/joaovitorwitt/articles/issues?q=label%3Aartigo), numa trilha linear que mistura matemática, física e computação.
 
 ## Organização
 
@@ -11,16 +13,15 @@ Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em 
 - `guia-de-estilo.md`: convenções de termos, notação e escrita.
 - `_templates/artigo.md`: modelo com o frontmatter.
 - `scripts/checagens.py`: checagens automáticas.
-- `.claude/skills/`: as skills `novo-artigo` e `revisar-artigo` do Claude Code.
+- `.claude/skills/`: as skills `novo-artigo`, `escrever-artigo` e `revisar-artigo` do Claude Code.
 
 ## Fluxo
 
-1. **Criar:** `/novo-artigo "Título" matematica-basica` cria a pasta do ano atual a partir do template e adiciona o artigo à série.
-2. **Escrever** o rascunho em `artigo.md`.
-3. **Pedir revisão:** `/revisar-artigo _2026/<nome_curto>/artigo.md` gera `revisoes/vN.md` com apontamentos, perguntas de estudo e checklist.
-4. **Corrigir:** estudar as fontes, responder às perguntas e reescrever com as próprias palavras.
-5. **Nova revisão:** repetir o passo 3. A revisão seguinte confere as pendências da anterior.
-6. **Marcar como pronto:** quando não houver apontamento `bloqueante` aberto, mudar `status` para `pronto` e atualizar o arquivo da série.
+1. **Escolher:** a próxima issue aberta com o rótulo `artigo`.
+2. **Escrever:** `/escrever-artigo <issue>` cria o branch e a pasta (via `novo-artigo`), pesquisa as fontes e escreve o artigo.
+3. **Revisar:** `/revisar-artigo _2026/<nome_curto>/artigo.md` gera `revisoes/vN.md` e aplica as correções, repetindo até zerar os apontamentos.
+4. **Entregar:** capa, commit, push e comentário na issue. O artigo fica em `em-revisao`.
+5. **Publicar:** depois da minha leitura, `status: pronto`, atualização do arquivo da série, merge na `main` e issue fechada.
 
 ## Checagens
 
@@ -28,4 +29,4 @@ Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em 
 python scripts/checagens.py _2026/axiomas/artigo.md
 ```
 
-Verifica frontmatter, tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes e ocorrências de "no qual". Sai com código 1 se encontrar erro.
+Verifica frontmatter, tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes, ocorrências de "no qual" e vícios de escrita de IA listados no guia de estilo. Sai com código 1 se encontrar erro.

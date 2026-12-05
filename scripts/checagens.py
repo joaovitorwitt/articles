@@ -21,6 +21,24 @@ LEMBRETES = [
     "TODO",
 ]
 NO_QUAL = re.compile(r"\b(n[oa]s?)\s+qua(l|is)\b", re.IGNORECASE)
+# Vícios de escrita de IA (ver "Voz do autor" no guia de estilo).
+VICIOS = [
+    "—",
+    "vale ressaltar",
+    "é importante destacar",
+    "é importante notar",
+    "mergulhar",
+    "mergulhe",
+    "jornada",
+    "fascinante",
+    "crucial",
+    "em suma",
+    "no fim das contas",
+    "não é apenas",
+    "não é só",
+    "a mágica acontece",
+    "spoiler",
+]
 IMAGEM_MD = re.compile(r"!\[[^\]]*\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")
 IMAGEM_HTML = re.compile(r"<img[^>]+src=[\"']([^\"']+)[\"']", re.IGNORECASE)
 
@@ -129,6 +147,14 @@ def checar_no_qual(linhas, inicio, avisos):
     return len(ocorrencias)
 
 
+def checar_vicios(linhas, inicio, avisos):
+    for n, linha in enumerate(linhas[inicio:], start=inicio + 1):
+        baixa = linha.lower()
+        for vicio in VICIOS:
+            if vicio in baixa:
+                avisos.append(f'linha {n}: vício de escrita "{vicio}"')
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -151,6 +177,7 @@ def main():
     checar_delimitadores(corpo, inicio, erros)
     checar_imagens(corpo, inicio, caminho.parent, erros)
     total_no_qual = checar_no_qual(corpo, inicio, avisos)
+    checar_vicios(corpo, inicio, avisos)
 
     print(f"Checagens: {caminho}")
     print(f"  erros: {len(erros)} | avisos: {len(avisos)} | \"no qual\": {total_no_qual}")

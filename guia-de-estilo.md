@@ -2,6 +2,36 @@
 
 Convenções de escrita e notação dos artigos. Cresce a cada revisão: quando uma decisão nova é tomada, ela entra aqui com a revisão de origem.
 
+## Voz do autor
+
+Tirada dos artigos antigos do site (cinemática, medição de unidades, leis de Newton, Kardashev) e do artigo de axiomas, que é a referência em português. O objetivo é que o leitor não perceba que o texto foi escrito por uma IA.
+
+**Marcas da voz**
+
+- **Abertura com gancho concreto:** um objeto ou situação do dia a dia (o relógio e o 60 dos sumérios) que leva à pergunta do artigo. Uma epígrafe curta, com autor, é opcional.
+- **Conversa com o leitor:** "você", perguntas retóricas curtas ("E o que isso quer dizer?"), convites ("Então pegue papel e caneta, e vamos lá.").
+- **História antes da teoria:** quem teve a ideia, quando e por quê. Datas incertas são aproximadas (ver Rigor).
+- **Parágrafos curtos,** de 1 a 4 frases. Frases diretas, na ordem direta.
+- **Humor leve e raro,** de preferência entre parênteses ("pelo menos não viva").
+- **Termo novo em negrito** na primeira vez, já com a explicação.
+- **Ganchos internos e fechamento que retoma a abertura** ("Guarde isso, porque vamos provar essa regra mais adiante.").
+- **Estrutura fixa no fim:** Resumo (tabela, quando couber), Exercícios com respostas, Concluindo e "Até a próxima!".
+- **Tamanho:** de 2.000 a 3.500 palavras. O artigo de axiomas (cerca de 5.800 palavras) é a exceção.
+
+**Vícios de IA a evitar**
+
+- Travessão (—) como pausa dramática. Use vírgula, dois-pontos, parênteses ou um ponto final.
+- Fórmulas de efeito: "não é apenas X, é Y", "e é aí que a mágica acontece", "spoiler:".
+- Palavras de enchimento: "vale ressaltar", "é importante destacar", "mergulhar", "jornada", "fascinante", "crucial", "em suma", "no fim das contas".
+- Trincas de adjetivos e listas de três só pelo ritmo.
+- Subtítulo em forma de pergunta em todas as seções. Use pergunta só quando a seção de fato responde a ela.
+- Listas com marcador onde caberia um parágrafo.
+- Conclusão que só repete o texto. O "Concluindo" fecha o raciocínio e aponta o próximo passo.
+
+## Capa
+
+Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos finos (cerca de 4 px numa largura de 1920), fonte serifada (Cambria Math nas fórmulas), muito espaço vazio e nenhum título escrito. O PNG tem 1920x1080 e é gerado a partir de um SVG; os dois ficam em `imagens/capa.svg` e `imagens/capa.png`. Uma única ideia do artigo, desenhada de forma mínima (no de axiomas: os conjuntos aninhados e $2 + 3 = 3 + 2$). *(Origem: axiomas, capa)*
+
 ## Termos
 
 - **Oposto** para o aditivo ($-a$) e **inverso** para o multiplicativo ($\frac{1}{a}$ ou $a^{-1}$). Nunca misturar. *(Origem: axiomas, v1 #17)*

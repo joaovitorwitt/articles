@@ -9,8 +9,10 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | Ordem | Artigo | Pasta | Status |
 |-------|--------|-------|--------|
 | 1 | Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética | `_2026/axiomas` | pronto |
+| 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | | planejado |
+| 3 | Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | | planejado |
 
-Os próximos tópicos ainda não foram definidos.
+A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
 > **Extensão:** o artigo 1 ficou longo (cerca de 25 minutos de leitura) porque o escopo dele foi fixado no `CLAUDE.md`. Os próximos devem ser mais curtos, um tópico por artigo. *(Origem: axiomas, v2 #7)*
 

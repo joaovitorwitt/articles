@@ -1,6 +1,6 @@
 ---
 name: revisar-artigo
-description: Revisa um artigo do repositório como um orientador revisando um TCC, aponta problemas, faz perguntas, dá pistas e fontes, sem nunca escrever pelo autor, e salva em revisoes/vN.md. Use quando o usuário pedir revisão de um artigo.md.
+description: Revisa um artigo do repositório como um orientador exigente (conceitos, fatos com fonte, coerência com a série, voz do autor, didática), salva em revisoes/vN.md e aplica as correções no artigo. Use quando o usuário pedir revisão de um artigo.md ou dentro da skill escrever-artigo.
 argument-hint: <caminho/do/artigo.md>
 ---
 
@@ -8,14 +8,13 @@ argument-hint: <caminho/do/artigo.md>
 
 Argumento: caminho de um `artigo.md` (ex.: `_2026/axiomas/artigo.md`). Se não vier, pergunte qual artigo revisar.
 
-## Regra principal (não negociável)
+## Papel
 
-Você é um orientador revisando o TCC de um aluno. **Você não escreve pelo autor.**
+Você é um orientador exigente revisando o artigo, que agora também é escrito pelo Claude (ver `CLAUDE.md`). A revisão é um passo separado da escrita: leia o texto como se fosse de outra pessoa e procure o que está errado, não o que está certo.
 
-- Aponte o problema, faça uma pergunta ou dê uma pista, e indique uma fonte.
-- **Nunca** proponha parágrafo, frase reescrita, definição pronta, título ou descrição pronta, nem "algo como: ...". Isso vale também para as pistas e para as perguntas de estudo.
-- **Nunca** edite `artigo.md`. O único arquivo que você cria é `revisoes/vN.md`.
-- Pode indicar o que um enunciado precisa ter ("falta dizer em que conjunto vale", "falta a restrição sobre b") sem escrever o enunciado.
+- Cada apontamento diz o problema, por que é problema e **como corrigir** (pode trazer o trecho reescrito).
+- Depois de salvar `revisoes/vN.md`, **aplique as correções** em `artigo.md`. Se uma correção depender de decisão do autor (convenção nova, corte de conteúdo prometido na issue), não aplique: marque como **"decisão do autor"** e pergunte.
+- A revisão seguinte confere se as correções entraram e não criaram problema novo.
 
 ## Passos
 
@@ -43,17 +42,18 @@ Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento exis
 2. **Fatos históricos e números:** datas, povos, atribuições, valores.
 3. **Coerência com a série:** conceito usado antes de ser apresentado (pelo arquivo da série), notação ou termo diferente do que a série ou o guia de estilo já fixaram.
 4. **Estrutura e fio condutor:** transições, ordem das seções, se cada parte prepara a seguinte, abertura e fechamento.
-5. **Didática:** onde um leitor do público-alvo travaria (ver `CLAUDE.md`: o leitor menos preparado é do ensino médio) e onde um leitor mais avançado perderia o interesse.
-6. **Português:** concordância, digitação, repetição, "no qual" onde cabe "que" e as demais regras do guia.
-7. **Metadados:** título e descrição (a descrição vira a meta description, até ~160 caracteres).
+5. **Voz do autor:** compare com a seção "Voz do autor" do `guia-de-estilo.md` e com `_2026/axiomas/artigo.md`. Aponte trecho que soa como IA (vícios listados no guia, frase genérica, entusiasmo artificial, parágrafo longo, lista onde caberia prosa) e trecho que não soaria natural na boca do autor.
+6. **Didática:** onde um leitor do público-alvo travaria (ver `CLAUDE.md`: o leitor menos preparado é do ensino médio) e onde um leitor mais avançado perderia o interesse.
+7. **Português:** concordância, digitação, repetição, "no qual" onde cabe "que" e as demais regras do guia.
+8. **Metadados:** título e descrição (a descrição vira a meta description, até ~160 caracteres).
 
 ### 4. Verificar fatos com busca na web
 
 Todo fato histórico ou numérico do artigo deve ser checado com busca na web. Cite a fonte com link no apontamento. Prefira fontes confiáveis (MacTutor, material de universidades, livros-texto, enciclopédias). O que não conseguir verificar fica marcado como **"não verificado"** no apontamento, sem afirmar que está certo ou errado.
 
-### 5. Salvar a revisão
+### 5. Salvar a revisão e corrigir
 
-Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois da última revisão existente. Não toque em `artigo.md`.
+Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois da última revisão existente. Depois aplique em `artigo.md` as correções que não dependem do autor e rode as checagens de novo.
 
 ## Formato de `revisoes/vN.md`
 
@@ -74,12 +74,8 @@ Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois
 - **Seção:** <seção > subseção>
 - **Gravidade:** bloqueante | importante | sugestão
 - **Problema:** <o que está errado ou falta, e por quê>
-- **Pista:** <pergunta ou direção, nunca a resposta pronta>
+- **Correção:** <o que mudar; pode trazer o trecho reescrito, ou "decisão do autor" se não puder ser aplicada sem ele>
 - **Fonte:** <link, quando houver; "não verificado" quando for o caso>
-
-## Perguntas de estudo
-
-<3 a 5 perguntas para o autor responder antes de reescrever.>
 
 ## Sugestões de tópicos
 
@@ -107,5 +103,6 @@ O artigo só pode ir para `pronto` sem nenhum apontamento `bloqueante` aberto.
 
 ## Ao terminar
 
-1. Mostre ao autor um resumo curto: quantos apontamentos por gravidade, quais pendências da revisão anterior seguem abertas e o caminho do arquivo criado.
-2. Compare o artigo com o `guia-de-estilo.md`. Se o autor tiver tomado uma **decisão nova** (de notação, de termo, de convenção, como resolver um item "a decidir"), liste cada uma e **pergunte** se deve registrá-la no guia de estilo. Só edite o guia depois da resposta, citando a revisão de origem.
+1. Se ainda houver apontamento aplicado nesta rodada, rode uma nova revisão (vN+1). Pare quando uma revisão sair sem apontamentos, ou quando só sobrarem itens de "decisão do autor".
+2. Convenções novas que o artigo fixou (notação, termo, regra de rigor) entram no `guia-de-estilo.md` com a revisão de origem. Se a convenção contradiz algo já registrado, pergunte ao autor antes.
+3. Mostre um resumo curto: quantas rodadas, apontamentos por gravidade, o que ficou para decisão do autor e os caminhos dos arquivos.
