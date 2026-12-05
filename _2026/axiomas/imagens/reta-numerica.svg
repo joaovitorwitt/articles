@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Reta numérica com -2, -1, 0, 1/2, 1, raiz de 2, 2 e pi marcados</title>
+  <rect x="0" y="0" width="640" height="120" fill="#ffffff"/>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d3748"/>
+    </marker>
+  </defs>
+  <!-- escala: x = 220 + 100*n -->
+  <line x1="2" y1="60" x2="638" y2="60" stroke="#2d3748" stroke-width="2" marker-start="url(#seta)" marker-end="url(#seta)"/>
+  <g stroke="#2d3748" stroke-width="2">
+    <line x1="20" y1="52" x2="20" y2="68"/>
+    <line x1="120" y1="52" x2="120" y2="68"/>
+    <line x1="220" y1="52" x2="220" y2="68"/>
+    <line x1="320" y1="52" x2="320" y2="68"/>
+    <line x1="420" y1="52" x2="420" y2="68"/>
+  </g>
+  <g font-size="16" fill="#2d3748" text-anchor="middle">
+    <text x="20" y="92">−2</text>
+    <text x="120" y="92">−1</text>
+    <text x="220" y="92">0</text>
+    <text x="320" y="92">1</text>
+    <text x="420" y="92">2</text>
+  </g>
+  <!-- racionais em azul, irracionais em laranja (acima da reta) -->
+  <circle cx="270" cy="60" r="5" fill="#2b6cb0"/>
+  <text x="270" y="38" font-size="15" fill="#2b6cb0" text-anchor="middle">1/2</text>
+  <circle cx="361.4" cy="60" r="5" fill="#c05621"/>
+  <text x="361.4" y="38" font-size="15" fill="#c05621" text-anchor="middle">√2</text>
+  <circle cx="534.2" cy="60" r="5" fill="#c05621"/>
+  <text x="534.2" y="38" font-size="15" fill="#c05621" text-anchor="middle">π</text>
+</svg>

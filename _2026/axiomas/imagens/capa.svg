@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img">
+  <title>A pergunta 2 + 3 = 3 + 2 dentro dos conjuntos numéricos aninhados</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="70" y="42" width="1780" height="996" rx="60"/>
+    <text x="115" y="558.0" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="50" fill="#fff" stroke="none" text-anchor="middle" >ℝ</text>
+    <rect x="160" y="96" width="1600" height="888" rx="52"/>
+    <text x="205" y="558.0" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="50" fill="#fff" stroke="none" text-anchor="middle" >ℚ</text>
+    <rect x="250" y="150" width="1420" height="780" rx="44"/>
+    <text x="295" y="558.0" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="50" fill="#fff" stroke="none" text-anchor="middle" >ℤ</text>
+    <rect x="340" y="204" width="1240" height="672" rx="36"/>
+    <text x="385" y="558.0" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="50" fill="#fff" stroke="none" text-anchor="middle" >ℕ</text>
+    <text x="1000.0" y="600.0" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="160" fill="#fff" stroke="none" text-anchor="middle" >2 + 3 = 3 + 2</text>
+  </g>
+</svg>
