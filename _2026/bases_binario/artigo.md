@@ -5,7 +5,7 @@ serie: computacao
 ordem: 1
 tags: [computacao, bases-numericas, binario, hexadecimal, python]
 data: "2026-12-05"
-status: em-revisao
+status: pronto
 ---
 
 > "Existem 10 tipos de pessoas: as que entendem binário e as que não entendem."
