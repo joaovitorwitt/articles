@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Divisões sucessivas de 13 por 2: os restos 1, 0, 1 e 1, lidos de baixo para cima, formam 1101</title>
+  <rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c05621"/>
+    </marker>
+  </defs>
+  <g font-size="22" fill="#2d3748" text-anchor="end">
+    <text x="150" y="70">13</text>
+    <text x="150" y="130">6</text>
+    <text x="150" y="190">3</text>
+    <text x="150" y="250">1</text>
+  </g>
+  <g font-size="22" fill="#2d3748">
+    <text x="165" y="70">= 2 · 6 +</text>
+    <text x="165" y="130">= 2 · 3 +</text>
+    <text x="165" y="190">= 2 · 1 +</text>
+    <text x="165" y="250">= 2 · 0 +</text>
+  </g>
+  <g font-size="24" font-weight="bold" fill="#2b6cb0" text-anchor="middle">
+    <text x="290" y="70">1</text>
+    <text x="290" y="130">0</text>
+    <text x="290" y="190">1</text>
+    <text x="290" y="250">1</text>
+  </g>
+  <text x="290" y="30" font-size="15" fill="#2b6cb0" text-anchor="middle">resto</text>
+  <line x1="330" y1="250" x2="330" y2="58" stroke="#c05621" stroke-width="2.5" marker-end="url(#seta)"/>
+  <text x="350" y="150" font-size="16" fill="#c05621">leia de baixo para cima</text>
+  <text x="350" y="205" font-size="26" fill="#2d3748">13 = (1101)<tspan font-size="16" dy="8">2</tspan></text>
+</svg>
