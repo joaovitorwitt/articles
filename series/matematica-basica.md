@@ -10,7 +10,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 |-------|--------|-------|--------|
 | 1 | Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética | `_2026/axiomas` | pronto |
 | 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | `_2026/divisibilidade_primos` | pronto |
-| 3 | Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | | planejado |
+| 3 | Por que um número elevado a zero dá 1? Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | `_2026/potencias_raizes` | pronto |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -34,3 +34,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Notação:** $|b|$ ($\lvert b \rvert$ em tabelas); $a \mid b$ e $a \nmid b$; $\text{mdc}(a, b)$ e $\text{mmc}(a, b)$, em minúsculas; índices $p_1, p_2, \dots, p_k$. Produtos de fatores repetidos ainda escritos por extenso ($2 \cdot 2 \cdot 3$): as potências vêm no artigo seguinte.
 - **Termos:** quociente, resto, divisor, múltiplo, primo, composto, primos entre si, crivo, fração irredutível, índice, teorema das parcelas.
 - **Gancho deixado para depois:** a divisão euclidiana volta em bases numéricas (#3); as frações irredutíveis voltam no ponto flutuante (#5).
+
+### 3. Por que um número elevado a zero dá 1? Potências e raízes (`_2026/potencias_raizes`)
+
+- **Conceitos:** potência de expoente natural, definida por recorrência; base, expoente e potência; princípio da indução (informal, pela "escada" e pelos "dominós"); $a^0 = 1$ e $a^{-n} = \frac{1}{a^n}$ como definições que preservam as propriedades; $0^0$ como caso sem consenso; raiz $n$-ésima, com índice e radicando; módulo, definido por casos (o mesmo valor absoluto do artigo 2); expoente fracionário $a^{\frac{m}{n}}$ para $a > 0$; simplificação de raízes pela fatoração em primos; racionalização simples; soma $1 + 2 + \dots + 2^{n-1} = 2^n - 1$ (tabuleiro de xadrez).
+- **Teoremas provados:** $a^m \cdot a^n = a^{m+n}$, $(a^m)^n = a^{m \cdot n}$, $(a \cdot b)^n = a^n \cdot b^n$ e o quociente de mesma base; $\sqrt{a^2} = |a|$; $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$ para $a, b \geq 0$; um quadrado nunca é negativo; um produto de reais só dá zero se um dos fatores for zero.
+- **Aceito sem prova:** a existência da raiz $n$-ésima de um real positivo.
+- **Notação:** $a^n$, $a^0$, $a^{-n}$, $a^{\frac{m}{n}}$; $\sqrt{a}$ (sempre não negativa) e $\sqrt[n]{a}$; $-a^n = -(a^n)$, com base negativa entre parênteses; $|a|$.
+- **Termos:** base, expoente, potência, definição por recorrência, princípio da indução, forma indeterminada, raiz quadrada, índice, radicando, módulo, racionalização.
+- **Erros clássicos mostrados:** $-2^2$ contra $(-2)^2$; $(a + b)^2 \neq a^2 + b^2$; $\sqrt{a + b} \neq \sqrt{a} + \sqrt{b}$; $\sqrt{x^2} = x$.
+- **Deixado como desafio ao leitor:** as propriedades com expoentes inteiros quaisquer.
+- **Gancho deixado para depois:** as potências da base voltam em bases numéricas (#3), e as potências de 10 voltam na notação científica (#4).
