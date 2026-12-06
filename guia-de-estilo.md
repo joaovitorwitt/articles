@@ -43,6 +43,10 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - **ℕ inclui o zero:** $\mathbb{N} = \{0, 1, 2, \dots\}$. Sem o zero, $\mathbb{N}^*$; o asterisco tira o zero de qualquer conjunto. *(Origem: axiomas, v1 #7)*
 - Irracionais: $\mathbb{I}$. *(Origem: axiomas, v2 #3)*
 - Fórmulas sempre em LaTeX: `$...$` inline e `$$...$$` em bloco, inclusive em exemplos numéricos simples.
+- Divisibilidade: $a \mid b$ ("$a$ divide $b$") e $a \nmid b$ ("não divide"), com o aviso de que $a \mid b$ é uma afirmação e $\frac{a}{b}$ é um número. *(Origem: divisibilidade_primos, v2)*
+- $\text{mdc}(a, b)$ e $\text{mmc}(a, b)$ sempre em minúsculas, também em títulos e na descrição. *(Origem: divisibilidade_primos, v1 #12)*
+- Valor absoluto: $|b|$. Dentro de tabela Markdown, $\lvert b \rvert$, porque a barra reta quebra a tabela. *(Origem: divisibilidade_primos, v2)*
+- Índices ($p_1, p_2, \dots, p_k$) avisados na primeira vez que aparecem. *(Origem: divisibilidade_primos, v1 #5)*
 
 ## Apresentação de axiomas e propriedades
 
