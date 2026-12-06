@@ -9,7 +9,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | Ordem | Artigo | Pasta | Status |
 |-------|--------|-------|--------|
 | 1 | Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética | `_2026/axiomas` | pronto |
-| 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | `_2026/divisibilidade_primos` | rascunho |
+| 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | `_2026/divisibilidade_primos` | pronto |
 | 3 | Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | | planejado |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
@@ -26,4 +26,11 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** oposto (aditivo), inverso (multiplicativo), elemento neutro, comutatividade, associatividade, distributividade, contraexemplo, sistema posicional e aditivo.
 - **Deixado como desafio ao leitor:** $(-a) \cdot (-b) = a \cdot b$ e $(-a) \cdot b = -(a \cdot b)$.
 
-### 2. Divisibilidade e números primos (`_2026/divisibilidade_primos`), ainda não publicado
+### 2. Os átomos da aritmética: divisibilidade e números primos (`_2026/divisibilidade_primos`)
+
+- **Conceitos:** divisão euclidiana (quociente e resto, com $0 \leq r < |b|$, inclusive para negativos); valor absoluto; divisor e múltiplo; pares e ímpares; critérios de divisibilidade por 2, 3, 5, 9 e 10; número primo e composto (0 e 1 não são nem um nem outro); crivo de Eratóstenes; infinitude dos primos; decomposição em fatores primos; máximo divisor comum, primos entre si, algoritmo de Euclides; mínimo múltiplo comum; fração irredutível.
+- **Teoremas provados:** teorema das parcelas (se $d \mid a$ e $d \mid b$, então $d \mid (a \pm b)$); critérios por 2, 5 e 10 (último algarismo) e por 3 e 9 (soma dos algarismos, pelo sistema posicional); o crivo até 100 pode parar no 7; todo número maior que 1 tem divisor primo; existem primos fora de qualquer lista finita (*Elementos* IX.20); existência da decomposição em primos; $\text{mdc}(a, b) = \text{mdc}(b, r)$, que justifica o algoritmo de Euclides.
+- **Enunciados sem prova completa:** a divisão euclidiana (ideia pela reta numérica); unicidade da decomposição (Teorema Fundamental da Aritmética), explicada a partir de *Elementos* VII.30 (primo que divide um produto divide um dos fatores); $\text{mdc}(a, b) \cdot \text{mmc}(a, b) = a \cdot b$, justificada pela fatoração.
+- **Notação:** $|b|$ ($\lvert b \rvert$ em tabelas); $a \mid b$ e $a \nmid b$; $\text{mdc}(a, b)$ e $\text{mmc}(a, b)$, em minúsculas; índices $p_1, p_2, \dots, p_k$. Produtos de fatores repetidos ainda escritos por extenso ($2 \cdot 2 \cdot 3$): as potências vêm no artigo seguinte.
+- **Termos:** quociente, resto, divisor, múltiplo, primo, composto, primos entre si, crivo, fração irredutível, índice, teorema das parcelas.
+- **Gancho deixado para depois:** a divisão euclidiana volta em bases numéricas (#3); as frações irredutíveis voltam no ponto flutuante (#5).

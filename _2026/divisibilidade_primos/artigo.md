@@ -5,7 +5,7 @@ serie: matematica-basica
 ordem: 2
 tags: [matematica, matematica-basica, divisibilidade, numeros-primos, mdc, mmc]
 data: "2026-12-05"
-status: em-revisao
+status: pronto
 ---
 
 Repare no cadeado ao lado do endereço do site, no seu navegador. Ele avisa que a conexão está protegida, e parte dessa proteção se apoia num fato que cabe numa frase: multiplicar dois números primos é fácil, mas, quando eles são enormes, descobrir quais eram os dois olhando só para o resultado é extremamente difícil.
