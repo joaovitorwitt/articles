@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Gráfico de barras de 2 elevado a n, para n de 0 a 10: os valores dobram a cada passo, de 1 até 1024</title>
+  <rect x="0" y="0" width="640" height="360" fill="#ffffff"/>
+  <line x1="60" y1="235.0" x2="620" y2="235.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="52" y="240.0" font-size="13" fill="#2d3748" text-anchor="end">256</text>
+  <line x1="60" y1="170.0" x2="620" y2="170.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="52" y="175.0" font-size="13" fill="#2d3748" text-anchor="end">512</text>
+  <line x1="60" y1="105.0" x2="620" y2="105.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="52" y="110.0" font-size="13" fill="#2d3748" text-anchor="end">768</text>
+  <line x1="60" y1="40.0" x2="620" y2="40.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="52" y="45.0" font-size="13" fill="#2d3748" text-anchor="end">1024</text>
+  <text x="52" y="305" font-size="13" fill="#2d3748" text-anchor="end">0</text>
+  <path d="M74.0,300 L74.0,299.0 Q74.0,298.0 75.0,298.0 L105.0,298.0 Q106.0,298.0 106.0,299.0 L106.0,300 Z" fill="#2b6cb0"/>
+  <text x="90" y="322" font-size="14" fill="#2d3748" text-anchor="middle">0</text>
+  <text x="90" y="290.0" font-size="13" fill="#2d3748" text-anchor="middle">1</text>
+  <path d="M122.0,300 L122.0,299.0 Q122.0,298.0 123.0,298.0 L153.0,298.0 Q154.0,298.0 154.0,299.0 L154.0,300 Z" fill="#2b6cb0"/>
+  <text x="138" y="322" font-size="14" fill="#2d3748" text-anchor="middle">1</text>
+  <path d="M170.0,300 L170.0,299.0 Q170.0,298.0 171.0,298.0 L201.0,298.0 Q202.0,298.0 202.0,299.0 L202.0,300 Z" fill="#2b6cb0"/>
+  <text x="186" y="322" font-size="14" fill="#2d3748" text-anchor="middle">2</text>
+  <path d="M218.0,300 L218.0,299.0 Q218.0,298.0 219.0,298.0 L249.0,298.0 Q250.0,298.0 250.0,299.0 L250.0,300 Z" fill="#2b6cb0"/>
+  <text x="234" y="322" font-size="14" fill="#2d3748" text-anchor="middle">3</text>
+  <path d="M266.0,300 L266.0,298.0 Q266.0,295.9 268.0,295.9 L296.0,295.9 Q298.0,295.9 298.0,298.0 L298.0,300 Z" fill="#2b6cb0"/>
+  <text x="282" y="322" font-size="14" fill="#2d3748" text-anchor="middle">4</text>
+  <path d="M314.0,300 L314.0,295.9 Q314.0,291.9 318.0,291.9 L342.0,291.9 Q346.0,291.9 346.0,295.9 L346.0,300 Z" fill="#2b6cb0"/>
+  <text x="330" y="322" font-size="14" fill="#2d3748" text-anchor="middle">5</text>
+  <text x="330" y="283.9" font-size="13" fill="#2d3748" text-anchor="middle">32</text>
+  <path d="M362.0,300 L362.0,287.8 Q362.0,283.8 366.0,283.8 L390.0,283.8 Q394.0,283.8 394.0,287.8 L394.0,300 Z" fill="#2b6cb0"/>
+  <text x="378" y="322" font-size="14" fill="#2d3748" text-anchor="middle">6</text>
+  <path d="M410.0,300 L410.0,271.5 Q410.0,267.5 414.0,267.5 L438.0,267.5 Q442.0,267.5 442.0,271.5 L442.0,300 Z" fill="#2b6cb0"/>
+  <text x="426" y="322" font-size="14" fill="#2d3748" text-anchor="middle">7</text>
+  <path d="M458.0,300 L458.0,239.0 Q458.0,235.0 462.0,235.0 L486.0,235.0 Q490.0,235.0 490.0,239.0 L490.0,300 Z" fill="#2b6cb0"/>
+  <text x="474" y="322" font-size="14" fill="#2d3748" text-anchor="middle">8</text>
+  <text x="474" y="227.0" font-size="13" fill="#2d3748" text-anchor="middle">256</text>
+  <path d="M506.0,300 L506.0,174.0 Q506.0,170.0 510.0,170.0 L534.0,170.0 Q538.0,170.0 538.0,174.0 L538.0,300 Z" fill="#2b6cb0"/>
+  <text x="522" y="322" font-size="14" fill="#2d3748" text-anchor="middle">9</text>
+  <text x="522" y="162.0" font-size="13" fill="#2d3748" text-anchor="middle">512</text>
+  <path d="M554.0,300 L554.0,44.0 Q554.0,40.0 558.0,40.0 L582.0,40.0 Q586.0,40.0 586.0,44.0 L586.0,300 Z" fill="#2b6cb0"/>
+  <text x="570" y="322" font-size="14" fill="#2d3748" text-anchor="middle">10</text>
+  <text x="570" y="32.0" font-size="13" fill="#2d3748" text-anchor="middle">1024</text>
+  <line x1="60" y1="300" x2="620" y2="300" stroke="#2d3748" stroke-width="2"/>
+  <text x="340.0" y="348" font-size="14" fill="#2d3748" text-anchor="middle">expoente n</text>
+  <text x="52" y="24" font-size="14" fill="#2d3748" text-anchor="end">2ⁿ</text>
+</svg>

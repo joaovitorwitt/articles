@@ -35,6 +35,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 ## Termos
 
 - **Oposto** para o aditivo ($-a$) e **inverso** para o multiplicativo ($\frac{1}{a}$ ou $a^{-1}$). Nunca misturar. *(Origem: axiomas, v1 #17)*
+- Em $a^n$, **base** e **expoente** são os dois números e **potência** é o resultado. Na raiz $\sqrt[n]{a}$, **índice** e **radicando**. *(Origem: potencias_raizes, v4)*
 
 ## Notação
 
@@ -46,6 +47,8 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - Divisibilidade: $a \mid b$ ("$a$ divide $b$") e $a \nmid b$ ("não divide"), com o aviso de que $a \mid b$ é uma afirmação e $\frac{a}{b}$ é um número. *(Origem: divisibilidade_primos, v2)*
 - $\text{mdc}(a, b)$ e $\text{mmc}(a, b)$ sempre em minúsculas, também em títulos e na descrição. *(Origem: divisibilidade_primos, v1 #12)*
 - Valor absoluto: $|b|$. Dentro de tabela Markdown, $\lvert b \rvert$, porque a barra reta quebra a tabela. *(Origem: divisibilidade_primos, v2)*
+- $\sqrt{a}$ é sempre o valor **não negativo**. As duas soluções de $x^2 = 9$ se escrevem $x = \sqrt{9}$ ou $x = -\sqrt{9}$, nunca $\sqrt{9} = \pm 3$. O índice $2$ não se escreve. *(Origem: potencias_raizes, v4)*
+- $-a^n$ quer dizer $-(a^n)$. Base negativa sempre entre parênteses: $(-2)^2$. *(Origem: potencias_raizes, v4)*
 - Índices ($p_1, p_2, \dots, p_k$) avisados na primeira vez que aparecem. *(Origem: divisibilidade_primos, v1 #5)*
 
 ## Apresentação de axiomas e propriedades
@@ -64,6 +67,8 @@ Cada axioma segue o padrão: *(Origem: axiomas, v1 #14, #21)*
 - Os axiomas de corpo e de ordem são enunciados em $\mathbb{R}$. Os conjuntos menores aparecem nos contraexemplos. *(Origem: axiomas, v1 #13)*
 - A relação $<$ é primitiva, governada pelos axiomas de ordem; a reta numérica é só a imagem. *(Origem: axiomas, v2 #5)*
 - Datas históricas incertas: usar uma aproximação que valha para todas as fontes ("há uns 3.600 anos") em vez de uma data precisa. *(Origem: axiomas, v2 #8)*
+- A série não fixa um valor para $0^0$. Quando ele aparecer, o artigo diz qual convenção está usando. *(Origem: potencias_raizes, v4)*
+- Expoente fracionário $a^{\frac{m}{n}}$ só com base $a > 0$. *(Origem: potencias_raizes, v4)*
 
 ## Português
 
