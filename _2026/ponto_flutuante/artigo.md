@@ -5,7 +5,7 @@ serie: computacao
 ordem: 2
 tags: [computacao, ponto-flutuante, ieee-754, binario, python]
 data: "2026-12-05"
-status: em-revisao
+status: pronto
 ---
 
 Abra o Python e digite uma conta que qualquer criança do fundamental resolve:
