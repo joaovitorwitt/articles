@@ -9,7 +9,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | Ordem | Artigo | Pasta | Status |
 |-------|--------|-------|--------|
 | 1 | Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética | `_2026/axiomas` | pronto |
-| 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | | planejado |
+| 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | `_2026/divisibilidade_primos` | rascunho |
 | 3 | Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | | planejado |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
@@ -25,3 +25,5 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Notação:** $\mathbb{N}$ (com zero), $\mathbb{N}^*$ e o asterisco em geral, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{I}$, $\mathbb{R}$; $\in$, $\subset$, $\cup$; conjunto por propriedade com a barra "tal que"; $a \cdot b$, $a \times b$ e justaposição $3x$; $\frac{1}{a}$ e $a^{-1}$; $<$, $>$, $\leq$, $\geq$.
 - **Termos:** oposto (aditivo), inverso (multiplicativo), elemento neutro, comutatividade, associatividade, distributividade, contraexemplo, sistema posicional e aditivo.
 - **Deixado como desafio ao leitor:** $(-a) \cdot (-b) = a \cdot b$ e $(-a) \cdot b = -(a \cdot b)$.
+
+### 2. Divisibilidade e números primos (`_2026/divisibilidade_primos`), ainda não publicado

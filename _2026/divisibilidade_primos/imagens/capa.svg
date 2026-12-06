@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img">
+  <title>Crivo de Eratóstenes de 1 a 100: primos como anéis, os outros como pontos</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="582" cy="162" r="4" fill="#fff" stroke="none"/>
+    <circle cx="666" cy="162" r="26"/>
+    <circle cx="750" cy="162" r="26"/>
+    <circle cx="834" cy="162" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="162" r="26"/>
+    <circle cx="1002" cy="162" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="162" r="26"/>
+    <circle cx="1170" cy="162" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="162" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1338" cy="162" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="246" r="26"/>
+    <circle cx="666" cy="246" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="246" r="26"/>
+    <circle cx="834" cy="246" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="246" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="246" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="246" r="26"/>
+    <circle cx="1170" cy="246" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="246" r="26"/>
+    <circle cx="1338" cy="246" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="666" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="330" r="26"/>
+    <circle cx="834" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1170" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="330" r="26"/>
+    <circle cx="1338" cy="330" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="414" r="26"/>
+    <circle cx="666" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="834" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="414" r="26"/>
+    <circle cx="1170" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1338" cy="414" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="498" r="26"/>
+    <circle cx="666" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="498" r="26"/>
+    <circle cx="834" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="498" r="26"/>
+    <circle cx="1170" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1338" cy="498" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="666" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="582" r="26"/>
+    <circle cx="834" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1170" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="582" r="26"/>
+    <circle cx="1338" cy="582" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="666" r="26"/>
+    <circle cx="666" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="834" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="666" r="26"/>
+    <circle cx="1170" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1338" cy="666" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="750" r="26"/>
+    <circle cx="666" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="750" r="26"/>
+    <circle cx="834" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1170" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="750" r="26"/>
+    <circle cx="1338" cy="750" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="666" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="834" r="26"/>
+    <circle cx="834" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1170" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="834" r="26"/>
+    <circle cx="1338" cy="834" r="4" fill="#fff" stroke="none"/>
+    <circle cx="582" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="666" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="750" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="834" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="918" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1002" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1086" cy="918" r="26"/>
+    <circle cx="1170" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1254" cy="918" r="4" fill="#fff" stroke="none"/>
+    <circle cx="1338" cy="918" r="4" fill="#fff" stroke="none"/>
+  </g>
+</svg>
