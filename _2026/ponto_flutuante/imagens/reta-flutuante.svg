@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 150" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Números representáveis num formato com 3 bits de mantissa, entre 1/2 e 8: os pontos ficam mais espaçados longe do zero</title>
+  <rect width="820" height="150" fill="#ffffff"/>
+  <defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d3748"/></marker></defs>
+  <line x1="30" y1="75" x2="800" y2="75" stroke="#2d3748" stroke-width="2" marker-end="url(#seta)"/>
+  <line x1="40.0" y1="67" x2="40.0" y2="83" stroke="#2d3748" stroke-width="2"/>
+  <text x="40.0" y="105" font-size="16" fill="#2d3748" text-anchor="middle">0</text>
+  <line x1="130.0" y1="67" x2="130.0" y2="83" stroke="#2d3748" stroke-width="2"/>
+  <text x="130.0" y="105" font-size="16" fill="#2d3748" text-anchor="middle">1</text>
+  <line x1="220.0" y1="67" x2="220.0" y2="83" stroke="#2d3748" stroke-width="2"/>
+  <text x="220.0" y="105" font-size="16" fill="#2d3748" text-anchor="middle">2</text>
+  <line x1="400.0" y1="67" x2="400.0" y2="83" stroke="#2d3748" stroke-width="2"/>
+  <text x="400.0" y="105" font-size="16" fill="#2d3748" text-anchor="middle">4</text>
+  <line x1="760.0" y1="67" x2="760.0" y2="83" stroke="#2d3748" stroke-width="2"/>
+  <text x="760.0" y="105" font-size="16" fill="#2d3748" text-anchor="middle">8</text>
+  <circle cx="85.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="90.62" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="96.25" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="101.88" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="107.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="113.12" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="118.75" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="124.38" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="130.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="141.25" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="152.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="163.75" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="175.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="186.25" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="197.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="208.75" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="220.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="242.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="265.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="287.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="310.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="332.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="355.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="377.50" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="400.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="445.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="490.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="535.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="580.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="625.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="670.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="715.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <circle cx="760.00" cy="75" r="3.5" fill="#2b6cb0"/>
+  <text x="175.0" y="45" font-size="15" fill="#c05621" text-anchor="middle">passo 1/8</text>
+  <path d="M133.0,55 L133.0,50 L217.0,50 L217.0,55" fill="none" stroke="#c05621" stroke-width="1.5"/>
+  <text x="310.0" y="45" font-size="15" fill="#c05621" text-anchor="middle">passo 1/4</text>
+  <path d="M223.0,55 L223.0,50 L397.0,50 L397.0,55" fill="none" stroke="#c05621" stroke-width="1.5"/>
+  <text x="580.0" y="45" font-size="15" fill="#c05621" text-anchor="middle">passo 1/2</text>
+  <path d="M403.0,55 L403.0,50 L757.0,50 L757.0,55" fill="none" stroke="#c05621" stroke-width="1.5"/>
+  <text x="410" y="135" font-size="14" fill="#718096" text-anchor="middle">entre duas potências de 2 seguidas cabem sempre 8 pontos, igualmente espaçados</text>
+</svg>
