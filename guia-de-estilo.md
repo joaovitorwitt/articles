@@ -15,6 +15,7 @@ Tirada dos artigos antigos do site (cinemática, medição de unidades, leis de 
 - **Humor leve e raro,** de preferência entre parênteses ("pelo menos não viva").
 - **Termo novo em negrito** na primeira vez, já com a explicação.
 - **Ganchos internos e fechamento que retoma a abertura** ("Guarde isso, porque vamos provar essa regra mais adiante.").
+- **Quadros "Para programadores":** citação em bloco com título em negrito, para o que interessa ao leitor programador e o resto do público pode pular. *(Origem: notacao_cientifica_si, v4)*
 - **Estrutura fixa no fim:** Resumo (tabela, quando couber), Exercícios com respostas, Concluindo e "Até a próxima!".
 - **Tamanho:** de 2.000 a 3.500 palavras. O artigo de axiomas (cerca de 5.800 palavras) é a exceção.
 
@@ -36,6 +37,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 
 - **Oposto** para o aditivo ($-a$) e **inverso** para o multiplicativo ($\frac{1}{a}$ ou $a^{-1}$). Nunca misturar. *(Origem: axiomas, v1 #17)*
 - Em $a^n$, **base** e **expoente** são os dois números e **potência** é o resultado. Na raiz $\sqrt[n]{a}$, **índice** e **radicando**. *(Origem: potencias_raizes, v4)*
+- Em notação científica, $a$ é o **coeficiente**, e não "mantissa", que fica para o ponto flutuante. *(Origem: notacao_cientifica_si, v4)*
 
 ## Notação
 
@@ -50,6 +52,17 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - $\sqrt{a}$ é sempre o valor **não negativo**. As duas soluções de $x^2 = 9$ se escrevem $x = \sqrt{9}$ ou $x = -\sqrt{9}$, nunca $\sqrt{9} = \pm 3$. O índice $2$ não se escreve. *(Origem: potencias_raizes, v4)*
 - $-a^n$ quer dizer $-(a^n)$. Base negativa sempre entre parênteses: $(-2)^2$. *(Origem: potencias_raizes, v4)*
 - Índices ($p_1, p_2, \dots, p_k$) avisados na primeira vez que aparecem. *(Origem: divisibilidade_primos, v1 #5)*
+- Notação científica: $a \times 10^n$, com `\times` e $1 \leq |a| < 10$. *(Origem: notacao_cientifica_si, v4)*
+
+## Números e unidades
+
+Regras do SI na versão brasileira oficial, o Quadro Geral de Unidades de Medida (Portaria Inmetro n.º 615/2023). *(Origem: notacao_cientifica_si, v4)*
+
+- **Separador decimal:** vírgula, escrita `{,}` dentro do LaTeX ($1{,}52$).
+- **Agrupamento de algarismos:** grupos de três com espaço fino, `\,`, a partir de cinco algarismos ($10\,000$, $299\,792\,458$, $0{,}000\,52$). Números de quatro algarismos ficam juntos ($1000$, $3600$). Anos e datas nunca se agrupam.
+- **Número e unidade:** espaço entre os dois, escrito `\ ` em LaTeX, e o símbolo em fonte reta com `\text{}`: `$5\ \text{kg}$`, `$3 \times 10^8\ \text{m/s}$`. Símbolo sem plural e sem ponto.
+- **Grafia dos múltiplos e submúltiplos:** as formas consagradas no Brasil, quilômetro, hectômetro, decâmetro, decímetro, centímetro e milímetro, além de quilograma e do prefixo "quilo". As demais seguem a regra do SI, sem acento: megametro, micrometro, nanometro, femtometro, yottametro.
+- **Nome de unidade em minúscula e sem acento,** mesmo quando vem de nome de pessoa: ampere, newton, kelvin. O símbolo, nesse caso, é maiúsculo ($\text{A}$, $\text{N}$, $\text{K}$).
 
 ## Apresentação de axiomas e propriedades
 
@@ -69,6 +82,7 @@ Cada axioma segue o padrão: *(Origem: axiomas, v1 #14, #21)*
 - Datas históricas incertas: usar uma aproximação que valha para todas as fontes ("há uns 3.600 anos") em vez de uma data precisa. *(Origem: axiomas, v2 #8)*
 - A série não fixa um valor para $0^0$. Quando ele aparecer, o artigo diz qual convenção está usando. *(Origem: potencias_raizes, v4)*
 - Expoente fracionário $a^{\frac{m}{n}}$ só com base $a > 0$. *(Origem: potencias_raizes, v4)*
+- **Ordem de grandeza:** a regra é a do $\sqrt{10} \approx 3{,}16$. Com $a \times 10^n$ em notação científica, a ordem é $10^n$ se $a < 3{,}16$ e $10^{n+1}$ se $a \geq 3{,}16$. *(Origem: notacao_cientifica_si, v4)*
 
 ## Português
 
@@ -78,3 +92,4 @@ Cada axioma segue o padrão: *(Origem: axiomas, v1 #14, #21)*
 
 - [x] **ℕ inclui o zero?** Sim (ver Notação). Conferir se o livro do VSH Lins adota a mesma convenção. *(v1 #7)*
 - [x] **Em qual conjunto os axiomas são enunciados?** Em $\mathbb{R}$ (ver Rigor). *(v1 #13)*
+- [ ] **"Milisegundo" ou "milissegundo"?** A Portaria Inmetro 615/2023 manda não dobrar o s (milisegundo, nanosegundo), contra o Acordo Ortográfico. O artigo de notação científica evitou essas palavras. *(notacao_cientifica_si, v4 #5)*

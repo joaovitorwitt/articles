@@ -5,7 +5,7 @@ serie: fisica-basica
 ordem: 1
 tags: [fisica, fisica-basica, notacao-cientifica, ordem-de-grandeza, unidades, si]
 data: "2026-12-05"
-status: em-revisao
+status: pronto
 ---
 
 Há mais de 2.200 anos, um matemático de Siracusa resolveu contar quantos grãos de areia caberiam no universo.
