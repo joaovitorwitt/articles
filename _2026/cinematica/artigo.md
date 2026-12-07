@@ -1,6 +1,6 @@
 ---
 titulo: "Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão"
-descricao: "Do martelo e da pena na Lua às equações do movimento: posição, deslocamento, velocidade, aceleração e queda livre, com Galileu e Oresme."
+descricao: "Da queda do martelo e da pena na Lua até as equações do movimento: posição, deslocamento, velocidade, aceleração e queda livre, com Galileu e Oresme."
 serie: fisica-basica
 ordem: 2
 tags: [fisica, fisica-basica, cinematica, movimento, velocidade, aceleracao, queda-livre]
