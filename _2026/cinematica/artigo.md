@@ -5,7 +5,7 @@ serie: fisica-basica
 ordem: 2
 tags: [fisica, fisica-basica, cinematica, movimento, velocidade, aceleracao, queda-livre]
 data: "2026-12-06"
-status: em-revisao
+status: pronto
 ---
 
 Em 2 de agosto de 1971, no fim da última caminhada da missão Apollo 15, o astronauta David Scott parou na frente da câmera de TV com um martelo de geólogo numa mão e uma pena de falcão na outra. Soltou os dois ao mesmo tempo.
