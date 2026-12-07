@@ -9,6 +9,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | Ordem | Artigo | Pasta | Status |
 |-------|--------|-------|--------|
 | 1 | Quantos grãos de areia cabem no universo? Notação científica e o SI ([#4](https://github.com/joaovitorwitt/articles/issues/4)) | `_2026/notacao_cientifica_si` | pronto |
+| 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` | pronto |
 
 ## O que cada artigo apresentou
 
@@ -20,3 +21,14 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Valores que o artigo fixou:** $c = 299\,792\,458\ \text{m/s}$ (exato), $1\ \text{ua} = 149\,597\,870\,700\ \text{m}$, $1\ \text{h} = 3600\ \text{s}$, $1\ \text{d} = 86\,400\ \text{s}$; a tabela das 7 constantes definidoras.
 - **Só citado, sem explicar:** hertz, joule, coulomb, lúmen e watt (aparecem na tabela das constantes, com aviso de que vêm nos próximos artigos).
 - **Gancho deixado para depois:** o ponto flutuante (#5) é notação científica em base 2, e $0{,}1 + 0{,}2$ pode não dar $0{,}3$; a teoria de erros e a análise dimensional ficaram para artigos próprios.
+
+### 2. Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão (`_2026/cinematica`)
+
+- **Conceitos:** cinemática; referencial (origem e sentido positivo numa reta); posição; deslocamento ($\Delta$ como final menos inicial) e distância percorrida; velocidade média e rapidez média; velocidade instantânea (intervalo cada vez menor, sem limite formal); plano cartesiano com o par $(t, x)$; gráfico posição × tempo; movimento uniforme, $x = x_0 + vt$; inclinação de uma reta e reta tangente (só a ideia); aceleração média e instantânea, em $\text{m/s}^2$; sinal da aceleração (mesmo sinal de $v$, ganha rapidez; oposto, perde); movimento uniformemente variado; área sob o gráfico velocidade × tempo como deslocamento; queda livre com $a = -g$ e eixo $y$ para cima.
+- **Resultados deduzidos:** $v = v_0 + at$; $\Delta x = \frac{v_0 + v}{2} \cdot t$ (teorema de Merton, pela compensação dos triângulos); $x = x_0 + v_0 t + \frac{1}{2}at^2$; $v^2 = v_0^2 + 2a\,\Delta x$ (equação de Torricelli), com $(v + v_0)(v - v_0) = v^2 - v_0^2$ pela distributividade; a partir do repouso, distâncias em tempos iguais como os ímpares $1, 3, 5, 7$; dobrar a velocidade quadruplica a distância de frenagem.
+- **História:** Aristóteles (o mais pesado cai mais rápido); Galileu e os *Discorsi* (1638): as pedras amarradas, a queda igual no vácuo, o plano inclinado com a água pesada, os números ímpares; Oresme (século XIV) e os gráficos; o Merton College; a bomba de vácuo de Guericke (por volta de 1650), depois da morte de Galileu (1642); o martelo e a pena da Apollo 15 (2 ago. 1971); o recorde de Bolt (9,58 s, 2009).
+- **Notação:** $x$ (não $s$, com aviso), $y$ na vertical; $\Delta x$, $\Delta t$, $\Delta v$; $v_m$ e $a_m$ para médias, $v$ e $a$ para instantâneas; $x_0$ e $v_0$ em $t = 0$; justaposição $vt$ avisada; $\Rightarrow$ como "então".
+- **Termos:** referencial, posição, deslocamento, distância percorrida, velocidade média, rapidez, rapidez média, velocidade instantânea, inclinação, reta tangente, movimento uniforme, aceleração média e instantânea, movimento uniformemente variado, teorema de Merton, equação de Torricelli, queda livre, aceleração da gravidade.
+- **Valores que o artigo fixou:** $g \approx 9{,}8\ \text{m/s}^2$ (padrão convencional $9{,}806\,65\ \text{m/s}^2$; vestibulares usam $10$); $g_{\text{Lua}} \approx 1{,}62\ \text{m/s}^2$.
+- **Python:** simulação da queda em passos `dt` (método de Euler, sem o nome), comparada com a fórmula.
+- **Fora do escopo, deixado para depois:** limite e derivada, vetores e movimento em duas dimensões, resistência do ar, a causa da aceleração (gancho para as leis de Newton).

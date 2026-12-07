@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Cambria, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Gráfico velocidade por tempo com aceleração constante: o trapézio sob a reta tem a mesma área do retângulo na altura da velocidade do meio</title>
+  <defs>
+    <marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d3748"/></marker>
+    <pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#c05621" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="820" height="400" fill="#fff"/>
+  <polygon points="110,340 110,250 710,90 710,340" fill="#edf2f7"/>
+  <polygon points="110,250 110,170 410,170" fill="url(#h)" stroke="#c05621" stroke-width="1.5"/>
+  <polygon points="410,170 710,170 710,90" fill="url(#h)" stroke="#c05621" stroke-width="1.5"/>
+  <line x1="110" y1="340" x2="780" y2="340" stroke="#2d3748" stroke-width="2" marker-end="url(#e)"/>
+  <line x1="110" y1="340" x2="110" y2="40" stroke="#2d3748" stroke-width="2" marker-end="url(#e)"/>
+  <text x="780" y="380" font-size="18" fill="#2d3748" text-anchor="end" font-style="italic">tempo</text>
+  <text x="96" y="48" font-size="18" fill="#2d3748" text-anchor="end" font-style="italic">v</text>
+  <line x1="110" y1="170" x2="710" y2="170" stroke="#2d3748" stroke-width="2" stroke-dasharray="9 6"/>
+  <line x1="710" y1="340" x2="710" y2="90" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <line x1="410" y1="340" x2="410" y2="170" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <line x1="110" y1="250" x2="710" y2="90" stroke="#2d3748" stroke-width="3"/>
+  <text x="98" y="256" font-size="18" fill="#2d3748" text-anchor="end" font-style="italic">v<tspan font-size="13" dy="5">0</tspan></text>
+  <text x="98" y="176" font-size="17" fill="#2d3748" text-anchor="end"><tspan font-style="italic">(v</tspan><tspan font-size="12" dy="5" font-style="italic">0</tspan><tspan dy="-5" font-style="italic"> + v)</tspan>/2</text>
+  <text x="722" y="96" font-size="18" fill="#2d3748" font-style="italic">v</text>
+  <text x="110" y="366" font-size="16" fill="#2d3748" text-anchor="middle">0</text>
+  <text x="410" y="366" font-size="16" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">t</tspan>/2</text>
+  <text x="710" y="366" font-size="16" fill="#2d3748" text-anchor="middle" font-style="italic">t</text>
+  <text x="645" y="160" font-size="16" fill="#c05621" text-anchor="middle">sobra</text>
+  <text x="165" y="200" font-size="16" fill="#c05621" text-anchor="middle">falta</text>
+  <text x="410" y="280" font-size="18" fill="#2d3748" text-anchor="middle">área = deslocamento</text>
+</svg>

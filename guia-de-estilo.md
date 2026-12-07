@@ -38,6 +38,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - **Oposto** para o aditivo ($-a$) e **inverso** para o multiplicativo ($\frac{1}{a}$ ou $a^{-1}$). Nunca misturar. *(Origem: axiomas, v1 #17)*
 - Em $a^n$, **base** e **expoente** são os dois números e **potência** é o resultado. Na raiz $\sqrt[n]{a}$, **índice** e **radicando**. *(Origem: potencias_raizes, v4)*
 - Em notação científica, $a$ é o **coeficiente**, e não "mantissa", que fica para o ponto flutuante. *(Origem: notacao_cientifica_si, v4)*
+- **Rapidez** é o módulo da velocidade, e **rapidez média** é a distância percorrida sobre o tempo. "Velocidade escalar média" não se usa, porque os livros dão a ela os dois sentidos. Ganhar ou perder rapidez se diz assim, e não "acelerar" ou "frear", quando o sinal da aceleração está em jogo. *(Origem: cinematica, v1 #7 e v2 #2)*
 
 ## Notação
 
@@ -53,6 +54,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - $-a^n$ quer dizer $-(a^n)$. Base negativa sempre entre parênteses: $(-2)^2$. *(Origem: potencias_raizes, v4)*
 - Índices ($p_1, p_2, \dots, p_k$) avisados na primeira vez que aparecem. *(Origem: divisibilidade_primos, v1 #5)*
 - Notação científica: $a \times 10^n$, com `\times` e $1 \leq |a| < 10$. *(Origem: notacao_cientifica_si, v4)*
+- Cinemática: posição $x$ (e $y$ na vertical, com o eixo para cima e $a = -g$), não $s$; médias com índice, $v_m$ e $a_m$; instantâneas sem índice, $v$ e $a$; valores em $t = 0$ com índice zero, $x_0$ e $v_0$. *(Origem: cinematica, v3)*
 
 ## Números e unidades
 
