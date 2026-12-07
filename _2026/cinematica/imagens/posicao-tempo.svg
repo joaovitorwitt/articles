@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Cambria, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Gráfico posição por tempo: reta x = 10 + 10t, com o triângulo de Δt = 3 s e Δx = 30 m</title>
+  <defs><marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d3748"/></marker></defs>
+  <rect width="820" height="400" fill="#fff"/>
+  <line x1="90" y1="330.0" x2="818.0" y2="330.0" stroke="#2d3748" stroke-width="2" marker-end="url(#e)"/>
+  <line x1="90" y1="330.0" x2="90" y2="42.0" stroke="#2d3748" stroke-width="2" marker-end="url(#e)"/>
+  <text x="818.0" y="370.0" font-size="17" fill="#2d3748" text-anchor="end" font-style="italic">t (s)</text>
+  <text x="76" y="46.0" font-size="17" fill="#2d3748" text-anchor="end" font-style="italic">x (m)</text>
+  <line x1="90" y1="330.0" x2="90" y2="337.0" stroke="#2d3748" stroke-width="1.5"/><text x="90" y="356.0" font-size="16" fill="#2d3748" text-anchor="middle">0</text>
+  <line x1="220" y1="330.0" x2="220" y2="337.0" stroke="#2d3748" stroke-width="1.5"/><text x="220" y="356.0" font-size="16" fill="#2d3748" text-anchor="middle">1</text>
+  <line x1="350" y1="330.0" x2="350" y2="337.0" stroke="#2d3748" stroke-width="1.5"/><text x="350" y="356.0" font-size="16" fill="#2d3748" text-anchor="middle">2</text>
+  <line x1="480" y1="330.0" x2="480" y2="337.0" stroke="#2d3748" stroke-width="1.5"/><text x="480" y="356.0" font-size="16" fill="#2d3748" text-anchor="middle">3</text>
+  <line x1="610" y1="330.0" x2="610" y2="337.0" stroke="#2d3748" stroke-width="1.5"/><text x="610" y="356.0" font-size="16" fill="#2d3748" text-anchor="middle">4</text>
+  <line x1="740" y1="330.0" x2="740" y2="337.0" stroke="#2d3748" stroke-width="1.5"/><text x="740" y="356.0" font-size="16" fill="#2d3748" text-anchor="middle">5</text>
+  <line x1="83" y1="285.0" x2="90" y2="285.0" stroke="#2d3748" stroke-width="1.5"/><text x="78" y="290.0" font-size="16" fill="#2d3748" text-anchor="end">10</text>
+  <line x1="83" y1="240.0" x2="90" y2="240.0" stroke="#2d3748" stroke-width="1.5"/><text x="78" y="245.0" font-size="16" fill="#2d3748" text-anchor="end">20</text>
+  <line x1="83" y1="195.0" x2="90" y2="195.0" stroke="#2d3748" stroke-width="1.5"/><text x="78" y="200.0" font-size="16" fill="#2d3748" text-anchor="end">30</text>
+  <line x1="83" y1="150.0" x2="90" y2="150.0" stroke="#2d3748" stroke-width="1.5"/><text x="78" y="155.0" font-size="16" fill="#2d3748" text-anchor="end">40</text>
+  <line x1="83" y1="105.0" x2="90" y2="105.0" stroke="#2d3748" stroke-width="1.5"/><text x="78" y="110.0" font-size="16" fill="#2d3748" text-anchor="end">50</text>
+  <line x1="83" y1="60.0" x2="90" y2="60.0" stroke="#2d3748" stroke-width="1.5"/><text x="78" y="65.0" font-size="16" fill="#2d3748" text-anchor="end">60</text>
+  <line x1="90" y1="285.0" x2="740" y2="60.0" stroke="#2d3748" stroke-width="3"/>
+  <line x1="90" y1="285.0" x2="480" y2="285.0" stroke="#c05621" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="480" y1="285.0" x2="480" y2="150.0" stroke="#c05621" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="285.0" y="309.0" font-size="18" fill="#c05621" text-anchor="middle"><tspan font-style="italic">Δt</tspan> = 3 s</text>
+  <text x="492" y="223.5" font-size="18" fill="#c05621"><tspan font-style="italic">Δx</tspan> = 30 m</text>
+  <circle cx="90" cy="285.0" r="5" fill="#2d3748"/><circle cx="480" cy="150.0" r="5" fill="#2d3748"/>
+  <text x="623.0" y="69.0" font-size="18" fill="#2d3748" font-style="italic">x = 10 + 10t</text>
+</svg>

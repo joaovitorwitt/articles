@@ -9,6 +9,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | Ordem | Artigo | Pasta | Status |
 |-------|--------|-------|--------|
 | 1 | Quantos grãos de areia cabem no universo? Notação científica e o SI ([#4](https://github.com/joaovitorwitt/articles/issues/4)) | `_2026/notacao_cientifica_si` | pronto |
+| 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` | rascunho |
 
 ## O que cada artigo apresentou
 
@@ -20,3 +21,5 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Valores que o artigo fixou:** $c = 299\,792\,458\ \text{m/s}$ (exato), $1\ \text{ua} = 149\,597\,870\,700\ \text{m}$, $1\ \text{h} = 3600\ \text{s}$, $1\ \text{d} = 86\,400\ \text{s}$; a tabela das 7 constantes definidoras.
 - **Só citado, sem explicar:** hertz, joule, coulomb, lúmen e watt (aparecem na tabela das constantes, com aviso de que vêm nos próximos artigos).
 - **Gancho deixado para depois:** o ponto flutuante (#5) é notação científica em base 2, e $0{,}1 + 0{,}2$ pode não dar $0{,}3$; a teoria de erros e a análise dimensional ficaram para artigos próprios.
+
+### 2. Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão (`_2026/cinematica`), ainda não publicado
