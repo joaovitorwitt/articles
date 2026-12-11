@@ -9,7 +9,8 @@ Repositório de rascunhos dos artigos de matemática, física e programação do
 > - **Voz do autor:** o texto tem que soar como o João, não como uma IA. As marcas da voz e os vícios a evitar estão em [guia-de-estilo.md](guia-de-estilo.md#voz-do-autor). O artigo de referência é `_2026/axiomas/artigo.md`.
 > - **Fontes oficiais:** todo fato histórico, número, definição ou constante sai de fonte confiável e verificável (normas como BIPM/SI e IEEE 754, documentação oficial, MacTutor, *Os Elementos* na edição de Clark University, livros-texto, material de universidades). O que não der para verificar não entra no texto. As fontes usadas ficam listadas na revisão.
 > - **Revisão continua obrigatória:** depois do rascunho, roda-se a skill `revisar-artigo`, aplicam-se as correções e repete-se até não sobrar apontamento. As revisões ficam em `revisoes/vN.md`, como registro.
-> - **Palavra final do autor:** o Claude deixa o artigo em `em-revisao`. O autor lê, e só ele, ou o Claude a pedido dele, marca `pronto`.
+> - **Pronto sem esperar:** quando a última revisão sai sem apontamento, o próprio Claude marca `pronto`, atualiza a série, faz o merge na `main` e fecha a issue, sem pedir confirmação. O autor lê quando quiser e pede correções numa issue ou num PR.
+> - **Commits:** mensagens em português, sem linha `Co-Authored-By` nem outra atribuição ao Claude, também nas descrições de PR.
 
 ## Contexto
 
@@ -84,7 +85,7 @@ Um artigo só vai para `pronto` sem nenhum apontamento `bloqueante` aberto na ú
 3. Escrever o artigo com a skill `escrever-artigo`, que pesquisa as fontes, escreve na voz do autor e roda o ciclo de revisão.
 4. Revisar com a skill `revisar-artigo`, que gera `revisoes/vN.md`, e aplicar as correções. Repetir até não sobrar apontamento.
 5. Deixar em `em-revisao`, fazer a capa (padrão no guia de estilo), commitar e avisar o autor.
-6. Depois da leitura do autor: `status: pronto`, atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue.
+6. Com a revisão zerada: `status: pronto`, atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue. Não precisa esperar a leitura do autor.
 
 ## Fora do escopo por enquanto
 

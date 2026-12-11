@@ -20,8 +20,8 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 1. **Escolher:** a próxima issue aberta com o rótulo `artigo`.
 2. **Escrever:** `/escrever-artigo <issue>` cria o branch e a pasta (via `novo-artigo`), pesquisa as fontes e escreve o artigo.
 3. **Revisar:** `/revisar-artigo _2026/<nome_curto>/artigo.md` gera `revisoes/vN.md` e aplica as correções, repetindo até zerar os apontamentos.
-4. **Entregar:** capa, commit, push e comentário na issue. O artigo fica em `em-revisao`.
-5. **Publicar:** depois da minha leitura, `status: pronto`, atualização do arquivo da série, merge na `main` e issue fechada.
+4. **Entregar:** capa, commit, push e comentário na issue.
+5. **Publicar:** com a revisão zerada, o Claude marca `status: pronto`, atualiza o arquivo da série, faz o merge na `main` e fecha a issue. Eu leio quando quiser e peço correções numa issue.
 
 ## Checagens
 
