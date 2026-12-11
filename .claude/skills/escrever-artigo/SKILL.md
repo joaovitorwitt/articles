@@ -46,4 +46,4 @@ Rode a skill `revisar-artigo` até uma revisão sair sem apontamentos. A v1 list
 1. Capa no padrão do guia (`imagens/capa.svg` e `capa.png`). Se o autor quiser escolher, gere opções e espere a resposta.
 2. Commit no branch (mensagem em português) e push.
 3. Comente na issue com o link do branch e o resumo das revisões (`gh issue comment`).
-4. Avise o autor e espere a leitura dele. Só depois: `status: pronto`, seção do artigo no arquivo da série, merge na `main` e fechamento da issue (`Closes #n` no commit de merge ou `gh issue close`).
+4. Sem esperar a leitura do autor: `status: pronto`, seção do artigo no arquivo da série, merge na `main` e fechamento da issue (`Closes #n` no commit de merge ou `gh issue close`). Depois, avise o autor com o link.
