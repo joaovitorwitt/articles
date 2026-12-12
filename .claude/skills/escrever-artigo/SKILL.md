@@ -31,7 +31,7 @@ Argumento: número da issue. Se não vier, use a issue aberta de menor ordem na 
 ## 4. Escrever
 
 - Siga a estrutura da voz do autor: gancho concreto, história antes da teoria, conceitos com definição e exemplo, resultados provados quando couber, Resumo, Exercícios com respostas, Concluindo e "Até a próxima!".
-- Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags`, `data` de hoje, `status: em-revisao`.
+- Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags` com uma tag só, a área do artigo (`[física]`, `[matemática]` ou `[ciência da computação]`), `data` de hoje, `status: em-revisao`.
 - Ilustrações em SVG em `imagens/`, conferidas renderizadas com o Chrome headless:
   `chrome.exe --headless=new --disable-gpu --hide-scrollbars --window-size=W,H --screenshot=out.png file:///<caminho>.svg`
 - Leia o texto em voz alta, mentalmente: frase que o autor não diria sai.

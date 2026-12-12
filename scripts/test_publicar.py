@@ -26,7 +26,7 @@ slug: {slug}
 descricao: "Descrição."
 serie: matematica-basica
 ordem: 1
-tags: [matematica]
+tags: [matemática]
 data: "2026-12-11"
 status: {status}
 ---
@@ -228,6 +228,43 @@ class TesteSlug(unittest.TestCase):
                 (pasta / "artigo.md").write_text(ARTIGO.format(slug="igual", status="pronto"), encoding="utf-8")
             erros, _, _ = checagens.checar(pasta / "artigo.md")
         self.assertIn("frontmatter: slug 'igual' já usado em _2026/a/artigo.md", erros)
+
+
+class TesteTags(unittest.TestCase):
+    def erros(self, valor):
+        erros = []
+        checagens.checar_tags({"tags": valor}, erros)
+        return erros
+
+    def test_aceita_uma_tag_da_lista(self):
+        for tag in checagens.TAGS_VALIDAS:
+            for valor in (f"[{tag}]", f'["{tag}"]'):
+                with self.subTest(valor=valor):
+                    self.assertEqual(self.erros(valor), [])
+
+    def test_recusa_o_resto(self):
+        casos = [
+            ("", "0 tags"),
+            ("[]", "0 tags"),
+            ("[física, matemática]", "2 tags"),
+            ("[matematica]", "tag 'matematica' inválida"),
+            ("física", "formato de lista"),
+        ]
+        for valor, esperado in casos:
+            with self.subTest(valor=valor):
+                [erro] = self.erros(valor)
+                self.assertIn(esperado, erro)
+
+    def test_rascunho_sem_tag_tambem_e_erro(self):
+        with tempfile.TemporaryDirectory() as temporaria:
+            pasta = Path(temporaria) / "_2026" / "a"
+            (pasta / "imagens").mkdir(parents=True)
+            (pasta / "imagens" / "figura.svg").write_bytes(b"<svg/>")
+            texto = ARTIGO.format(slug="a", status="rascunho").replace("[matemática]", "[]")
+            (pasta / "artigo.md").write_text(texto, encoding="utf-8")
+            erros, avisos, _ = checagens.checar(pasta / "artigo.md")
+        self.assertEqual((len(erros), avisos), (1, []))
+        self.assertIn("0 tags", erros[0])
 
 
 if __name__ == "__main__":
