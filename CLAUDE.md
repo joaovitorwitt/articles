@@ -57,7 +57,11 @@ articles/
 │       └── revisoes/
 │           └── v1.md
 ├── scripts/
-│   └── checagens.py             checagens automáticas (sem IA)
+│   ├── checagens.py             checagens automáticas (sem IA)
+│   ├── publicar.py              envia os artigos prontos para o site
+│   └── test_publicar.py         testes da publicação
+├── .github/workflows/
+│   └── publicar.yml             roda o publicar.py no merge na main
 └── .claude/skills/
     ├── escrever-artigo/SKILL.md
     ├── revisar-artigo/SKILL.md
@@ -69,6 +73,7 @@ articles/
 | Campo       | Conteúdo                                                        |
 |-------------|-----------------------------------------------------------------|
 | `titulo`    | título do artigo                                                |
+| `slug`      | endereço do artigo no site (`/articles/<slug>`): minúsculas sem acento, números e hífens, sem repetir entre artigos. Não muda depois de publicado, senão o site cria outro artigo |
 | `descricao` | meta description do site, até ~160 caracteres                   |
 | `serie`     | nome do arquivo da série, sem extensão (ex.: `matematica-basica`) |
 | `ordem`     | posição na série                                                |
@@ -85,8 +90,6 @@ Um artigo só vai para `pronto` sem nenhum apontamento `bloqueante` aberto na ú
 3. Escrever o artigo com a skill `escrever-artigo`, que pesquisa as fontes, escreve na voz do autor e roda o ciclo de revisão.
 4. Revisar com a skill `revisar-artigo`, que gera `revisoes/vN.md`, e aplicar as correções. Repetir até não sobrar apontamento.
 5. Deixar em `em-revisao`, fazer a capa (padrão no guia de estilo), commitar e avisar o autor.
-6. Com a revisão zerada: `status: pronto`, atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue. Não precisa esperar a leitura do autor.
+6. Com a revisão zerada: `status: pronto`, atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue. Não precisa esperar a leitura do autor. O merge na `main` publica no site.
+7. Conferir se a Action "Publicar no site" passou (`gh run list --workflow publicar.yml`). Se falhou, corrigir a causa e republicar (ver [README.md](README.md#publicação)).
 
-## Fora do escopo por enquanto
-
-GitHub Actions, automação em PR e qualquer integração com o site ficam para depois de 2 ou 3 artigos.

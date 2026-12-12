@@ -13,6 +13,7 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 - `guia-de-estilo.md`: convenções de termos, notação e escrita.
 - `_templates/artigo.md`: modelo com o frontmatter.
 - `scripts/checagens.py`: checagens automáticas.
+- `scripts/publicar.py`: publicação no site, rodada pelo GitHub Actions.
 - `.claude/skills/`: as skills `novo-artigo`, `escrever-artigo` e `revisar-artigo` do Claude Code.
 
 ## Fluxo
@@ -21,7 +22,7 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 2. **Escrever:** `/escrever-artigo <issue>` cria o branch e a pasta (via `novo-artigo`), pesquisa as fontes e escreve o artigo.
 3. **Revisar:** `/revisar-artigo _2026/<nome_curto>/artigo.md` gera `revisoes/vN.md` e aplica as correções, repetindo até zerar os apontamentos.
 4. **Entregar:** capa, commit, push e comentário na issue.
-5. **Publicar:** com a revisão zerada, o Claude marca `status: pronto`, atualiza o arquivo da série, faz o merge na `main` e fecha a issue. Eu leio quando quiser e peço correções numa issue.
+5. **Publicar:** com a revisão zerada, o Claude marca `status: pronto`, atualiza o arquivo da série, faz o merge na `main` e fecha a issue. O merge na `main` publica no site. Eu leio quando quiser e peço correções numa issue.
 
 ## Checagens
 
@@ -29,4 +30,26 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 python scripts/checagens.py _2026/axiomas/artigo.md
 ```
 
-Verifica frontmatter, tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes, ocorrências de "no qual" e vícios de escrita de IA listados no guia de estilo. Sai com código 1 se encontrar erro.
+Verifica frontmatter, slug (formato e repetição), tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes, ocorrências de "no qual" e vícios de escrita de IA listados no guia de estilo. Sai com código 1 se encontrar erro.
+
+## Publicação
+
+Todo push na `main` que mexe no `artigo.md` ou nas `imagens/` de um artigo roda a Action [Publicar no site](.github/workflows/publicar.yml). Ela envia ao site os artigos alterados que estão com `status: pronto`; os outros são ignorados, com aviso no log. O site reconhece o artigo pelo `slug`: se já existe, atualiza; se não, cria. A `data` no futuro agenda a publicação.
+
+Um erro em qualquer artigo do push, seja das checagens ou a falta da capa, bloqueia o envio de todos.
+
+Para republicar um artigo à mão, use **Run workflow** na aba Actions ou:
+
+```sh
+gh workflow run publicar.yml -f pasta=_2026/axiomas
+```
+
+Para ver o que seria enviado, sem chamar o site:
+
+```sh
+python scripts/publicar.py --dry-run _2026/axiomas
+```
+
+Testes: `python -m unittest discover -s scripts`.
+
+A Action usa a variable `PORTFOLIO_URL` (endereço do site) e o secret `PORTFOLIO_PUBLISH_TOKEN`, em Settings → Secrets and variables → Actions. Tirar um artigo do site continua manual, no `/admin`.
