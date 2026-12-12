@@ -1,10 +1,11 @@
 ---
 titulo: "Quantos grãos de areia cabem no universo? Notação científica e o SI"
+slug: quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si
 descricao: "De Arquimedes ao SI de 2019: notação científica, ordens de grandeza, algarismos significativos e os prefixos que vão de quecto a quetta."
 serie: fisica-basica
 ordem: 1
-tags: [fisica, fisica-basica, notacao-cientifica, ordem-de-grandeza, unidades, si]
-data: "2026-12-05"
+tags: [física]
+data: "2026-10-26"
 status: pronto
 ---
 

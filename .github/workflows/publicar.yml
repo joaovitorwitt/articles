@@ -1,0 +1,51 @@
+name: Publicar no site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_*/*/artigo.md"
+      - "_*/*/imagens/**"
+  workflow_dispatch:
+    inputs:
+      pasta:
+        description: "Pasta do artigo a republicar (ex.: _2026/axiomas)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Sempre a main atual: rodar de novo um job antigo não devolve o site a uma versão velha.
+      # O histórico inteiro é para comparar os dois commits do push.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Testar o script
+        run: python -m unittest discover -s scripts
+
+      - name: Publicar
+        env:
+          PORTFOLIO_URL: ${{ vars.PORTFOLIO_URL }}
+          PORTFOLIO_PUBLISH_TOKEN: ${{ secrets.PORTFOLIO_PUBLISH_TOKEN }}
+          PASTA: ${{ inputs.pasta }}
+          ANTES: ${{ github.event.before }}
+          DEPOIS: ${{ github.sha }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            python scripts/publicar.py -- "$PASTA"
+          else
+            python scripts/publicar.py --desde "$ANTES" --ate "$DEPOIS"
+          fi

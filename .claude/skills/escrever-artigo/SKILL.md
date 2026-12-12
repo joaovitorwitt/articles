@@ -31,7 +31,7 @@ Argumento: número da issue. Se não vier, use a issue aberta de menor ordem na 
 ## 4. Escrever
 
 - Siga a estrutura da voz do autor: gancho concreto, história antes da teoria, conceitos com definição e exemplo, resultados provados quando couber, Resumo, Exercícios com respostas, Concluindo e "Até a próxima!".
-- Frontmatter completo: `titulo` que dê vontade de ler, `descricao` até 160 caracteres, `tags`, `data` de hoje, `status: em-revisao`.
+- Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags`, `data` de hoje, `status: em-revisao`.
 - Ilustrações em SVG em `imagens/`, conferidas renderizadas com o Chrome headless:
   `chrome.exe --headless=new --disable-gpu --hide-scrollbars --window-size=W,H --screenshot=out.png file:///<caminho>.svg`
 - Leia o texto em voz alta, mentalmente: frase que o autor não diria sai.
@@ -46,4 +46,4 @@ Rode a skill `revisar-artigo` até uma revisão sair sem apontamentos. A v1 list
 1. Capa no padrão do guia (`imagens/capa.svg` e `capa.png`). Se o autor quiser escolher, gere opções e espere a resposta.
 2. Commit no branch (mensagem em português) e push.
 3. Comente na issue com o link do branch e o resumo das revisões (`gh issue comment`).
-4. Sem esperar a leitura do autor: `status: pronto`, seção do artigo no arquivo da série, merge na `main` e fechamento da issue (`Closes #n` no commit de merge ou `gh issue close`). Depois, avise o autor com o link.
+4. Sem esperar a leitura do autor: `status: pronto`, seção do artigo no arquivo da série, merge na `main` e fechamento da issue (`Closes #n` no commit de merge ou `gh issue close`). O merge publica no site: confira se a Action "Publicar no site" passou. Depois, avise o autor com o link.
