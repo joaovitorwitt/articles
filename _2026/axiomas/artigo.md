@@ -4,8 +4,8 @@ slug: os-axiomas-por-tras-da-aritmetica
 descricao: "Dos babilônios aos axiomas: os conjuntos numéricos e as regras da soma, da multiplicação e das desigualdades que sustentam toda a matemática."
 serie: matematica-basica
 ordem: 1
-tags: [matematica, matematica-basica, axiomas, conjuntos-numericos, aritmetica]
-data: "2026-11-29"
+tags: [matemática]
+data: "2026-10-05"
 status: pronto
 ---
 

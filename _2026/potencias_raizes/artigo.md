@@ -4,8 +4,8 @@ slug: por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes
 descricao: "Do tabuleiro de xadrez às raízes: as propriedades das potências provadas a partir da definição, e por que a⁰ = 1 e a⁻¹ = 1/a não são regras para decorar."
 serie: matematica-basica
 ordem: 3
-tags: [matematica, matematica-basica, potencias, raizes, expoentes]
-data: "2026-12-05"
+tags: [matemática]
+data: "2026-10-19"
 status: pronto
 ---
 

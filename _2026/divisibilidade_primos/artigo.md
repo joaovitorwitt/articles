@@ -4,8 +4,8 @@ slug: os-atomos-da-aritmetica-divisibilidade-e-numeros-primos
 descricao: "Divisão com resto, critérios de divisibilidade, o crivo de Eratóstenes, a prova de Euclides de que os primos não acabam e o mdc sem fatorar nada."
 serie: matematica-basica
 ordem: 2
-tags: [matematica, matematica-basica, divisibilidade, numeros-primos, mdc, mmc]
-data: "2026-12-05"
+tags: [matemática]
+data: "2026-10-12"
 status: pronto
 ---
 

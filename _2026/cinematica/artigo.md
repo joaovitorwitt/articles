@@ -4,8 +4,8 @@ slug: qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao
 descricao: "Da queda do martelo e da pena na Lua até as equações do movimento: posição, deslocamento, velocidade, aceleração e queda livre, com Galileu e Oresme."
 serie: fisica-basica
 ordem: 2
-tags: [fisica, fisica-basica, cinematica, movimento, velocidade, aceleracao, queda-livre]
-data: "2026-12-06"
+tags: [física]
+data: "2026-12-07"
 status: pronto
 ---
 

@@ -4,8 +4,8 @@ slug: como-o-computador-guarda-numeros-com-virgula
 descricao: "Por que o Python diz que 0.1 + 0.2 dá 0.30000000000000004: frações em binário, o padrão IEEE 754, arredondamento e como comparar números sem errar."
 serie: computacao
 ordem: 2
-tags: [computacao, ponto-flutuante, ieee-754, binario, python]
-data: "2026-12-05"
+tags: [ciência da computação]
+data: "2026-11-09"
 status: pronto
 ---
 

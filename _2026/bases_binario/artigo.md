@@ -4,8 +4,8 @@ slug: existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario
 descricao: "Por que 10 nem sempre quer dizer dez: bases numéricas, conversões, o binário de Leibniz, bits, bytes e as cores em hexadecimal do CSS."
 serie: computacao
 ordem: 1
-tags: [computacao, bases-numericas, binario, hexadecimal, python]
-data: "2026-12-05"
+tags: [ciência da computação]
+data: "2026-11-02"
 status: pronto
 ---
 
