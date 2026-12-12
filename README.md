@@ -1,6 +1,6 @@
 # articles
 
-Rascunhos dos artigos de matemática, física e programação do meu site pessoal ([joaovitorwitt.com](https://websitefront-git-main-joaovitorwitts-projects.vercel.app/)), escritos em português do Brasil.
+Rascunhos dos artigos de matemática, física e programação do meu site pessoal ([joaovitorwitt.com](https://portfolio-fawn-nine-u0ag9g09fr.vercel.app/)), escritos em português do Brasil.
 
 Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em bloco). Desde o segundo artigo, o Claude escreve na minha voz, com fontes oficiais, e revisa o texto em rodadas até não sobrar apontamento; eu leio e dou a palavra final. As regras completas estão no [CLAUDE.md](CLAUDE.md).
 

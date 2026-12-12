@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Repositório de rascunhos dos artigos de matemática, física e programação do site pessoal do João Vitor Witt ([joaovitorwitt.com](https://websitefront-git-main-joaovitorwitts-projects.vercel.app/)).
+Repositório de rascunhos dos artigos de matemática, física e programação do site pessoal do João Vitor Witt ([joaovitorwitt.com](https://portfolio-fawn-nine-u0ag9g09fr.vercel.app/)).
 
 ## Regra principal
 

@@ -2,7 +2,7 @@ Quero que você monte a estrutura inicial deste repositório (`articles`). Leia 
 
 ## Contexto
 
-Eu escrevo artigos de matemática, física e programação para o meu site pessoal ([joaovitorwitt.com](https://websitefront-git-main-joaovitorwitts-projects.vercel.app/)). Os artigos antigos estão em inglês; estou recomeçando do zero, agora em português do Brasil. Os antigos não fazem parte deste repositório.
+Eu escrevo artigos de matemática, física e programação para o meu site pessoal ([joaovitorwitt.com](https://portfolio-fawn-nine-u0ag9g09fr.vercel.app/)). Os artigos antigos estão em inglês; estou recomeçando do zero, agora em português do Brasil. Os antigos não fazem parte deste repositório.
 
 A primeira série é **Matemática Básica**, dividida em artigos curtos por tópico para não ficarem extensos. A base principal é o livro de Matemática Básica do VSH Lins. O primeiro artigo é sobre **axiomas** e cobre: história da aritmética e contexto geral dos números, conjuntos numéricos, axiomas da soma e da subtração, axiomas da multiplicação e da divisão, e igualdades e desigualdades.
 
