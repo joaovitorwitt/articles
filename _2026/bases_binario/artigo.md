@@ -1,5 +1,6 @@
 ---
 titulo: "Existem 10 tipos de pessoas: bases numéricas e o sistema binário"
+slug: existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario
 descricao: "Por que 10 nem sempre quer dizer dez: bases numéricas, conversões, o binário de Leibniz, bits, bytes e as cores em hexadecimal do CSS."
 serie: computacao
 ordem: 1

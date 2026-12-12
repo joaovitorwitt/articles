@@ -1,5 +1,6 @@
 ---
 titulo: ""
+slug: ""
 descricao: ""
 serie: ""
 ordem: 

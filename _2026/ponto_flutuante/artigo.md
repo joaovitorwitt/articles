@@ -1,5 +1,6 @@
 ---
 titulo: "Por que 0,1 + 0,2 não dá 0,3? Como o computador guarda números com vírgula"
+slug: como-o-computador-guarda-numeros-com-virgula
 descricao: "Por que o Python diz que 0.1 + 0.2 dá 0.30000000000000004: frações em binário, o padrão IEEE 754, arredondamento e como comparar números sem errar."
 serie: computacao
 ordem: 2

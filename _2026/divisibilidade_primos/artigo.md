@@ -1,5 +1,6 @@
 ---
 titulo: "Os átomos da aritmética: divisibilidade e números primos"
+slug: os-atomos-da-aritmetica-divisibilidade-e-numeros-primos
 descricao: "Divisão com resto, critérios de divisibilidade, o crivo de Eratóstenes, a prova de Euclides de que os primos não acabam e o mdc sem fatorar nada."
 serie: matematica-basica
 ordem: 2

@@ -1,5 +1,6 @@
 ---
 titulo: "Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética"
+slug: os-axiomas-por-tras-da-aritmetica
 descricao: "Dos babilônios aos axiomas: os conjuntos numéricos e as regras da soma, da multiplicação e das desigualdades que sustentam toda a matemática."
 serie: matematica-basica
 ordem: 1

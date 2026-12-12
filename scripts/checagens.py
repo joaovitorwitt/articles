@@ -10,9 +10,10 @@ import re
 import sys
 from pathlib import Path
 
-CAMPOS = ["titulo", "descricao", "serie", "ordem", "tags", "data", "status"]
+CAMPOS = ["titulo", "slug", "descricao", "serie", "ordem", "tags", "data", "status"]
 STATUS_VALIDOS = {"rascunho", "em-revisao", "pronto"}
 LIMITE_DESCRICAO = 160
+SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 LEMBRETES = [
     "(exemplo)",
     "(adicionar exemplo aqui)",
@@ -90,6 +91,24 @@ def checar_frontmatter(campos, erros, avisos):
         erros.append(f"frontmatter: descricao com {len(descricao)} caracteres (máximo {LIMITE_DESCRICAO})")
 
 
+def checar_slug(campos, caminho, erros):
+    """O slug é o endereço do artigo no site: dois artigos com o mesmo slug se sobrescreveriam."""
+    slug = sem_aspas((campos or {}).get("slug", ""))
+    if not slug:
+        return
+    if not SLUG.fullmatch(slug):
+        erros.append(f"frontmatter: slug '{slug}' inválido (só minúsculas sem acento, números e hífens)")
+        return
+    caminho = caminho.resolve()
+    raiz = caminho.parents[2]
+    for outro in sorted(raiz.glob("_*/*/artigo.md")):
+        if outro == caminho:
+            continue
+        campos_outro, _ = ler_frontmatter(outro.read_text(encoding="utf-8").splitlines())
+        if sem_aspas((campos_outro or {}).get("slug", "")) == slug:
+            erros.append(f"frontmatter: slug '{slug}' já usado em {outro.relative_to(raiz).as_posix()}")
+
+
 def mascarar_codigo(linhas):
     """Troca blocos de código e código inline por espaços, para não confundir as outras checagens."""
     resultado = []
@@ -155,6 +174,24 @@ def checar_vicios(linhas, inicio, avisos):
                 avisos.append(f'linha {n}: vício de escrita "{vicio}"')
 
 
+def checar(caminho):
+    """Roda todas as checagens num artigo.md e devolve (erros, avisos, total de "no qual")."""
+    linhas = caminho.read_text(encoding="utf-8").splitlines()
+    erros, avisos = [], []
+
+    campos, inicio = ler_frontmatter(linhas)
+    checar_frontmatter(campos, erros, avisos)
+    checar_slug(campos, caminho, erros)
+
+    corpo = mascarar_codigo(linhas)
+    checar_lembretes(corpo, inicio, erros)
+    checar_delimitadores(corpo, inicio, erros)
+    checar_imagens(corpo, inicio, caminho.parent, erros)
+    total_no_qual = checar_no_qual(corpo, inicio, avisos)
+    checar_vicios(corpo, inicio, avisos)
+    return erros, avisos, total_no_qual
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -166,18 +203,7 @@ def main():
         print(f"arquivo não encontrado: {caminho}")
         return 2
 
-    linhas = caminho.read_text(encoding="utf-8").splitlines()
-    erros, avisos = [], []
-
-    campos, inicio = ler_frontmatter(linhas)
-    checar_frontmatter(campos, erros, avisos)
-
-    corpo = mascarar_codigo(linhas)
-    checar_lembretes(corpo, inicio, erros)
-    checar_delimitadores(corpo, inicio, erros)
-    checar_imagens(corpo, inicio, caminho.parent, erros)
-    total_no_qual = checar_no_qual(corpo, inicio, avisos)
-    checar_vicios(corpo, inicio, avisos)
+    erros, avisos, total_no_qual = checar(caminho)
 
     print(f"Checagens: {caminho}")
     print(f"  erros: {len(erros)} | avisos: {len(avisos)} | \"no qual\": {total_no_qual}")

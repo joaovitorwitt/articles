@@ -1,5 +1,6 @@
 ---
 titulo: "Por que um número elevado a zero dá 1? Potências e raízes"
+slug: por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes
 descricao: "Do tabuleiro de xadrez às raízes: as propriedades das potências provadas a partir da definição, e por que a⁰ = 1 e a⁻¹ = 1/a não são regras para decorar."
 serie: matematica-basica
 ordem: 3
