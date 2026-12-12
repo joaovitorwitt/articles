@@ -12,6 +12,8 @@ from pathlib import Path
 
 CAMPOS = ["titulo", "slug", "descricao", "serie", "ordem", "tags", "data", "status"]
 STATUS_VALIDOS = {"rascunho", "em-revisao", "pronto"}
+# A tag é a área do artigo e aparece assim no site. Para aceitar outra área, basta acrescentá-la aqui.
+TAGS_VALIDAS = ["física", "matemática", "ciência da computação"]
 LIMITE_DESCRICAO = 160
 SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 LEMBRETES = [
@@ -81,14 +83,32 @@ def checar_frontmatter(campos, erros, avisos):
         erros.append(f"frontmatter: status '{status}' inválido (use {', '.join(sorted(STATUS_VALIDOS))})")
 
     # Campos vazios são esperados em rascunho; só viram erro quando o artigo está pronto.
+    # As tags ficam de fora: checar_tags exige uma em qualquer status.
     for campo in CAMPOS:
-        if campo in campos and valor_vazio(campos[campo]):
+        if campo != "tags" and campo in campos and valor_vazio(campos[campo]):
             msg = f"frontmatter: campo '{campo}' vazio"
             (erros if status == "pronto" else avisos).append(msg)
 
     descricao = sem_aspas(campos.get("descricao", ""))
     if len(descricao) > LIMITE_DESCRICAO:
         erros.append(f"frontmatter: descricao com {len(descricao)} caracteres (máximo {LIMITE_DESCRICAO})")
+
+
+def checar_tags(campos, erros):
+    """Cada artigo tem exatamente uma tag, escrita como lista: tags: [física]."""
+    if not campos or "tags" not in campos:
+        return
+    valor = campos["tags"]
+    opcoes = ", ".join(TAGS_VALIDAS)
+    if valor and not (valor.startswith("[") and valor.endswith("]")):
+        erros.append(f"frontmatter: tags '{valor}' fora do formato de lista (ex.: tags: [{TAGS_VALIDAS[0]}])")
+        return
+    tags = [sem_aspas(t.strip()) for t in valor[1:-1].split(",") if t.strip()]
+    if len(tags) != 1:
+        erros.append(f"frontmatter: {len(tags)} tags (use exatamente uma, na mesma linha: {opcoes})")
+    for tag in tags:
+        if tag not in TAGS_VALIDAS:
+            erros.append(f"frontmatter: tag '{tag}' inválida (use uma destas: {opcoes})")
 
 
 def checar_slug(campos, caminho, erros):
@@ -181,6 +201,7 @@ def checar(caminho):
 
     campos, inicio = ler_frontmatter(linhas)
     checar_frontmatter(campos, erros, avisos)
+    checar_tags(campos, erros)
     checar_slug(campos, caminho, erros)
 
     corpo = mascarar_codigo(linhas)

@@ -77,7 +77,7 @@ articles/
 | `descricao` | meta description do site, até ~160 caracteres                   |
 | `serie`     | nome do arquivo da série, sem extensão (ex.: `matematica-basica`) |
 | `ordem`     | posição na série                                                |
-| `tags`      | lista de tags                                                   |
+| `tags`      | uma tag só, a área do artigo, em lista e com acento: `[física]`, `[matemática]` ou `[ciência da computação]`. A lista de opções fica em `scripts/checagens.py` |
 | `data`      | data de publicação (`AAAA-MM-DD`)                                |
 | `status`    | `rascunho`, `em-revisao` ou `pronto`                            |
 
