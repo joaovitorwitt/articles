@@ -12,6 +12,7 @@ import subprocess
 import tempfile
 import threading
 import unittest
+from datetime import date
 from email import message_from_bytes
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
@@ -40,6 +41,13 @@ Texto com figura.
 class Site(BaseHTTPRequestHandler):
     resposta = (200, {})
     pedidos = []
+    no_ar = set()
+    consultas = []
+
+    def do_GET(self):
+        Site.consultas.append(self.path)
+        self.send_response(200 if self.path in Site.no_ar else 404)
+        self.end_headers()
 
     def do_POST(self):
         corpo = self.rfile.read(int(self.headers["Content-Length"]))
@@ -72,6 +80,8 @@ class TestePublicar(unittest.TestCase):
         self.addCleanup(servidor.server_close)
         self.addCleanup(servidor.shutdown)
         Site.pedidos = []
+        Site.consultas = []
+        Site.no_ar = set()
         Site.resposta = (200, {"id": 1, "slug": "um", "url": "/articles/um", "created": True, "warnings": []})
 
         ambiente = {
@@ -103,9 +113,10 @@ class TestePublicar(unittest.TestCase):
         comando = ["git", "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false", *args]
         return subprocess.run(comando, cwd=self.raiz, check=True, capture_output=True, text=True).stdout.strip()
 
-    def commitar(self):
+    def commitar(self, quando="2026-12-01T12:00:00-03:00"):
         self.git("add", "-A")
-        self.git("commit", "-q", "-m", "x")
+        with mock.patch.dict(os.environ, {"GIT_AUTHOR_DATE": quando, "GIT_COMMITTER_DATE": quando}):
+            self.git("commit", "-q", "--allow-empty", "-m", "x")
         return self.git("rev-parse", "HEAD")
 
     def test_envia_artigo_imagens_usadas_capa_e_slug(self):
@@ -217,6 +228,119 @@ class TestePublicar(unittest.TestCase):
         self.commitar()
         with self.assertRaises(publicar.ErroPublicacao):
             self.rodar(desde="0" * 40)
+
+
+class TesteTravaDeData(TestePublicar.__base__):
+    """Artigo novo só vai ao ar com data pelo menos 3 dias depois de virar 'pronto'."""
+
+    setUp = TestePublicar.setUp
+    criar = TestePublicar.criar
+    rodar = TestePublicar.rodar
+    git = TestePublicar.git
+    commitar = TestePublicar.commitar
+
+    def iniciar(self):
+        self.git("init", "-q", "-b", "main")
+        hoje = mock.patch.object(publicar, "hoje_em_brasilia", return_value=date(2026, 12, 1))
+        hoje.start()
+        self.addCleanup(hoje.stop)
+        return self.commitar()
+
+    def escrever(self, data, nome="um", status="pronto", texto=ARTIGO, quando="2026-12-01T12:00:00-03:00"):
+        self.criar(nome, slug=nome, status=status, texto=texto.replace('"2026-12-11"', f'"{data}"'))
+        return self.commitar(quando)
+
+    def test_data_proxima_recusa_o_push_inteiro(self):
+        antes = self.iniciar()
+        self.escrever("2026-12-20", nome="outro")
+        depois = self.escrever("2026-12-02")
+        codigo, saida = self.rodar(desde=antes, ate=depois)
+        self.assertEqual(codigo, 1)
+        self.assertIn("[ERRO] _2026/um: 'data' 2026-12-02", saida)
+        self.assertIn("A primeira data aceita é 2026-12-04", saida)
+        self.assertEqual(Site.pedidos, [])
+
+    def test_limite_de_tres_dias(self):
+        antes = self.iniciar()
+        for data, esperado in (("2026-12-03", 1), ("2026-12-04", 0), ("2026-12-04T09:00:00", 0)):
+            with self.subTest(data=data):
+                depois = self.escrever(data)
+                self.assertEqual(self.rodar(desde=antes, ate=depois)[0], esperado)
+
+    def test_dry_run_tambem_trava(self):
+        antes = self.iniciar()
+        depois = self.escrever("2026-12-02")
+        with mock.patch.dict(os.environ, {"PORTFOLIO_PUBLISH_TOKEN": ""}):
+            codigo, saida = self.rodar(desde=antes, ate=depois, dry_run=True)
+        self.assertEqual(codigo, 1)
+        self.assertIn("primeira data aceita", saida)
+
+    def test_recusado_continua_recusado_ate_trocar_a_data(self):
+        self.iniciar()
+        recusado = self.escrever("2026-12-02")
+        depois = self.escrever("2026-12-02", texto=ARTIGO + "Correção.\n", quando="2026-12-02T12:00:00-03:00")
+        self.assertEqual(self.rodar(desde=recusado, ate=depois)[0], 1)
+        corrigido = self.escrever("2026-12-07", quando="2026-12-02T13:00:00-03:00")
+        codigo, saida = self.rodar(desde=depois, ate=corrigido)
+        self.assertEqual(codigo, 0, saida)
+        self.assertEqual(len(Site.pedidos), 1)
+
+    def test_correcao_em_artigo_agendado_perto_de_sair(self):
+        self.iniciar()
+        agendado = self.escrever("2026-12-07")
+        depois = self.escrever("2026-12-07", texto=ARTIGO + "Correção.\n", quando="2026-12-06T12:00:00-03:00")
+        codigo, saida = self.rodar(desde=agendado, ate=depois)
+        self.assertEqual(codigo, 0, saida)
+        self.assertEqual(Site.consultas, [])
+
+    def test_artigo_no_ar_passa_mesmo_com_a_data_trocada(self):
+        antes = self.iniciar()
+        depois = self.escrever("2026-11-20")
+        Site.no_ar = {"/articles/um"}
+        codigo, saida = self.rodar(desde=antes, ate=depois)
+        self.assertEqual(codigo, 0, saida)
+        self.assertEqual((Site.consultas, len(Site.pedidos)), (["/articles/um"], 1))
+
+    def test_sem_site_recusa_com_o_motivo(self):
+        antes = self.iniciar()
+        depois = self.escrever("2026-12-02")
+        casos = [
+            ("", "falta configurar PORTFOLIO_URL"),
+            ("http://127.0.0.1:1", "não deu para falar com o site"),
+            ("site-sem-https", "não deu para falar com o site"),
+        ]
+        for url, motivo in casos:
+            with self.subTest(url=url), mock.patch.dict(os.environ, {"PORTFOLIO_URL": url}):
+                codigo, saida = self.rodar(desde=antes, ate=depois)
+                self.assertEqual(codigo, 1)
+                self.assertIn("A primeira data aceita é 2026-12-04", saida)
+                self.assertIn(motivo, saida)
+
+    def test_publicacao_manual_nao_trava(self):
+        self.iniciar()
+        self.escrever("2026-12-02")
+        codigo, saida = self.rodar("_2026/um")
+        self.assertEqual(codigo, 0, saida)
+        self.assertEqual(Site.consultas, [])
+
+    def test_dia_do_commit_e_o_de_brasilia(self):
+        antes = self.iniciar()
+        # 01h UTC do dia 2 ainda é dia 1 em Brasília.
+        depois = self.escrever("2026-12-04", quando="2026-12-02T01:00:00+00:00")
+        codigo, saida = self.rodar(desde=antes, ate=depois)
+        self.assertEqual(codigo, 0, saida)
+
+    def test_conta_o_dia_do_merge_e_nao_o_do_branch(self):
+        antes = self.iniciar()
+        self.git("checkout", "-q", "-b", "artigo")
+        self.escrever("2026-12-05")
+        self.git("checkout", "-q", "main")
+        with mock.patch.dict(os.environ, {"GIT_COMMITTER_DATE": "2026-12-03T12:00:00-03:00"}):
+            self.git("merge", "-q", "--no-ff", "-m", "merge", "artigo")
+        depois = self.git("rev-parse", "HEAD")
+        codigo, saida = self.rodar(desde=antes, ate=depois)
+        self.assertEqual(codigo, 1)
+        self.assertEqual(publicar.dia_de_entrada("_2026/um", date(2026, 12, 5), depois, self.raiz), date(2026, 12, 3))
 
 
 class TesteSlug(unittest.TestCase):

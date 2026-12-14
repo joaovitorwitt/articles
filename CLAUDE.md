@@ -78,10 +78,20 @@ articles/
 | `serie`     | nome do arquivo da série, sem extensão (ex.: `matematica-basica`) |
 | `ordem`     | posição na série                                                |
 | `tags`      | uma tag só, a área do artigo, em lista e com acento: `[física]`, `[matemática]` ou `[ciência da computação]`. A lista de opções fica em `scripts/checagens.py` |
-| `data`      | data de publicação (`AAAA-MM-DD`)                                |
+| `data`      | data de publicação (`AAAA-MM-DD`; sem hora, vai ao ar às 9h de Brasília). Ver "Data de publicação" |
 | `status`    | `rascunho`, `em-revisao` ou `pronto`                            |
 
 Um artigo só vai para `pronto` sem nenhum apontamento `bloqueante` aberto na última revisão.
+
+### Data de publicação
+
+Todo artigo novo vai ao ar com data futura, para o autor ter tempo de ler antes.
+
+- A `data` é escolhida quando o artigo vira `pronto`: no mínimo 3 dias depois (dois dias inteiros para ler).
+- O ritmo é um artigo por semana, às segundas: use a próxima segunda livre (sem outro artigo) que respeite o mínimo.
+- Correção de artigo já publicado mantém a `data` original.
+
+O `publicar.py` recusa, no push, artigo novo com data mais próxima que isso. Só o autor publica antes, à mão (ver [README.md](README.md#publicação)).
 
 ## Fluxo de trabalho
 
@@ -90,6 +100,6 @@ Um artigo só vai para `pronto` sem nenhum apontamento `bloqueante` aberto na ú
 3. Escrever o artigo com a skill `escrever-artigo`, que pesquisa as fontes, escreve na voz do autor e roda o ciclo de revisão.
 4. Revisar com a skill `revisar-artigo`, que gera `revisoes/vN.md`, e aplicar as correções. Repetir até não sobrar apontamento.
 5. Deixar em `em-revisao`, fazer a capa (padrão no guia de estilo), commitar e avisar o autor.
-6. Com a revisão zerada: `status: pronto`, atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue. Não precisa esperar a leitura do autor. O merge na `main` publica no site.
+6. Com a revisão zerada: `status: pronto`, `data` pela regra de [Data de publicação](#data-de-publicação), atualizar o arquivo da série com o que o artigo apresentou, fazer o merge na `main` e fechar a issue. Não precisa esperar a leitura do autor. O merge na `main` envia ao site, que mostra o artigo na `data`.
 7. Conferir se a Action "Publicar no site" passou (`gh run list --workflow publicar.yml`). Se falhou, corrigir a causa e republicar (ver [README.md](README.md#publicação)).
 
