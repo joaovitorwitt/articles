@@ -579,5 +579,3 @@ Kronecker dizia que Deus criou os inteiros. Talvez. Mas as regras que nos deixam
 Nos próximos artigos da série, essas regras vão estar por trás de cada conta. Agora que você sabe de onde elas vêm, nenhum sinal vai te pegar desprevenido.
 
 Até a próxima!
-
-(exemplo)
