@@ -32,6 +32,14 @@ python scripts/checagens.py _2026/axiomas/artigo.md
 
 Verifica frontmatter, slug (formato e repetição), tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes, ocorrências de "no qual" e vícios de escrita de IA listados no guia de estilo. Sai com código 1 se encontrar erro.
 
+Em todo pull request, o job `checagens` da Action [Checagens](.github/workflows/checagens.yml) roda:
+
+1. os testes dos scripts;
+2. o `checagens.py` em todos os artigos, inclusive os rascunhos, e só falha depois de checar todos;
+3. o `publicar.py --dry-run` entre a base e o commit de merge do PR, que mostra no log o que o merge publicaria, com a mesma trava de data dos artigos novos.
+
+Nada é enviado ao site: o job não recebe o `PORTFOLIO_PUBLISH_TOKEN`.
+
 ## Publicação
 
 Todo push na `main` que mexe no `artigo.md` ou nas `imagens/` de um artigo roda a Action [Publicar no site](.github/workflows/publicar.yml). Ela envia ao site os artigos alterados que estão com `status: pronto`; os outros são ignorados, com aviso no log. O site reconhece o artigo pelo `slug`: se já existe, atualiza; se não, cria. A `data` no futuro agenda a publicação.
