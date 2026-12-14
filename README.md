@@ -36,6 +36,8 @@ Verifica frontmatter, slug (formato e repetição), tamanho da descrição, lemb
 
 Todo push na `main` que mexe no `artigo.md` ou nas `imagens/` de um artigo roda a Action [Publicar no site](.github/workflows/publicar.yml). Ela envia ao site os artigos alterados que estão com `status: pronto`; os outros são ignorados, com aviso no log. O site reconhece o artigo pelo `slug`: se já existe, atualiza; se não, cria. A `data` no futuro agenda a publicação.
 
+Todo artigo novo vai ao ar com data futura, de preferência na próxima segunda livre; só a data, sem hora, vale como 9h de Brasília. No push, o `publicar.py` exige que a `data` seja pelo menos 3 dias depois do dia em que o artigo virou `pronto` (o dia do commit em Brasília) e, se não for, não envia nada do push. Artigo que já está no ar passa sempre, então correções mantêm a `data` original. Para publicar antes, use a publicação à mão, que não tem essa trava.
+
 Um erro em qualquer artigo do push, seja das checagens ou a falta da capa, bloqueia o envio de todos.
 
 Para republicar um artigo à mão, use **Run workflow** na aba Actions ou:
@@ -44,7 +46,7 @@ Para republicar um artigo à mão, use **Run workflow** na aba Actions ou:
 gh workflow run publicar.yml -f pasta=_2026/axiomas
 ```
 
-Para ver o que seria enviado, sem chamar o site:
+Para ver o que seria enviado, sem enviar:
 
 ```sh
 python scripts/publicar.py --dry-run _2026/axiomas

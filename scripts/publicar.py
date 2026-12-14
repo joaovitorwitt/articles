@@ -6,7 +6,11 @@ Uso:
     python scripts/publicar.py --desde <commit> --ate <commit>
                                                               publica as pastas alteradas entre os dois
 
-Lê PORTFOLIO_URL e PORTFOLIO_PUBLISH_TOKEN do ambiente (o --dry-run não precisa deles).
+Lê PORTFOLIO_URL e PORTFOLIO_PUBLISH_TOKEN do ambiente (o --dry-run não precisa do token).
+
+Com --desde, também com --dry-run, artigo novo só passa com 'data' pelo menos 3 dias depois do dia em
+que virou 'pronto', contado pelo commit. Artigo que já está no ar passa sempre, e é para saber isso que
+a trava consulta PORTFOLIO_URL. Publicar uma pasta à mão não tem trava.
 O site atualiza o artigo que já tem o mesmo slug, então publicar de novo não duplica nada.
 Sai com código 1 se algum artigo não puder ser publicado.
 """
@@ -21,6 +25,7 @@ import sys
 import urllib.error
 import urllib.request
 import uuid
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import NamedTuple
 from urllib.parse import unquote, urljoin, urlsplit
@@ -31,6 +36,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 PASTA_ARTIGO = re.compile(r"_[^/]+/[^/]+")
 ALTERACAO = re.compile(rf"({PASTA_ARTIGO.pattern})/(?:artigo\.md|imagens/.+)")
 TEMPO_LIMITE = 120  # segundos; o site renderiza o artigo e sobe as imagens antes de responder
+BRASILIA = timezone(timedelta(hours=-3))  # fixo: no Windows, o zoneinfo depende do pacote tzdata
+ANTECEDENCIA = timedelta(days=3)  # dois dias inteiros para ler antes de o artigo ir ao ar
 
 
 class ErroPublicacao(Exception):
@@ -195,8 +202,87 @@ def ler_configuracao():
     return url_site, token
 
 
-def preparar(pastas, raiz=RAIZ):
-    """Checa todas as pastas antes de enviar qualquer uma. Devolve ([(pasta, pacote)], houve erro)."""
+def hoje_em_brasilia():
+    return datetime.now(BRASILIA).date()
+
+
+def ler_dia(valor):
+    """O dia de um campo 'data', com ou sem hora; None se não for uma data."""
+    try:
+        return date.fromisoformat(checagens.sem_aspas(valor)[:10])
+    except ValueError:
+        return None
+
+
+def rodar_git(raiz, *args):
+    resultado = subprocess.run(["git", *args], cwd=raiz, capture_output=True, encoding="utf-8", errors="replace")
+    if resultado.returncode:
+        raise ErroPublicacao(f"git {args[0]} falhou: {resultado.stderr.strip()}")
+    return resultado.stdout
+
+
+def dia_de_entrada(pasta, dia, ate, raiz=RAIZ):
+    """Dia, em Brasília, do commit em que o artigo passou a estar 'pronto' com essa data.
+
+    Segue o primeiro pai a partir de 'ate', então conta o merge na main, e não os commits do branch.
+    Devolve None se a versão em 'ate' não for essa.
+    """
+    caminho = f"{pasta}/artigo.md"
+    entrada = None
+    for linha in rodar_git(raiz, "log", "--first-parent", "--format=%H %ct", ate, "--", caminho).splitlines():
+        commit, instante = linha.split()
+        try:
+            texto = rodar_git(raiz, "show", f"{commit}:{caminho}")
+        except ErroPublicacao:  # o commit apagou o artigo
+            break
+        campos = checagens.ler_frontmatter(texto.splitlines())[0] or {}
+        if checagens.sem_aspas(campos.get("status", "")) != "pronto" or ler_dia(campos.get("data", "")) != dia:
+            break
+        entrada = datetime.fromtimestamp(int(instante), BRASILIA).date()
+    return entrada
+
+
+def motivo_fora_do_ar(slug):
+    """None se o site já mostra o artigo; senão, por que não deu para confirmar isso."""
+    url_site = os.environ.get("PORTFOLIO_URL", "").strip().rstrip("/")
+    if not url_site:
+        return "falta configurar PORTFOLIO_URL"
+    try:
+        pedido = urllib.request.Request(f"{url_site}/articles/{slug}", headers={"User-Agent": "articles-publicar"})
+        with urllib.request.build_opener(SemRedirecionar).open(pedido, timeout=TEMPO_LIMITE) as resposta:
+            codigo = resposta.status
+    except urllib.error.HTTPError as erro:
+        with erro:
+            codigo = erro.code
+    except (OSError, ValueError) as erro:  # ValueError: PORTFOLIO_URL sem https://
+        return f"não deu para falar com o site: {erro}"
+    return None if codigo == 200 else f"o site respondeu {codigo} para /articles/{slug}"
+
+
+def travar_data(pasta, slug, ate, raiz=RAIZ):
+    """Mensagem de recusa para um artigo novo com data próxima demais; None se ele pode ser enviado."""
+    campos, _ = checagens.ler_frontmatter((raiz / pasta / "artigo.md").read_text(encoding="utf-8").splitlines())
+    dia = ler_dia(campos["data"])
+    entrada = dia and dia_de_entrada(pasta, dia, ate, raiz)
+    if entrada and dia >= entrada + ANTECEDENCIA:
+        return None
+    motivo = motivo_fora_do_ar(slug)
+    if motivo is None:
+        return None
+    # Trocar a data exige um commit novo, então a conta nunca começa antes de hoje.
+    primeira = max(entrada or date.min, hoje_em_brasilia()) + ANTECEDENCIA
+    problema = f"'data' {dia} está perto demais para um artigo novo" if dia else "'data' precisa ser AAAA-MM-DD"
+    return (
+        f"{problema}. A primeira data aceita é {primeira}. "
+        f"Se o artigo já está no ar, não deu para confirmar: {motivo}."
+    )
+
+
+def preparar(pastas, raiz=RAIZ, ate=None):
+    """Checa todas as pastas antes de enviar qualquer uma. Devolve ([(pasta, pacote)], houve erro).
+
+    Com 'ate', o último commit do push, vale a trava de data dos artigos novos.
+    """
     prontos, falhou = [], False
     for pasta in pastas:
         artigo = raiz / pasta / "artigo.md"
@@ -215,7 +301,12 @@ def preparar(pastas, raiz=RAIZ):
             registrar("AVISO", f"{pasta}: {aviso}")
         if not erros:
             try:
-                prontos.append((pasta, montar_pacote(raiz / pasta)))
+                pacote = montar_pacote(raiz / pasta)
+                recusa = ate and travar_data(pasta, pacote.slug, ate, raiz)
+                if recusa:
+                    erros = [recusa]
+                else:
+                    prontos.append((pasta, pacote))
             except ErroPublicacao as erro:
                 erros = [str(erro)]
         for erro in erros:
@@ -243,7 +334,7 @@ def executar(args, raiz=RAIZ):
         print("Nenhum artigo alterado.")
         return 0
 
-    prontos, falhou = preparar(pastas, raiz)
+    prontos, falhou = preparar(pastas, raiz, args.ate if args.desde else None)
     if args.dry_run:
         for pasta, pacote in prontos:
             mostrar(pasta, pacote)
@@ -280,7 +371,7 @@ def main(argv=None):
     parser.add_argument("pastas", nargs="*", help="pastas dos artigos, ex.: _2026/axiomas")
     parser.add_argument("--desde", help="commit anterior; publica as pastas alteradas até --ate")
     parser.add_argument("--ate", default="HEAD", help="commit final da comparação (padrão: HEAD)")
-    parser.add_argument("--dry-run", action="store_true", help="mostra o que seria enviado, sem chamar o site")
+    parser.add_argument("--dry-run", action="store_true", help="mostra o que seria enviado, sem enviar")
     args = parser.parse_args(argv)
     if bool(args.pastas) == bool(args.desde):
         parser.error("informe as pastas ou --desde, um dos dois")
