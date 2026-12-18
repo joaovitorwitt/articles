@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+<title id="t">Três barras divididas em seis partes: um meio são três sextos, um terço são dois sextos e a soma dá cinco sextos</title>
+<rect width="640" height="330" fill="#fff"/>
+<rect x="200" y="30" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="262" y="30" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="324" y="30" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="386" y="30" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="448" y="30" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="510" y="30" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<text x="60" y="48.0" font-size="22" fill="#2d3748" text-anchor="middle">1</text><line x1="49" y1="54.0" x2="71" y2="54.0" stroke="#2d3748" stroke-width="1.5"/><text x="60" y="76.0" font-size="22" fill="#2d3748" text-anchor="middle">2</text>
+<text x="100" y="62.0" font-size="22" fill="#2d3748" text-anchor="middle">=</text>
+<text x="140" y="48.0" font-size="22" fill="#2d3748" text-anchor="middle">3</text><line x1="129" y1="54.0" x2="151" y2="54.0" stroke="#2d3748" stroke-width="1.5"/><text x="140" y="76.0" font-size="22" fill="#2d3748" text-anchor="middle">6</text>
+<rect x="200" y="130" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="262" y="130" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="324" y="130" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="386" y="130" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="448" y="130" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="510" y="130" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<text x="60" y="148.0" font-size="22" fill="#2d3748" text-anchor="middle">1</text><line x1="49" y1="154.0" x2="71" y2="154.0" stroke="#2d3748" stroke-width="1.5"/><text x="60" y="176.0" font-size="22" fill="#2d3748" text-anchor="middle">3</text>
+<text x="100" y="162.0" font-size="22" fill="#2d3748" text-anchor="middle">=</text>
+<text x="140" y="148.0" font-size="22" fill="#2d3748" text-anchor="middle">2</text><line x1="129" y1="154.0" x2="151" y2="154.0" stroke="#2d3748" stroke-width="1.5"/><text x="140" y="176.0" font-size="22" fill="#2d3748" text-anchor="middle">6</text>
+<rect x="200" y="230" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="262" y="230" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="324" y="230" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="386" y="230" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="448" y="230" width="62" height="44" fill="#2b6cb0" stroke="#2d3748" stroke-width="1.5"/>
+<rect x="510" y="230" width="62" height="44" fill="#fff" stroke="#2d3748" stroke-width="1.5"/>
+<text x="80" y="262.0" font-size="20" fill="#2d3748" text-anchor="middle">soma</text>
+<text x="140" y="248.0" font-size="22" fill="#2d3748" text-anchor="middle">5</text><line x1="129" y1="254.0" x2="151" y2="254.0" stroke="#2d3748" stroke-width="1.5"/><text x="140" y="276.0" font-size="22" fill="#2d3748" text-anchor="middle">6</text>
+<line x1="200" y1="202" x2="572" y2="202" stroke="#2d3748" stroke-width="1" stroke-dasharray="5 4"/>
+</svg>

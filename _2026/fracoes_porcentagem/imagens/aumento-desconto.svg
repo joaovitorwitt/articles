@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+<title id="t">Barras de 200, 220 e 198 reais: o aumento de 10 por cento soma 20 e o desconto de 10 por cento tira 22, e o preço final fica 2 abaixo de 200</title>
+<rect width="640" height="370" fill="#fff"/>
+<text x="116" y="72.0" font-size="20" fill="#2d3748" text-anchor="end">antes</text>
+<rect x="130" y="40" width="300.0" height="50" fill="#2b6cb0"/>
+<path d="M148,36 l-6,29.0 l6,0 l-6,29.0" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="290.0" y="72.0" font-size="20" fill="#fff" text-anchor="middle">200</text>
+<text x="116" y="172.0" font-size="20" fill="#2d3748" text-anchor="end">+10%</text>
+<rect x="130" y="140" width="400.0" height="50" fill="#2b6cb0"/>
+<path d="M148,136 l-6,29.0 l6,0 l-6,29.0" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="290.0" y="172.0" font-size="20" fill="#fff" text-anchor="middle">220</text>
+<rect x="430.0" y="140" width="100.0" height="50" fill="#90cdf4"/>
+<text x="480.0" y="172.0" font-size="20" fill="#2d3748" text-anchor="middle">+20</text>
+<text x="116" y="272.0" font-size="20" fill="#2d3748" text-anchor="end">−10%</text>
+<rect x="130" y="240" width="290.0" height="50" fill="#2b6cb0"/>
+<path d="M148,236 l-6,29.0 l6,0 l-6,29.0" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="285.0" y="272.0" font-size="20" fill="#fff" text-anchor="middle">198</text>
+<rect x="420.0" y="240" width="110.0" height="50" fill="#fff" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="481.0" y="272.0" font-size="20" fill="#2d3748" text-anchor="middle">−22</text>
+<text x="425.0" y="318" font-size="18" fill="#2d3748" text-anchor="end">faltam 2 para os 200</text>
+<line x1="430.0" y1="25" x2="430.0" y2="298" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>
