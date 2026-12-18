@@ -12,3 +12,14 @@ status: rascunho
 
 ## Introdução
 
+## Resumo
+
+## Exercícios
+
+## Concluindo
+
+Até a próxima!
+
+## Fontes
+
+- [Nome da fonte](https://endereco-da-fonte): o que ela sustenta no texto.

@@ -18,7 +18,7 @@ Argumentos: **título** e **série** (nome do arquivo em `series/`, sem extensã
    - `_<AAAA>/<nome_curto>/artigo.md` a partir de `_templates/artigo.md`, preenchendo `titulo` com o título, `slug` com o título em minúsculas, sem acentos nem pontuação e com hífens no lugar dos espaços (ex.: `os-atomos-da-aritmetica-divisibilidade-e-numeros-primos`), `serie` com a série, `ordem` com o próximo número da série, `tags` com uma tag só, a área do artigo (`[física]`, `[matemática]` ou `[ciência da computação]`, com acento), e `status: rascunho`. Apague o comentário das opções de tag. Deixe `descricao` e `data` como no template; eles são preenchidos na escrita (skill `escrever-artigo`).
    - `_<AAAA>/<nome_curto>/imagens/.gitkeep`
    - `_<AAAA>/<nome_curto>/revisoes/.gitkeep`
-6. **Série:** em `series/<serie>.md`, adicione uma linha na tabela "Artigos planejados" (ordem, título, pasta, `rascunho`) e uma subseção vazia em "O que cada artigo apresentou" (`### <ordem>. <título> (\`_<AAAA>/<nome_curto>\`), ainda não publicado`). Se o artigo já estava planejado na tabela, atualize a linha em vez de duplicar.
+6. **Série:** em `series/<serie>.md`, adicione uma linha na tabela "Artigos planejados" (ordem, título e pasta; o status fica só no frontmatter) e uma subseção vazia em "O que cada artigo apresentou" (`### <ordem>. <título> (\`_<AAAA>/<nome_curto>\`), ainda não publicado`). Se o artigo já estava planejado na tabela, atualize a linha em vez de duplicar.
 7. **Resumo:** mostre os caminhos criados e o trecho alterado da série.
 
 Não escreva conteúdo no corpo do artigo além do que o template já traz.

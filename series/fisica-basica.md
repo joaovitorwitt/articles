@@ -2,14 +2,14 @@
 
 Física para o mesmo público da matemática básica, sempre a partir do que a trilha já apresentou. Os artigos se intercalam com `matematica-basica` e `computacao` numa trilha linear (ver `series/matematica-basica.md`).
 
-O revisor usa este arquivo para apontar conceito usado antes de ser apresentado e notação ou termo que mudou entre artigos. Atualize a seção do artigo quando ele for para `pronto`.
+O revisor usa este arquivo para apontar conceito usado antes de ser apresentado e notação ou termo que mudou entre artigos. Atualize a seção do artigo quando ele for para `pronto`. O status de cada artigo fica só no frontmatter dele.
 
 ## Artigos planejados
 
-| Ordem | Artigo | Pasta | Status |
-|-------|--------|-------|--------|
-| 1 | Quantos grãos de areia cabem no universo? Notação científica e o SI ([#4](https://github.com/joaovitorwitt/articles/issues/4)) | `_2026/notacao_cientifica_si` | pronto |
-| 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` | pronto |
+| Ordem | Artigo | Pasta |
+|-------|--------|-------|
+| 1 | Quantos grãos de areia cabem no universo? Notação científica e o SI ([#4](https://github.com/joaovitorwitt/articles/issues/4)) | `_2026/notacao_cientifica_si` |
+| 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` |
 
 ## O que cada artigo apresentou
 
