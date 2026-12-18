@@ -9,7 +9,7 @@ Uso:
 Lê PORTFOLIO_URL e PORTFOLIO_PUBLISH_TOKEN do ambiente (o --dry-run não precisa do token).
 
 Com --desde, também com --dry-run, artigo novo só passa com 'data' pelo menos 3 dias depois do dia em
-que virou 'pronto', contado pelo commit. Artigo que já está no ar passa sempre, e é para saber isso que
+que virou 'pronto', contado pelo commit. ANTECEDENCIA_DIAS no ambiente troca os 3 dias (0 desliga a trava). Artigo que já está no ar passa sempre, e é para saber isso que
 a trava consulta PORTFOLIO_URL. Publicar uma pasta à mão não tem trava.
 O site atualiza o artigo que já tem o mesmo slug, então publicar de novo não duplica nada.
 Sai com código 1 se algum artigo não puder ser publicado.
@@ -37,7 +37,7 @@ PASTA_ARTIGO = re.compile(r"_[^/]+/[^/]+")
 ALTERACAO = re.compile(rf"({PASTA_ARTIGO.pattern})/(?:artigo\.md|imagens/.+)")
 TEMPO_LIMITE = 120  # segundos; o site renderiza o artigo e sobe as imagens antes de responder
 BRASILIA = timezone(timedelta(hours=-3))  # fixo: no Windows, o zoneinfo depende do pacote tzdata
-ANTECEDENCIA = timedelta(days=3)  # dois dias inteiros para ler antes de o artigo ir ao ar
+ANTECEDENCIA_PADRAO = 3  # dias: dois dias inteiros para ler antes de o artigo ir ao ar
 
 
 class ErroPublicacao(Exception):
@@ -259,18 +259,29 @@ def motivo_fora_do_ar(slug):
     return None if codigo == 200 else f"o site respondeu {codigo} para /articles/{slug}"
 
 
+def antecedencia():
+    """Dias entre virar 'pronto' e ir ao ar. A variable ANTECEDENCIA_DIAS do repositório troca o padrão."""
+    valor = os.environ.get("ANTECEDENCIA_DIAS", "").strip()
+    if not valor:
+        return timedelta(days=ANTECEDENCIA_PADRAO)
+    if not valor.isdigit():
+        raise ErroPublicacao(f"ANTECEDENCIA_DIAS precisa ser um número de dias, não {valor!r}")
+    return timedelta(days=int(valor))
+
+
 def travar_data(pasta, slug, ate, raiz=RAIZ):
     """Mensagem de recusa para um artigo novo com data próxima demais; None se ele pode ser enviado."""
+    minimo = antecedencia()
     campos, _ = checagens.ler_frontmatter((raiz / pasta / "artigo.md").read_text(encoding="utf-8").splitlines())
     dia = ler_dia(campos["data"])
     entrada = dia and dia_de_entrada(pasta, dia, ate, raiz)
-    if entrada and dia >= entrada + ANTECEDENCIA:
+    if entrada and dia >= entrada + minimo:
         return None
     motivo = motivo_fora_do_ar(slug)
     if motivo is None:
         return None
     # Trocar a data exige um commit novo, então a conta nunca começa antes de hoje.
-    primeira = max(entrada or date.min, hoje_em_brasilia()) + ANTECEDENCIA
+    primeira = max(entrada or date.min, hoje_em_brasilia()) + minimo
     problema = f"'data' {dia} está perto demais para um artigo novo" if dia else "'data' precisa ser AAAA-MM-DD"
     return (
         f"{problema}. A primeira data aceita é {primeira}. "

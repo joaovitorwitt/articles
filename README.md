@@ -44,7 +44,7 @@ Nada é enviado ao site: o job não recebe o `PORTFOLIO_PUBLISH_TOKEN`.
 
 Todo push na `main` que mexe no `artigo.md` ou nas `imagens/` de um artigo roda a Action [Publicar no site](.github/workflows/publicar.yml). Ela envia ao site os artigos alterados que estão com `status: pronto`; os outros são ignorados, com aviso no log. O site reconhece o artigo pelo `slug`: se já existe, atualiza; se não, cria. A `data` no futuro agenda a publicação.
 
-Todo artigo novo vai ao ar com data futura, de preferência na próxima segunda livre; só a data, sem hora, vale como 9h de Brasília. No push, o `publicar.py` exige que a `data` seja pelo menos 3 dias depois do dia em que o artigo virou `pronto` (o dia do commit em Brasília) e, se não for, não envia nada do push. Artigo que já está no ar passa sempre, então correções mantêm a `data` original. Para publicar antes, use a publicação à mão, que não tem essa trava.
+Todo artigo novo vai ao ar com data futura, de preferência na próxima segunda livre; só a data, sem hora, vale como 9h de Brasília. No push, o `publicar.py` exige que a `data` seja pelo menos 3 dias depois do dia em que o artigo virou `pronto` (o dia do commit em Brasília) e, se não for, não envia nada do push. Artigo que já está no ar passa sempre, então correções mantêm a `data` original. Para publicar antes, use a publicação à mão, que não tem essa trava. Os 3 dias mudam com a variable `ANTECEDENCIA_DIAS` do repositório (`0` desliga a trava); sem ela, vale 3.
 
 Um erro em qualquer artigo do push, seja das checagens ou a falta da capa, bloqueia o envio de todos.
 
@@ -62,4 +62,4 @@ python scripts/publicar.py --dry-run _2026/axiomas
 
 Testes: `python -m unittest discover -s scripts`.
 
-A Action usa a variable `PORTFOLIO_URL` (endereço do site) e o secret `PORTFOLIO_PUBLISH_TOKEN`, em Settings → Secrets and variables → Actions. Tirar um artigo do site continua manual, no `/admin`.
+A Action usa a variable `PORTFOLIO_URL` (endereço do site), a variable opcional `ANTECEDENCIA_DIAS` e o secret `PORTFOLIO_PUBLISH_TOKEN`, em Settings → Secrets and variables → Actions. Tirar um artigo do site continua manual, no `/admin`.

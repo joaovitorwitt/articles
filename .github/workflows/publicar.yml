@@ -40,6 +40,7 @@ jobs:
         env:
           PORTFOLIO_URL: ${{ vars.PORTFOLIO_URL }}
           PORTFOLIO_PUBLISH_TOKEN: ${{ secrets.PORTFOLIO_PUBLISH_TOKEN }}
+          ANTECEDENCIA_DIAS: ${{ vars.ANTECEDENCIA_DIAS }}
           PASTA: ${{ inputs.pasta }}
           ANTES: ${{ github.event.before }}
           DEPOIS: ${{ github.sha }}

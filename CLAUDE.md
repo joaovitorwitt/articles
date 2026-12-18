@@ -92,7 +92,9 @@ Todo artigo novo vai ao ar com data futura, para o autor ter tempo de ler antes.
 - O ritmo é um artigo por semana, às segundas: use a próxima segunda livre (sem outro artigo) que respeite o mínimo.
 - Correção de artigo já publicado mantém a `data` original.
 
-O `publicar.py` recusa, no push, artigo novo com data mais próxima que isso. Só o autor publica antes, à mão (ver [README.md](README.md#publicação)).
+> **Exceção em vigor (desde 17/12/2026):** para limpar a fila, os artigos novos saem com a `data` do dia em que viram `pronto`, sem janela. A variable `ANTECEDENCIA_DIAS` do repositório está em `0`. Depois o autor acerta as datas à mão e apaga a variable, e a regra acima volta a valer.
+
+O `publicar.py` recusa, no push, artigo novo com data mais próxima que isso (ou que `ANTECEDENCIA_DIAS`). Só o autor publica antes, à mão (ver [README.md](README.md#publicação)).
 
 ## Fluxo de trabalho
 

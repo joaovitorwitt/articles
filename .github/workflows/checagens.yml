@@ -44,4 +44,5 @@ jobs:
       - name: Simular a publicação
         env:
           PORTFOLIO_URL: ${{ vars.PORTFOLIO_URL }}
+          ANTECEDENCIA_DIAS: ${{ vars.ANTECEDENCIA_DIAS }}
         run: python scripts/publicar.py --dry-run --desde HEAD^1 --ate HEAD
