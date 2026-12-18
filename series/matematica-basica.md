@@ -12,6 +12,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | `_2026/divisibilidade_primos` |
 | 3 | Por que um número elevado a zero dá 1? Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | `_2026/potencias_raizes` |
 | 4 | Subiu 10% e caiu 10%: voltou ao mesmo preço? Frações, razão e porcentagem ([#29](https://github.com/joaovitorwitt/articles/issues/29)) | `_2026/fracoes_porcentagem` |
+| 5 | Por que chutar errado dá a resposta certa? Equações e inequações do 1º grau ([#30](https://github.com/joaovitorwitt/articles/issues/30)) | `_2026/equacoes_1grau` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -57,3 +58,13 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** numerador, denominador, fração unitária, simplificar, multiplicação cruzada, razão, proporção, extremos, meios, diretamente e inversamente proporcionais, regra de três, porcentagem, fator, variação percentual, ponto percentual.
 - **Python:** `fractions.Fraction` (forma irredutível, denominador positivo), `Fraction(0.1)` contra `Fraction('0.1')`, `1.1 * 0.9` contra o fator exato.
 - **Fora do escopo, deixado para depois:** juros compostos (precisam de exponencial), resolver equações (gancho para o próximo artigo da série, equações e inequações do 1º grau), grandezas proporcionais em gráfico (funções).
+
+### 5. Por que chutar errado dá a resposta certa? Equações e inequações do 1º grau (`_2026/equacoes_1grau`)
+
+- **Conceitos:** equação, incógnita, solução (raiz), resolver; conferir na equação original; equações equivalentes; operar dos dois lados como balança (somar qualquer número, multiplicar por número diferente de zero); "passar para o outro lado" como somar o oposto ou multiplicar pelo inverso; equação do 1º grau $ax + b = 0$ com $a \neq 0$, coeficientes; o caso $a = 0$ (sem solução ou todo real); falsa posição; incógnita dos dois lados; eliminar frações multiplicando pelo mmc; isolar uma letra numa fórmula; roteiro de 5 passos para montar a equação de um problema; inequação; multiplicar por negativo vira o sentido; testar um ponto de dentro e um de fora; intervalos fechado, aberto, semiaberto e sem fim; $\pm\infty$ como símbolo, não número.
+- **Resultados provados:** $ax + b = 0$ com $a \neq 0$ tem solução única $-\frac{b}{a}$ (existência e unicidade); a falsa posição funciona em $a \cdot x = c$ (o resultado é proporcional ao chute) e falha quando há número somado; $t = \frac{v - v_0}{a}$ a partir de $v = v_0 + at$.
+- **História:** o problema de Ahmes (quantidade e sua quarta parte dão 15, chute 4, fator 3) e a falsa posição no Papiro de Rhind, sem o número do problema (o MacTutor dá 24 numa página e 26 noutra); al-Khwarizmi (por volta de 780 a 850), a Casa da Sabedoria de al-Mamun, *Hisab al-jabr w'al-muqabala*, *al-jabr* (completar) e *al-muqabala* (equilibrar), tudo em palavras, origem de "álgebra" e "algoritmo"; Recorde (1510–1558), *The Whetstone of Witte* (1557) e o sinal $=$.
+- **Notação:** $[a, b]$, $(a, b)$, $[a, b)$, $(a, b]$, $(a, +\infty)$, $(-\infty, b]$, com o aviso de $]a, b[$; $\Rightarrow$ entre passos; justificativas em prosa (o site não renderiza `aligned`).
+- **Termos:** equação, incógnita, solução, raiz, equações equivalentes, coeficiente, equação do 1º grau, falsa posição, inequação, intervalo fechado, aberto, $\pm\infty$.
+- **Python:** uma função `resolve(a, b)` com `Fraction` e os três casos do teorema; `7 * (29 / 7) - 29` dando `3.552713678800501e-15` com `float`.
+- **Fora do escopo, deixado para depois:** sistemas de equações, equação do 2º grau, módulo, gráfico da reta (gancho para funções e gráficos, o próximo da série).
