@@ -61,6 +61,7 @@ articles/
 │   ├── publicar.py              envia os artigos prontos para o site
 │   └── test_publicar.py         testes da publicação
 ├── .github/workflows/
+│   ├── checagens.yml            testes e checagens em todo PR
 │   └── publicar.yml             roda o publicar.py no merge na main
 └── .claude/skills/
     ├── escrever-artigo/SKILL.md
