@@ -16,8 +16,8 @@ Tirada dos artigos antigos do site (cinemática, medição de unidades, leis de 
 - **Termo novo em negrito** na primeira vez, já com a explicação.
 - **Ganchos internos e fechamento que retoma a abertura** ("Guarde isso, porque vamos provar essa regra mais adiante.").
 - **Quadros "Para programadores":** citação em bloco com título em negrito, para o que interessa ao leitor programador e o resto do público pode pular. *(Origem: notacao_cientifica_si, v4)*
-- **Estrutura fixa no fim:** Resumo (tabela, quando couber), Exercícios com respostas, Concluindo e "Até a próxima!".
-- **Tamanho:** de 2.000 a 3.500 palavras. O artigo de axiomas (cerca de 5.800 palavras) é a exceção.
+- **Estrutura fixa no fim:** Resumo (tabela, quando couber), Exercícios com respostas, Concluindo, "Até a próxima!" e a seção `## Fontes` (ver [Fontes](#fontes)).
+- **Tamanho:** de 2.000 a 3.500 palavras de **prosa**, contadas sem o frontmatter, as fórmulas em bloco, o código, as tabelas e as seções Exercícios e Fontes. Passar disso é aviso, não erro. O artigo de axiomas (cerca de 5.800 palavras) é a exceção. *(Origem: issue #18)*
 
 **Vícios de IA a evitar**
 
@@ -29,6 +29,23 @@ Tirada dos artigos antigos do site (cinemática, medição de unidades, leis de 
 - Listas com marcador onde caberia um parágrafo.
 - Conclusão que só repete o texto. O "Concluindo" fecha o raciocínio e aponta o próximo passo.
 
+## Fontes
+
+Todo artigo termina com a seção `## Fontes`, depois do "Até a próxima!". *(Origem: issue #18)*
+
+- Lista curta, de 4 a 10 itens, um por linha: `- [Nome da fonte](link): o que ela sustenta no texto.`
+- Entram as fontes que sustentam os fatos, datas, números e definições do artigo, de preferência as oficiais (ver `CLAUDE.md`).
+- A Wikipedia não entra como fonte única de um fato: pode ajudar a achar a fonte, mas o fato precisa de outra que o confirme.
+- A lista completa do que foi consultado fica na revisão v1; a seção do artigo traz só o que o leitor precisa para conferir.
+
+## Links entre artigos
+
+*(Origem: issue #18)*
+
+- Citar outro artigo da trilha já publicado é pôr o link `/articles/<slug>` na **primeira** menção; as seguintes ficam sem link.
+- O artigo que ainda não foi publicado é citado sem link, só pelo assunto.
+- "No próximo artigo" vem com o nome do assunto ("no próximo artigo, sobre as leis de Newton"), nunca só "no próximo".
+
 ## Capa
 
 Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos finos (cerca de 4 px numa largura de 1920), fonte serifada (Cambria Math nas fórmulas), muito espaço vazio e nenhum título escrito. O PNG tem 1920x1080 e é gerado a partir de um SVG; os dois ficam em `imagens/capa.svg` e `imagens/capa.png`. Uma única ideia do artigo, desenhada de forma mínima (no de axiomas: os conjuntos aninhados e $2 + 3 = 3 + 2$). *(Origem: axiomas, capa)*
@@ -38,6 +55,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - **Oposto** para o aditivo ($-a$) e **inverso** para o multiplicativo ($\frac{1}{a}$ ou $a^{-1}$). Nunca misturar. *(Origem: axiomas, v1 #17)*
 - Em $a^n$, **base** e **expoente** são os dois números e **potência** é o resultado. Na raiz $\sqrt[n]{a}$, **índice** e **radicando**. *(Origem: potencias_raizes, v4)*
 - Em notação científica, $a$ é o **coeficiente**, e não "mantissa", que fica para o ponto flutuante. *(Origem: notacao_cientifica_si, v4)*
+- Ponto flutuante: **mantissa** (não "significando"), **expoente**, **double** ou **precisão dupla**, e **épsilon da máquina** como a distância de $1$ ao próximo double ($\varepsilon = 2^{-52}$), avisando que alguns autores chamam de épsilon a metade disso. *(Origem: ponto_flutuante, v1)*
 - **Rapidez** é o módulo da velocidade, e **rapidez média** é a distância percorrida sobre o tempo. "Velocidade escalar média" não se usa, porque os livros dão a ela os dois sentidos. Ganhar ou perder rapidez se diz assim, e não "acelerar" ou "frear", quando o sinal da aceleração está em jogo. *(Origem: cinematica, v1 #7 e v2 #2)*
 
 ## Notação
@@ -54,6 +72,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - $-a^n$ quer dizer $-(a^n)$. Base negativa sempre entre parênteses: $(-2)^2$. *(Origem: potencias_raizes, v4)*
 - Índices ($p_1, p_2, \dots, p_k$) avisados na primeira vez que aparecem. *(Origem: divisibilidade_primos, v1 #5)*
 - Notação científica: $a \times 10^n$, com `\times` e $1 \leq |a| < 10$. *(Origem: notacao_cientifica_si, v4)*
+- Base indicada por índice entre parênteses, também em frações: $(1101)_2$, $(D6)_{16}$, $(0{,}011)_2$. Na base 10, sem índice. *(Origem: bases_binario e ponto_flutuante, v1)*
 - Cinemática: posição $x$ (e $y$ na vertical, com o eixo para cima e $a = -g$), não $s$; médias com índice, $v_m$ e $a_m$; instantâneas sem índice, $v$ e $a$; valores em $t = 0$ com índice zero, $x_0$ e $v_0$. *(Origem: cinematica, v3)*
 
 ## Números e unidades
@@ -74,6 +93,11 @@ Cada axioma segue o padrão: *(Origem: axiomas, v1 #14, #21)*
 2. tradução em palavras;
 3. exemplo numérico;
 4. contraexemplo, quando houver (uma operação ou situação em que a propriedade falha).
+
+## Código
+
+- Exemplos em Python no formato do prompt interativo (`>>>`), conferidos rodando os blocos como doctest antes da revisão final. *(Origem: ponto_flutuante, v1)*
+- Decimais com vírgula no texto, em LaTeX ($0{,}1$), e com ponto no código, em bloco ou `inline` (`0.1`), como a linguagem exige. *(Origem: ponto_flutuante, v1)*
 
 ## Rigor
 

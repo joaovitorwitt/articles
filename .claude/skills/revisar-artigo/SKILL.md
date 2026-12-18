@@ -31,7 +31,7 @@ Leia, nesta ordem:
 ### 2. Rodar as checagens
 
 ```sh
-python scripts/checagens.py <caminho/do/artigo.md>
+py scripts/checagens.py <caminho/do/artigo.md>
 ```
 
 Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento existente); os avisos entram na seção de português ou metadados quando forem relevantes. Não repita o relatório bruto.
@@ -44,12 +44,14 @@ Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento exis
 4. **Estrutura e fio condutor:** transições, ordem das seções, se cada parte prepara a seguinte, abertura e fechamento.
 5. **Voz do autor:** compare com a seção "Voz do autor" do `guia-de-estilo.md` e com `_2026/axiomas/artigo.md`. Aponte trecho que soa como IA (vícios listados no guia, frase genérica, entusiasmo artificial, parágrafo longo, lista onde caberia prosa) e trecho que não soaria natural na boca do autor.
 6. **Didática:** onde um leitor do público-alvo travaria (ver `CLAUDE.md`: o leitor menos preparado é do ensino médio) e onde um leitor mais avançado perderia o interesse.
-7. **Português:** concordância, digitação, repetição, "no qual" onde cabe "que" e as demais regras do guia.
-8. **Metadados:** título e descrição (a descrição vira a meta description, até ~160 caracteres).
+7. **Fontes e links:** o artigo termina com `## Fontes`, depois do "Até a próxima!", com 4 a 10 itens, link e o que cada um sustenta; nenhum fato apoiado só na Wikipedia; outro artigo da trilha já publicado com link `/articles/<slug>` na primeira menção, e o não publicado sem link (ver "Fontes" e "Links entre artigos" no guia).
+8. **Tamanho:** de 2.000 a 3.500 palavras de prosa (sem frontmatter, fórmulas em bloco, código, tabelas, Exercícios e Fontes). Fora disso é apontamento `importante`, não `bloqueante`.
+9. **Português:** concordância, digitação, repetição, "no qual" onde cabe "que" e as demais regras do guia.
+10. **Metadados:** título e descrição (a descrição vira a meta description, até ~160 caracteres).
 
 ### 4. Verificar fatos com busca na web
 
-Todo fato histórico ou numérico do artigo deve ser checado com busca na web. Cite a fonte com link no apontamento. Prefira fontes confiáveis (MacTutor, material de universidades, livros-texto, enciclopédias). O que não conseguir verificar fica marcado como **"não verificado"** no apontamento, sem afirmar que está certo ou errado.
+Todo fato histórico ou numérico do artigo deve ser checado com busca na web. Cite a fonte com link no apontamento. Prefira fontes confiáveis (MacTutor, material de universidades, livros-texto, normas, documentação oficial). A Wikipedia pode levar à fonte, mas não confirma um fato sozinha. O que não conseguir verificar fica marcado como **"não verificado"** no apontamento, sem afirmar que está certo ou errado.
 
 ### 5. Salvar a revisão e corrigir
 
@@ -89,6 +91,7 @@ Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois
 
 - [ ] Nenhum apontamento bloqueante aberto (<quantos e quais números>)
 - [ ] Título e descrição preenchidos (descrição até ~160 caracteres)
+- [ ] Seção `## Fontes` no fim, com 4 a 10 itens
 - [ ] `scripts/checagens.py` sem erros
 - [ ] <itens específicos deste artigo>
 ```

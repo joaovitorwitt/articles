@@ -6,7 +6,7 @@ argument-hint: <número da issue>
 
 # Escrever artigo
 
-Argumento: número da issue. Se não vier, use a issue aberta de menor ordem na trilha (`gh issue list --label artigo --state open`) e confirme com o autor.
+Argumento: número da issue. Se não vier, use a próxima da trilha: a issue aberta com o rótulo `artigo` de menor ordem (`gh issue list --label artigo --state open`; a ordem está na issue de acompanhamento da trilha). Não peça confirmação, para não travar uma sessão agendada.
 
 ## 1. Preparar
 
@@ -26,16 +26,19 @@ Argumento: número da issue. Se não vier, use a issue aberta de menor ordem na 
 - Cada fato histórico, data, número, constante ou definição vem de fonte confiável: norma (BIPM/SI, IEEE 754), documentação oficial, MacTutor, *Os Elementos* (edição de D. E. Joyce, Clark University), livros-texto, material de universidade. Comece pelas fontes da issue.
 - Confirme com busca na web e abra a página. Não cite de memória.
 - Datas incertas: aproximação que valha para todas as fontes (ver "Rigor" no guia).
-- Anote as fontes usadas, com link, para a revisão v1.
+- Anote as fontes usadas, com link, para a revisão v1 e para a seção `## Fontes` do artigo.
+- A Wikipedia não é fonte única de um fato: serve para achar a fonte, que precisa confirmar o fato.
 
 ## 4. Escrever
 
-- Siga a estrutura da voz do autor: gancho concreto, história antes da teoria, conceitos com definição e exemplo, resultados provados quando couber, Resumo, Exercícios com respostas, Concluindo e "Até a próxima!".
+- Siga a estrutura da voz do autor: gancho concreto, história antes da teoria, conceitos com definição e exemplo, resultados provados quando couber, Resumo, Exercícios com respostas, Concluindo, "Até a próxima!" e `## Fontes` (de 4 a 10 itens, com link e o que cada um sustenta; ver "Fontes" no guia).
+- Tamanho: de 2.000 a 3.500 palavras de prosa, sem contar frontmatter, fórmulas em bloco, código, tabelas, Exercícios e Fontes.
+- Outro artigo da trilha já publicado leva o link `/articles/<slug>` na primeira menção; o que ainda não foi publicado é citado sem link, pelo assunto (ver "Links entre artigos" no guia).
 - Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags` com uma tag só, a área do artigo (`[física]`, `[matemática]` ou `[ciência da computação]`), `status: em-revisao`. A `data` fica vazia até o artigo virar `pronto` (passo 6).
 - Ilustrações em SVG em `imagens/`, conferidas renderizadas com o Chrome headless:
   `chrome.exe --headless=new --disable-gpu --hide-scrollbars --window-size=W,H --screenshot=out.png file:///<caminho>.svg`
 - Leia o texto em voz alta, mentalmente: frase que o autor não diria sai.
-- Rode `python scripts/checagens.py <artigo.md>` até não sobrar erro nem aviso (menos o de `data` vazia, esperado até o passo 6).
+- Rode `py scripts/checagens.py <artigo.md>` até não sobrar erro nem aviso (menos o de `data` vazia, esperado até o passo 6).
 
 ## 5. Revisar
 
@@ -43,7 +46,12 @@ Rode a skill `revisar-artigo` até uma revisão sair sem apontamentos. A v1 list
 
 ## 6. Entregar
 
-1. Capa no padrão do guia (`imagens/capa.svg` e `capa.png`). Se o autor quiser escolher, gere opções e espere a resposta.
-2. Commit no branch (mensagem em português) e push.
-3. Comente na issue com o link do branch e o resumo das revisões (`gh issue comment`).
-4. Sem esperar a leitura do autor: `status: pronto`, `data` pela regra de "Data de publicação" do `CLAUDE.md` (próxima segunda livre, no mínimo 3 dias à frente; veja as datas dos outros artigos e se há exceção em vigor), seção do artigo no arquivo da série, merge na `main` e fechamento da issue (`Closes #n` no commit de merge ou `gh issue close`). O merge envia ao site, que mostra o artigo na `data`: confira se a Action "Publicar no site" passou. Depois, avise o autor com a data e o link.
+Sem esperar a leitura do autor:
+
+1. Capa no padrão do guia (`imagens/capa.svg` e `capa.png`): uma só, sem parar para oferecer opções.
+2. `status: pronto`, `data` pela regra de "Data de publicação" do `CLAUDE.md` (veja as datas dos outros artigos e se há exceção em vigor) e a seção do artigo no arquivo da série.
+3. Commit no branch (mensagem em português) e push.
+4. PR para a `main` com `Closes #n` na descrição e o resumo das revisões (`gh pr create`).
+5. Espere o CI (`gh pr checks --watch`). Se o job `checagens` falhar, corrija no branch e espere de novo.
+6. Merge (`gh pr merge --merge --delete-branch`), que fecha a issue e envia ao site, que mostra o artigo na `data`. Confira se a Action "Publicar no site" passou (`gh run list --workflow publicar.yml`).
+7. Avise o autor com a data, o link do PR e o do artigo.

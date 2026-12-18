@@ -2,7 +2,7 @@
 
 Rascunhos dos artigos de matemática, física e programação do meu site pessoal ([joaovitorwitt.com](https://portfolio-fawn-nine-u0ag9g09fr.vercel.app/)), escritos em português do Brasil.
 
-Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em bloco). Desde o segundo artigo, o Claude escreve na minha voz, com fontes oficiais, e revisa o texto em rodadas até não sobrar apontamento; eu leio e dou a palavra final. As regras completas estão no [CLAUDE.md](CLAUDE.md).
+Cada artigo é um Markdown com fórmulas em LaTeX (`$...$` inline, `$$...$$` em bloco). Desde o segundo artigo, o Claude escreve na minha voz, com fontes oficiais, e revisa o texto em rodadas até não sobrar apontamento. O artigo vai ao ar sem esperar a minha leitura; eu leio depois e peço correções numa issue ou num PR. As regras completas estão no [CLAUDE.md](CLAUDE.md).
 
 Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/joaovitorwitt/articles/issues?q=label%3Aartigo), numa trilha linear que mistura matemática, física e computação.
 
@@ -21,13 +21,15 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 1. **Escolher:** a próxima issue aberta com o rótulo `artigo`.
 2. **Escrever:** `/escrever-artigo <issue>` cria o branch e a pasta (via `novo-artigo`), pesquisa as fontes e escreve o artigo.
 3. **Revisar:** `/revisar-artigo _2026/<nome_curto>/artigo.md` gera `revisoes/vN.md` e aplica as correções, repetindo até zerar os apontamentos.
-4. **Entregar:** capa, commit, push e comentário na issue.
-5. **Publicar:** com a revisão zerada, o Claude marca `status: pronto`, atualiza o arquivo da série, faz o merge na `main` e fecha a issue. O merge na `main` publica no site. Eu leio quando quiser e peço correções numa issue.
+4. **Entregar:** capa, `status: pronto`, `data`, a seção do artigo no arquivo da série, commit e push do branch.
+5. **Publicar:** o Claude abre um PR com `Closes #<issue>`, espera o CI ([Checagens](.github/workflows/checagens.yml)) passar e faz o merge, que fecha a issue e publica no site. Eu leio quando quiser e peço correções numa issue.
+
+O status de cada artigo fica só no frontmatter (`status`); os arquivos de `series/` não repetem.
 
 ## Checagens
 
 ```sh
-python scripts/checagens.py _2026/axiomas/artigo.md
+py scripts/checagens.py _2026/axiomas/artigo.md
 ```
 
 Verifica frontmatter, slug (formato e repetição), tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes, ocorrências de "no qual" e vícios de escrita de IA listados no guia de estilo. Sai com código 1 se encontrar erro.
@@ -57,9 +59,11 @@ gh workflow run publicar.yml -f pasta=_2026/axiomas
 Para ver o que seria enviado, sem enviar:
 
 ```sh
-python scripts/publicar.py --dry-run _2026/axiomas
+py scripts/publicar.py --dry-run _2026/axiomas
 ```
 
-Testes: `python -m unittest discover -s scripts`.
+Testes: `py -m unittest discover -s scripts`.
+
+Os exemplos usam `py`, o lançador do Python no Windows; em outro sistema, troque por `python` (os workflows usam `python`).
 
 A Action usa a variable `PORTFOLIO_URL` (endereço do site), a variable opcional `ANTECEDENCIA_DIAS` e o secret `PORTFOLIO_PUBLISH_TOKEN`, em Settings → Secrets and variables → Actions. Tirar um artigo do site continua manual, no `/admin`.
