@@ -92,6 +92,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - Cinemática: posição $x$ (e $y$ na vertical, com o eixo para cima e $a = -g$), não $s$; médias com índice, $v_m$ e $a_m$; instantâneas sem índice, $v$ e $a$; valores em $t = 0$ com índice zero, $x_0$ e $v_0$. *(Origem: cinematica, v3)*
 - Dinâmica: peso $P$, normal $N$, tração $T$, atrito $f$ e resultante $\sum F$; segunda lei $\sum F = m \cdot a$ e peso $P = mg$. **Massa** em quilogramas e **peso** em newtons, sempre separados. *(Origem: leis_newton, v3)*
 - Lógica: proposições com letras minúsculas $p$, $q$, $r$; conectivos $\neg p$, $p \land q$, $p \lor q$ ("ou" sempre inclusivo), $p \oplus q$ (ou exclusivo), $p \to q$ e $p \leftrightarrow q$; equivalência com $\equiv$. Nas tabelas-verdade, V e F (não 1 e 0, que ficam para os circuitos), na ordem VV, VF, FV, FF. *(Origem: logica, v1)*
+- Circuitos: $1$ e $0$ no lugar de V e F, linhas contando para cima ($00$, $01$, $10$, $11$); conectivos com os mesmos símbolos da lógica ($\neg$, $\land$, $\lor$, $\oplus$), e não $\overline{a}$, $ab$, $a + b$; portas pelo nome em inglês e maiúsculas (NOT, AND, OR, XOR, NAND, NOR); no somador, $s$ para a soma, $c$ para o vai um e $c_{\text{entra}}$, $c_{\text{sai}}$ no somador completo. *(Origem: portas_logicas, v4)*
 
 ## Números e unidades
 

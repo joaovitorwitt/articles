@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t" style="font-variant-numeric: lining-nums">
+  <title id="t">As seis portas lógicas com seus símbolos: NOT, um triângulo com uma bolinha na ponta; AND, em forma de D; OR, em forma de escudo; XOR, o escudo com um traço curvo atrás; NAND e NOR, o AND e o OR com uma bolinha na saída</title>
+  <rect x="0" y="0" width="600" height="600" fill="#ffffff"/>
+  <text x="150" y="50" font-size="20" text-anchor="middle" fill="#2b6cb0">NOT (não)</text>
+  <polyline points="60,105.0 110,105.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="48" y="111.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <polyline points="192,105.0 270,105.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M110,75 L180,105.0 L110,135 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <circle cx="186" cy="105.0" r="6" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <text x="150" y="180" font-size="22" text-anchor="middle" fill="#2d3748" font-style="italic">¬a</text>
+  <text x="440" y="50" font-size="20" text-anchor="middle" fill="#2b6cb0">AND (e)</text>
+  <polyline points="350,93.0 400,93.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="338" y="99.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <polyline points="350,117.0 400,117.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="338" y="123.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <polyline points="480,105.0 560,105.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M400,75 h50.0 a30.0,30.0 0 0 1 0,60 h-50.0 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <text x="440" y="180" font-size="22" text-anchor="middle" fill="#2d3748" font-style="italic">a ∧ b</text>
+  <text x="150" y="240" font-size="20" text-anchor="middle" fill="#2b6cb0">OR (ou)</text>
+  <polyline points="60,283.0 121.76,283.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="48" y="289.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <polyline points="60,307.0 121.76,307.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="48" y="313.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <polyline points="190,295.0 270,295.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M110,265 Q138.0,295.0 110,325 Q158.0,325 190,295.0 Q158.0,265 110,265 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <text x="150" y="370" font-size="22" text-anchor="middle" fill="#2d3748" font-style="italic">a ∨ b</text>
+  <text x="440" y="240" font-size="20" text-anchor="middle" fill="#2b6cb0">XOR (ou exclusivo)</text>
+  <polyline points="350,283.0 411.76,283.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="338" y="289.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <polyline points="350,307.0 411.76,307.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="338" y="313.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <polyline points="480,295.0 560,295.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M400,265 Q428.0,295.0 400,325 Q448.0,325 480,295.0 Q448.0,265 400,265 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M390,265 Q418.0,295.0 390,325" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+  <text x="440" y="370" font-size="22" text-anchor="middle" fill="#2d3748" font-style="italic">a ⊕ b</text>
+  <text x="150" y="430" font-size="20" text-anchor="middle" fill="#2b6cb0">NAND (não e)</text>
+  <polyline points="60,473.0 110,473.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="48" y="479.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <polyline points="60,497.0 110,497.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="48" y="503.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <polyline points="202,485.0 270,485.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M110,455 h50.0 a30.0,30.0 0 0 1 0,60 h-50.0 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <circle cx="196" cy="485.0" r="6" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <text x="150" y="560" font-size="22" text-anchor="middle" fill="#2d3748" font-style="italic">¬(a ∧ b)</text>
+  <text x="440" y="430" font-size="20" text-anchor="middle" fill="#2b6cb0">NOR (não ou)</text>
+  <polyline points="350,473.0 411.76,473.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="338" y="479.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <polyline points="350,497.0 411.76,497.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="338" y="503.0" font-size="20" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <polyline points="492,485.0 560,485.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M400,455 Q428.0,485.0 400,515 Q448.0,515 480,485.0 Q448.0,455 400,455 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <circle cx="486" cy="485.0" r="6" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <text x="440" y="560" font-size="22" text-anchor="middle" fill="#2d3748" font-style="italic">¬(a ∨ b)</text>
+</svg>
