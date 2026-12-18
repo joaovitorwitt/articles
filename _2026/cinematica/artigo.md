@@ -17,7 +17,7 @@ Certo sobre o quê? Por quase dois mil anos, a explicação mais aceita para a q
 
 Essa linguagem é a **cinemática**, a parte da física que descreve como as coisas se movem, sem perguntar ainda por que se movem. Neste artigo, vamos montá-la do zero, só para movimentos em linha reta: posição, deslocamento, velocidade e aceleração. No fim, você vai saber calcular quanto tempo o martelo de Scott levou para cair.
 
-Vamos usar a reta numérica do primeiro artigo, as raízes quadradas e as unidades do SI, com a conversão de $\text{km/h}$ para $\text{m/s}$. Então pegue papel e caneta, e vamos lá.
+Vamos usar a reta numérica do [artigo de axiomas](/articles/os-axiomas-por-tras-da-aritmetica), as raízes quadradas do de [potências e raízes](/articles/por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes) e as unidades do [SI](/articles/quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si), com a conversão de $\text{km/h}$ para $\text{m/s}$. Então pegue papel e caneta, e vamos lá.
 
 ## Onde está o objeto?
 
@@ -292,6 +292,18 @@ Por muito tempo, achei que resolver problema de física era achar a fórmula cer
 
 Aristóteles olhou para o mundo e viu que a pedra cai antes da folha. Ele não estava enganado sobre o que via, e sim sobre a causa: o que separa os dois é o ar, não o peso. Galileu precisou de uma linguagem para dizer isso com precisão, e é a linguagem que montamos aqui: posição, deslocamento, velocidade e aceleração, com três equações que saem da definição de aceleração e de um trapézio desenhado por Oresme há mais de seiscentos anos. Com elas, dá para prever em quantos metros um carro para e quanto tempo um martelo leva para cair na Lua.
 
-Mas a cinemática só descreve. Ela diz que o martelo cai com aceleração de $1{,}62\ \text{m/s}^2$ na Lua e $9{,}8\ \text{m/s}^2$ aqui, sem dizer por quê. Por que as coisas aceleram, e por que a pena e o martelo, com massas tão diferentes, caem com a mesma aceleração? Essas perguntas ficam para as leis de Newton, num próximo artigo.
+Mas a cinemática só descreve. Ela diz que o martelo cai com aceleração de $1{,}62\ \text{m/s}^2$ na Lua e $9{,}8\ \text{m/s}^2$ aqui, sem dizer por quê. Por que as coisas aceleram, e por que a pena e o martelo, com massas tão diferentes, caem com a mesma aceleração? Essas perguntas ficam para as [leis de Newton](/articles/por-que-o-martelo-e-a-pena-caem-juntos-as-leis-de-newton), no próximo artigo da física.
 
 Até a próxima!
+
+## Fontes
+
+- [Galileu, *Discorsi* (1638), tradução de Crew e de Salvio](https://archive.org/stream/dialoguesconcern00galiuoft/dialoguesconcern00galiuoft_djvu.txt): as pedras amarradas, o plano inclinado e os números ímpares.
+- [MacTutor: Galileo Galilei](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/): a vida de Galileu e a morte em 1642.
+- [MacTutor: Nicole Oresme](https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/): os gráficos de Oresme e o teorema de Merton.
+- [Museo Galileo: Air pump](https://catalogue.museogalileo.it/indepth/AirPump.html): a primeira bomba de vácuo de Guericke, por volta de 1650.
+- [NASA: Apollo 15 Feather Drop](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html): o martelo e a pena na Lua, em 2 de agosto de 1971.
+- [NASA: Apollo 15 Lunar Surface Journal](https://www.nasa.gov/history/alsj/a15/a15.clsout3.html): a fala de Scott e o tempo de queda.
+- [NASA: Moon Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html): a gravidade na superfície da Lua, $1{,}62\ \text{m/s}^2$.
+- [NIST: Standard acceleration of gravity](https://physics.nist.gov/cgi-bin/cuu/Value?gn): o valor padrão $g_n = 9{,}806\,65\ \text{m/s}^2$.
+- [World Athletics: Bolt, 9,58 em Berlim](https://worldathletics.org/news/report/event-report-mens-100m-final-1): o recorde mundial dos $100\ \text{m}$ em 2009.

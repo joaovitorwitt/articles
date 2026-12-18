@@ -126,7 +126,7 @@ Cada axioma segue o padrão: *(Origem: axiomas, v1 #14, #21)*
 - **Axiomas não se provam**: são aceitos como ponto de partida. O que se prova são teoremas/propriedades. *(Origem: axiomas, v1 #12, #21)*
 - Os axiomas de corpo e de ordem são enunciados em $\mathbb{R}$. Os conjuntos menores aparecem nos contraexemplos. *(Origem: axiomas, v1 #13)*
 - A relação $<$ é primitiva, governada pelos axiomas de ordem; a reta numérica é só a imagem. *(Origem: axiomas, v2 #5)*
-- Datas históricas incertas: usar uma aproximação que valha para todas as fontes ("há uns 3.600 anos") em vez de uma data precisa. *(Origem: axiomas, v2 #8)*
+- Datas históricas incertas: usar uma aproximação que valha para todas as fontes ("há uns 3600 anos") em vez de uma data precisa. *(Origem: axiomas, v2 #8)*
 - A série não fixa um valor para $0^0$. Quando ele aparecer, o artigo diz qual convenção está usando. *(Origem: potencias_raizes, v4)*
 - Expoente fracionário $a^{\frac{m}{n}}$ só com base $a > 0$. *(Origem: potencias_raizes, v4)*
 - **Ordem de grandeza:** a regra é a do $\sqrt{10} \approx 3{,}16$. Com $a \times 10^n$ em notação científica, a ordem é $10^n$ se $a < 3{,}16$ e $10^{n+1}$ se $a \geq 3{,}16$. *(Origem: notacao_cientifica_si, v4)*

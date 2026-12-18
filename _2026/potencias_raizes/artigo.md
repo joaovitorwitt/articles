@@ -15,11 +15,11 @@ O rei achou graça e mandou buscar um saco de trigo. Não deu. Nem o celeiro do 
 
 Faça as contas. A casa 64 sozinha recebe $2^{63}$ grãos, e o tabuleiro inteiro soma
 
-$$2^{64} - 1 = 18.446.744.073.709.551.615$$
+$$2^{64} - 1 = 18\,446\,744\,073\,709\,551\,615$$
 
 grãos. São mais de 18 quintilhões. A origem dessa história é incerta, e ela aparece com nomes e finais diferentes em cada versão. Mas a matemática dela é verdadeira, e é o assunto deste artigo: o que acontece quando você multiplica um número por ele mesmo, de novo e de novo.
 
-Você provavelmente já sabe que $2^3 = 8$. Também já ouviu que "todo número elevado a zero dá 1" (quase todo, como vamos ver) e que "expoente negativo inverte". Mas por quê? Quem decidiu? No artigo de axiomas, vimos que menos com menos dá mais porque as regras obrigam. Com as potências acontece a mesma coisa: $a^0 = 1$ tem um motivo, e ele é simples. É a única escolha que não quebra todo o resto.
+Você provavelmente já sabe que $2^3 = 8$. Também já ouviu que "todo número elevado a zero dá 1" (quase todo, como vamos ver) e que "expoente negativo inverte". Mas por quê? Quem decidiu? No [artigo de axiomas](/articles/os-axiomas-por-tras-da-aritmetica), vimos que menos com menos dá mais porque as regras obrigam. Com as potências acontece a mesma coisa: $a^0 = 1$ tem um motivo, e ele é simples. É a única escolha que não quebra todo o resto.
 
 Então pegue papel e caneta, e vamos lá.
 
@@ -279,7 +279,7 @@ E aqui vale o mesmo aviso das potências: a raiz se dá bem com o produto, **nã
 
 ### Usando a fatoração em primos
 
-No artigo anterior, vimos que todo natural maior que $1$ se decompõe em primos de um jeito só. Para simplificar uma raiz, fatoramos o radicando e procuramos grupos de fatores iguais do tamanho do índice. Cada grupo sai da raiz.
+No [artigo de divisibilidade](/articles/os-atomos-da-aritmetica-divisibilidade-e-numeros-primos), vimos que todo natural maior que $1$ se decompõe em primos de um jeito só. Para simplificar uma raiz, fatoramos o radicando e procuramos grupos de fatores iguais do tamanho do índice. Cada grupo sai da raiz.
 
 Veja $\sqrt{72}$. Como $72 = 2^3 \cdot 3^2 = 2^2 \cdot 3^2 \cdot 2$:
 
@@ -351,6 +351,14 @@ Começamos com um rei que não sabia multiplicar por $2$ sessenta e três vezes 
 
 Chuquet, Stifel e Descartes levaram uns 150 anos para chegar à notação que hoje cabe numa linha. Agora que você sabe de onde ela vem, dá para reconstruir qualquer uma dessas regras na hora da prova, em vez de torcer para lembrar.
 
-No próximo artigo, as potências vão ser a chave de outra coisa que você usa todo dia sem perceber: o sistema decimal. No número $345$, o $3$ vale $3 \cdot 10^2$, o $4$ vale $4 \cdot 10^1$ e o $5$ vale $5 \cdot 10^0$. E se trocarmos o $10$ por um $2$, chegamos à linguagem dos computadores.
+No próximo artigo, sobre [bases numéricas e o sistema binário](/articles/existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario), as potências vão ser a chave de outra coisa que você usa todo dia sem perceber: o sistema decimal. No número $345$, o $3$ vale $3 \cdot 10^2$, o $4$ vale $4 \cdot 10^1$ e o $5$ vale $5 \cdot 10^0$. E se trocarmos o $10$ por um $2$, chegamos à linguagem dos computadores.
 
 Até a próxima!
+
+## Fontes
+
+- [MacTutor: Nicole Oresme](https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/): o primeiro uso de expoente fracionário, no *De proportionibus proportionum*.
+- [MacTutor: Nicolas Chuquet](https://mathshistory.st-andrews.ac.uk/Biographies/Chuquet/): o *Triparty* (1484), com $a^0 = 1$ e expoentes negativos.
+- [MacTutor: Michael Stifel](https://mathshistory.st-andrews.ac.uk/Biographies/Stifel/): a *Arithmetica integra* (1544) e as progressões estendidas para trás.
+- [MacTutor: René Descartes](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/): *La Géométrie* (1637).
+- [MacTutor: Earliest Uses of Symbols of Operation](https://mathshistory.st-andrews.ac.uk/Miller/mathsym/operation/): a história da notação de expoentes, de Chuquet e Descartes até a carta de Newton de 1676.

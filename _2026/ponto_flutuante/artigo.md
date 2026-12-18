@@ -25,7 +25,7 @@ False
 
 Na maior parte do tempo, um erro na décima sétima casa decimal não faz diferença nenhuma. Mas em 25 de fevereiro de 1991, em Dhahran, na Arábia Saudita, uma bateria de mísseis Patriot deixou de interceptar um míssil Scud, que caiu sobre um alojamento do exército americano e matou 28 soldados. A causa, segundo o relatório do governo americano, foi um erro no cálculo do tempo que crescia quanto mais o sistema ficava ligado. E na raiz desse erro estava o mesmo número que aparece na conta acima: o $0{,}1$.
 
-Este artigo fecha o primeiro ciclo da trilha. Vamos juntar as frações e as dízimas do artigo de axiomas, a fatoração em primos, as potências, o sistema binário e a notação científica para responder a uma pergunta só: por que o computador não consegue guardar $0{,}1$?
+Este artigo fecha o primeiro ciclo da trilha. Vamos juntar as frações e as dízimas do [artigo de axiomas](/articles/os-axiomas-por-tras-da-aritmetica), a fatoração em primos do de [divisibilidade](/articles/os-atomos-da-aritmetica-divisibilidade-e-numeros-primos), as [potências](/articles/por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes), o [sistema binário](/articles/existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario) e a [notação científica](/articles/quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si) para responder a uma pergunta só: por que o computador não consegue guardar $0{,}1$?
 
 Então abra o Python (ou pegue papel e caneta), e vamos lá.
 
@@ -154,7 +154,7 @@ A imagem mostra a mesma ideia num formato de brinquedo, com só 3 bits de mantis
 
 *Num formato com 3 bits de mantissa, cada intervalo entre potências de 2 tem 8 pontos. Quando o intervalo dobra, o passo também dobra.*
 
-Lembra da reta numérica do primeiro artigo, que não tinha buraco nenhum? A reta do computador é cheia de buracos. Todo número que cai num buraco precisa ser trocado por um dos pontos vizinhos.
+Lembra da reta numérica do artigo de axiomas, que não tinha buraco nenhum? A reta do computador é cheia de buracos. Todo número que cai num buraco precisa ser trocado por um dos pontos vizinhos.
 
 E aqui entra a regra mais importante do IEEE 754: em toda soma, subtração, multiplicação, divisão e raiz quadrada, o resultado tem que ser **exatamente arredondado**. Ou seja, o computador age como se fizesse a conta com precisão infinita e só no fim trocasse o resultado pelo double mais próximo. Se o resultado cair exatamente no meio de dois doubles, vence o que termina em bit $0$ (o desempate "para o par").
 
@@ -286,9 +286,9 @@ Em 1992, o cientista da computação Robert Skeel mostrou, num artigo para a *SI
 
 $$\frac{1}{10} \cdot \left(1 - 2^{-20}\right)$$
 
-ou seja, um erro relativo de $2^{-20}$, cerca de um milionésimo. Parece nada. Mas depois de 100 horas ligado, o relógio marcava 3.600.000 décimos de segundo, e o erro chegava a
+ou seja, um erro relativo de $2^{-20}$, cerca de um milionésimo. Parece nada. Mas depois de 100 horas ligado, o relógio marcava $3\,600\,000$ décimos de segundo, e o erro chegava a
 
-$$3600000 \cdot \frac{1}{10} \cdot 2^{-20} \approx 0{,}3433 \text{ s}$$
+$$3\,600\,000 \cdot \frac{1}{10} \cdot 2^{-20} \approx 0{,}3433 \text{ s}$$
 
 O valor confere com a tabela do relatório, e uma conta rápida no Python reproduz também as outras linhas: $0{,}0034$ s depois de uma hora, $0{,}0275$ s depois de oito. Segundo o GAO, depois de umas 20 horas o alvo já ficava fora da janela que o radar vigiava. A bateria de Dhahran estava ligada havia mais de 100 horas, e a janela tinha se deslocado cerca de 687 metros. O radar procurou o Scud no lugar errado.
 
@@ -326,6 +326,19 @@ Começamos com uma conta que parecia um defeito: $0{,}1 + 0{,}2$ dando $0{,}3000
 
 O computador não erra a conta. Ele faz exatamente o que o padrão manda, com os números que consegue guardar. Quem precisa saber disso é quem escreve o programa: não comparar floats com `==`, não guardar dinheiro em float e desconfiar de erros pequenos que se acumulam com o tempo. Em Dhahran, um erro de um milionésimo, repetido durante 100 horas, custou 28 vidas.
 
-Este artigo fecha o primeiro ciclo da trilha. Daqui em diante, a trilha segue para assuntos novos, e a física, quando chegar ao movimento, vai usar tudo isso. E sempre que um resultado aparecer com um $4$ perdido na décima sétima casa, você já sabe de onde ele veio.
+Este artigo fecha o primeiro ciclo da trilha. Daqui em diante, a trilha segue para assuntos novos, e a física já usa tudo isso para descrever o movimento, no [artigo de cinemática](/articles/qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao). E sempre que um resultado aparecer com um $4$ perdido na décima sétima casa, você já sabe de onde ele veio.
 
 Até a próxima!
+
+## Fontes
+
+- [U.S. GAO, *Patriot Missile Defense: Software Problem Led to System Failure at Dhahran* (1992)](https://www.gao.gov/products/imtec-92-26): o ataque de 25 de fevereiro de 1991, os 28 mortos e os registradores de 24 bits.
+- [R. Skeel, "Roundoff Error and the Patriot Missile" (*SIAM News*, 1992), cópia do texto](https://mate.uprh.edu/~pnegron/notas4061/patriot.htm): o erro relativo de $2^{-20}$ no valor de $\frac{1}{10}$.
+- [R. Rojas, *Sixty Years of Computation: The Machines of Konrad Zuse* (ZIB, 1996)](https://opus4.kobv.de/opus4-zib/files/220/SC-96-09.pdf): a Z3, de 1941, e o formato de 1 + 7 + 14 bits.
+- [MacTutor: Konrad Zuse](https://mathshistory.st-andrews.ac.uk/Biographies/Zuse/): a Z3 de relés, de 1941.
+- [C. Severance, *An Interview with the Old Man of Floating-Point* (1998)](https://people.eecs.berkeley.edu/~wkahan/ieee754status/754story.html): os formatos incompatíveis dos anos 1960 e 1970, Kahan e o Intel 8087.
+- [IEEE, *754-2019: Standard for Floating-Point Arithmetic*](https://standards.ieee.org/ieee/754/6210/): a norma atual e a que ela substitui.
+- [D. Goldberg, *What Every Computer Scientist Should Know About Floating-Point Arithmetic* (1991)](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html): o arredondamento exato, o bit oculto, o viés 1023 e a definição de épsilon.
+- [Python: tutorial de ponto flutuante](https://docs.python.org/3/tutorial/floatingpoint.html): o binary64 e $\frac{3602879701896397}{2^{55}}$ como valor guardado para $0{,}1$.
+- [Python: módulo `math`](https://docs.python.org/3/library/math.html): `math.isclose` e suas tolerâncias.
+- [Python: módulo `decimal`](https://docs.python.org/3/library/decimal.html): `Decimal('0.1')` diferente de `Decimal(0.1)`.
