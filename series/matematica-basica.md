@@ -11,6 +11,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 1 | Por que 2 + 3 é igual a 3 + 2? Os axiomas por trás da aritmética | `_2026/axiomas` |
 | 2 | Divisibilidade e números primos ([#1](https://github.com/joaovitorwitt/articles/issues/1)) | `_2026/divisibilidade_primos` |
 | 3 | Por que um número elevado a zero dá 1? Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | `_2026/potencias_raizes` |
+| 4 | Subiu 10% e caiu 10%: voltou ao mesmo preço? Frações, razão e porcentagem ([#29](https://github.com/joaovitorwitt/articles/issues/29)) | `_2026/fracoes_porcentagem` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -45,3 +46,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Erros clássicos mostrados:** $-2^2$ contra $(-2)^2$; $(a + b)^2 \neq a^2 + b^2$; $\sqrt{a + b} \neq \sqrt{a} + \sqrt{b}$; $\sqrt{x^2} = x$.
 - **Deixado como desafio ao leitor:** as propriedades com expoentes inteiros quaisquer.
 - **Gancho deixado para depois:** as potências da base voltam em bases numéricas (#3), e as potências de 10 voltam na notação científica (#4).
+
+### 4. Subiu 10% e caiu 10%: voltou ao mesmo preço? Frações, razão e porcentagem (`_2026/fracoes_porcentagem`)
+
+- **Conceitos:** fração como $a \cdot \frac{1}{b}$, numerador e denominador; frações unitárias egípcias; frações iguais e simplificação; denominador sempre positivo (sinal no numerador); multiplicação, divisão ("inverte e multiplica"), soma e subtração (com o mmc como menor denominador comum); comparação de frações; razão; proporção, extremos e meios; grandezas diretamente e inversamente proporcionais; regra de três direta e inversa; porcentagem como razão de denominador 100; fator de aumento $1 + \frac{p}{100}$ e de desconto $1 - \frac{p}{100}$; variação percentual $\frac{y - x}{x}$; pontos percentuais.
+- **Teoremas provados:** unicidade do inverso; $\frac{1}{b} \cdot \frac{1}{d} = \frac{1}{b \cdot d}$; $\frac{a}{b} \cdot \frac{c}{d} = \frac{a \cdot c}{b \cdot d}$; $\frac{a \cdot k}{b \cdot k} = \frac{a}{b}$; $\frac{a}{b} = \frac{c}{d}$ se, e só se, $a \cdot d = b \cdot c$; o inverso de $\frac{c}{d}$ é $\frac{d}{c}$; soma com mesmo denominador pela distributividade; para $b, d > 0$, $\frac{a}{b} < \frac{c}{d}$ se, e só se, $a \cdot d < b \cdot c$ (com o inverso de um positivo positivo e $1 > 0$); aumentos e descontos seguidos se multiplicam; $(1 + t)(1 - t) = 1 - t^2$, então subir e descer a mesma porcentagem sempre faz perder.
+- **Erros clássicos mostrados:** $\frac{a}{b} + \frac{c}{d} \neq \frac{a + c}{b + d}$; multiplicação cruzada com denominador negativo; regra de três entre grandezas que não são proporcionais; confundir pontos percentuais com porcentagem.
+- **História:** Papiro de Rhind (Ahmes, por volta de 1650 a.C., cópia de um texto uns 200 anos mais velho), os seis problemas dos pães, $\frac{9}{10} = \frac{2}{3} + \frac{1}{5} + \frac{1}{30}$, o $\frac{2}{3}$ com hieróglifo próprio e a tabela de dobros ($\frac{2}{5} = \frac{1}{3} + \frac{1}{15}$); Euclides, razão (V, def. 3) e "parte" (VII, def. 3); a barra de fração (al-Hassar, por volta de 1200; Fibonacci); o símbolo $\%$ e o manuscrito italiano de por volta de 1425.
+- **Notação:** $p\%$ (escrito `\%` dentro do LaTeX); $\div$ entre frações; $t = \frac{p}{100}$ para encurtar; valores em dinheiro como "$200$ reais", sem o cifrão.
+- **Termos:** numerador, denominador, fração unitária, simplificar, multiplicação cruzada, razão, proporção, extremos, meios, diretamente e inversamente proporcionais, regra de três, porcentagem, fator, variação percentual, ponto percentual.
+- **Python:** `fractions.Fraction` (forma irredutível, denominador positivo), `Fraction(0.1)` contra `Fraction('0.1')`, `1.1 * 0.9` contra o fator exato.
+- **Fora do escopo, deixado para depois:** juros compostos (precisam de exponencial), resolver equações (gancho para o próximo artigo da série, equações e inequações do 1º grau), grandezas proporcionais em gráfico (funções).
