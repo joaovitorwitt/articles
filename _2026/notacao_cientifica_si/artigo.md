@@ -5,11 +5,11 @@ descricao: "De Arquimedes ao SI de 2019: notação científica, ordens de grande
 serie: fisica-basica
 ordem: 1
 tags: [física]
-data: "2026-10-26"
+data: "2026-11-02"
 status: pronto
 ---
 
-Há mais de 2.200 anos, um matemático de Siracusa resolveu contar quantos grãos de areia caberiam no universo.
+Há mais de 2200 anos, um matemático de Siracusa resolveu contar quantos grãos de areia caberiam no universo.
 
 Parece brincadeira, mas era uma provocação séria. Havia quem achasse que a areia era infinita, e quem achasse que, mesmo não sendo, nenhum número com nome era grande o bastante para contá-la. Arquimedes discordava dos dois. Em *O Contador de Areia*, dedicado a Gelon, filho do rei Hierão de Siracusa, ele estimou o tamanho do universo como os gregos o imaginavam, calculou quantos grãos caberiam lá dentro e concluiu que não passariam de um número que hoje escrevemos como $10^{63}$: um $1$ seguido de 63 zeros.
 
@@ -107,7 +107,7 @@ O tratamento rigoroso da incerteza fica para outro dia. Por enquanto: não escre
 
 Um número sozinho não diz muito em física. "A mesa mede $1{,}52$": metro? Palmo? Côvado? O valor de uma grandeza é sempre o **produto de um número por uma unidade**.
 
-Lembra do côvado dos egípcios, dividido em palmos e dedos? Era a unidade deles, e outros povos tinham as suas. Imagine se cada país ainda tivesse a própria unidade de comprimento, como tem a própria moeda: cada receita, cada peça importada e cada artigo científico precisaria de uma tabela de conversão.
+Lembra do côvado dos egípcios, dividido em palmos e dedos, do [artigo de axiomas](/articles/os-axiomas-por-tras-da-aritmetica)? Era a unidade deles, e outros povos tinham as suas. Imagine se cada país ainda tivesse a própria unidade de comprimento, como tem a própria moeda: cada receita, cada peça importada e cada artigo científico precisaria de uma tabela de conversão.
 
 ### Do metro de platina às constantes
 
@@ -260,6 +260,18 @@ O $\text{km}$ de cima cancela com o de baixo, a $\text{h}$ de baixo cancela com 
 
 Arquimedes queria mostrar que a areia não é infinita, só muito numerosa. Para isso inventou um jeito de escrever números grandes, e o truque dele, contar em potências, é o mesmo da notação científica. Com ela, a ordem de grandeza diz a escala de um problema, os algarismos significativos dizem o quanto confiamos num número, e o SI garante que um metro em Siracusa, em Paris ou em Manaus é o mesmo metro, definido pela luz, e não por uma barra de metal.
 
-E o computador? Ele também guarda números com vírgula em notação científica, só que em base 2. É por isso que, num programa, $0{,}1 + 0{,}2$ pode não dar exatamente $0{,}3$. Esse é o assunto do próximo artigo da trilha.
+E o computador? Ele também guarda números com vírgula em notação científica, só que em base 2, a do [artigo de bases numéricas](/articles/existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario). É por isso que, num programa, $0{,}1 + 0{,}2$ pode não dar exatamente $0{,}3$. Esse é o assunto do próximo artigo, sobre [ponto flutuante](/articles/como-o-computador-guarda-numeros-com-virgula).
 
 Até a próxima!
+
+## Fontes
+
+- [BIPM, *The International System of Units (SI Brochure)*, 9.ª ed.](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf): as sete unidades de base, as unidades derivadas, as regras de escrita, o metro e o quilograma, e a unidade astronômica.
+- [BIPM: Defining constants](https://www.bipm.org/en/measurement-units/si-defining-constants): as sete constantes definidoras e seus valores exatos.
+- [BIPM, Resolução 3 da 27.ª CGPM (2022)](https://www.bipm.org/en/cgpm-2022/resolution-3): os prefixos quetta, ronna, ronto e quecto.
+- [Portaria Inmetro n.º 615/2023](https://www.normasbrasil.com.br/norma/portaria-615-2023_453815.html): o Quadro Geral de Unidades de Medida adotado no Brasil, com a grafia das unidades.
+- [NIST: Prefixes for binary multiples](https://physics.nist.gov/cuu/Units/binary.html): os prefixos kibi, mebi e gibi.
+- [MacTutor: Archimedes](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/): *O Contador de Areia*, dedicado a Gelon, filho de Hierão.
+- [MacTutor: Greek numbers](https://mathshistory.st-andrews.ac.uk/HistTopics/Greek_numbers/): o sistema numérico grego e a miríade.
+- [J. I. Katz, *Fermi at Trinity* (arXiv)](https://arxiv.org/abs/2103.05784): a estimativa de Fermi no teste Trinity.
+- [IBGE, Censo Demográfico 2022](https://biblioteca.ibge.gov.br/visualizacao/periodicos/3102/cd_2022_populacao_idade_sexo_br.pdf): a população do Brasil em 2022.
