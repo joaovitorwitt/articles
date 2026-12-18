@@ -40,7 +40,9 @@ jobs:
         env:
           PORTFOLIO_URL: ${{ vars.PORTFOLIO_URL }}
           PORTFOLIO_PUBLISH_TOKEN: ${{ secrets.PORTFOLIO_PUBLISH_TOKEN }}
-          ANTECEDENCIA_DIAS: ${{ vars.ANTECEDENCIA_DIAS }}
+          # Exceção de 17/12/2026: sem a variable, vale 0 (sem janela). Para voltar aos 3 dias,
+          # crie a variable ANTECEDENCIA_DIAS=3 ou tire o || '0' daqui e do outro workflow.
+          ANTECEDENCIA_DIAS: ${{ vars.ANTECEDENCIA_DIAS || '0' }}
           PASTA: ${{ inputs.pasta }}
           ANTES: ${{ github.event.before }}
           DEPOIS: ${{ github.sha }}
