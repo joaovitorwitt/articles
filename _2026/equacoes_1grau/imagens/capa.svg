@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img">
+  <title>Uma balança em equilíbrio, com x mais x sobre 4 num prato e 15 no outro</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round">
+    <line x1="960" y1="640" x2="960" y2="820"/>
+    <path d="M880,820 L1040,820"/>
+    <line x1="560" y1="640" x2="1360" y2="640"/>
+    <line x1="560" y1="640" x2="560" y2="580"/>
+    <line x1="1360" y1="640" x2="1360" y2="580"/>
+    <path d="M380,580 L740,580 M1180,580 L1540,580"/>
+  </g>
+  <circle cx="960" cy="640" r="10" fill="#fff"/>
+  <text x="560" y="530" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="96" fill="#fff" text-anchor="middle"><tspan font-style="italic">x</tspan> + <tspan font-style="italic">x</tspan>/4</text>
+  <text x="1360" y="530" font-family="'Cambria Math', 'STIX Two Math', 'Latin Modern Math', serif" font-size="96" fill="#fff" text-anchor="middle">15</text>
+</svg>
