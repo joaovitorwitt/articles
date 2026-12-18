@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t" style="font-variant-numeric: lining-nums">
+  <title id="t">Meio somador: as entradas a e b vão, ao mesmo tempo, para uma porta XOR, cuja saída é a soma s, e para uma porta AND, cuja saída é o vai um c</title>
+  <rect x="0" y="0" width="560" height="250" fill="#ffffff"/>
+  <text x="30" y="97" font-size="24" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <text x="30" y="157" font-size="24" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <polyline points="50,90 150,90" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="50,150 200,150" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="150,90 150,49.2 283.23,49.2" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="150,90 150,169.2 270,169.2" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="200,150 200,74.8 283.23,74.8" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="200,150 200,194.8 270,194.8" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="150" cy="90" r="4" fill="#2d3748"/>
+  <circle cx="200" cy="150" r="4" fill="#2d3748"/>
+  <path d="M270,30 Q301.5,62.0 270,94 Q324.0,94 360,62.0 Q324.0,30 270,30 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M260,30 Q291.5,62.0 260,94" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M270,150 h58.0 a32.0,32.0 0 0 1 0,64 h-58.0 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <polyline points="360,62.0 470,62.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="360,182.0 470,182.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="480" y="69.0" font-size="24" text-anchor="start" fill="#2d3748" font-style="italic">s</text>
+  <text x="480" y="189.0" font-size="24" text-anchor="start" fill="#2d3748" font-style="italic">c</text>
+  <text x="500" y="94.0" font-size="16" text-anchor="start" fill="#2b6cb0">soma</text>
+  <text x="500" y="214.0" font-size="16" text-anchor="start" fill="#2b6cb0">vai um</text>
+</svg>

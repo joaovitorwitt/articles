@@ -11,6 +11,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 1 | Existem 10 tipos de pessoas: bases numéricas e o sistema binário ([#3](https://github.com/joaovitorwitt/articles/issues/3)) | `_2026/bases_binario` |
 | 2 | Por que 0,1 + 0,2 não dá 0,3? Ponto flutuante ([#5](https://github.com/joaovitorwitt/articles/issues/5)) | `_2026/ponto_flutuante` |
 | 3 | Quais cartas você precisa virar? Lógica e tabelas-verdade ([#27](https://github.com/joaovitorwitt/articles/issues/27)) | `_2026/logica` |
+| 4 | Como uma chave aprende a somar? Portas lógicas e o circuito que soma ([#28](https://github.com/joaovitorwitt/articles/issues/28)) | `_2026/portas_logicas` |
 
 ## O que cada artigo apresentou
 
@@ -43,3 +44,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** proposição, valor lógico, conectivo, tabela-verdade, negação, conjunção, disjunção, ou exclusivo, implicação, hipótese, conclusão, bicondicional, equivalência, recíproca, contrapositiva, contradição, prova por absurdo, leis de De Morgan, curto-circuito.
 - **Python:** `and`, `or`, `not`; `itertools.product` para gerar tabelas; `p != q` como ou exclusivo; `not p or q` como implicação; curto-circuito (`x != 0 and 10 / x > 1`); `and` e `or` devolvem um dos operandos; valores tratados como falsos; negar condição com De Morgan.
 - **Fora do escopo, deixado para depois:** quantificadores em detalhe, dedução natural, simplificação de expressões; circuitos e portas lógicas (o próximo da série, com o ou exclusivo e o "e" somando dois bits).
+
+### 4. Como uma chave aprende a somar? Portas lógicas e o circuito que soma (`_2026/portas_logicas`)
+
+- **Conceitos:** relé; contatos em série ($\land$) e em paralelo ($\lor$); $1$ e $0$ no lugar de V e F; porta lógica; as portas NOT, AND, OR, XOR, NAND e NOR, com símbolo e tabela (a bolinha na saída inverte); soma de produtos (um AND por linha com saída $1$, um OR juntando); meio somador ($s = a \oplus b$, $c = a \land b$); somador completo (dois meios somadores e um OR); somador com propagação do vai um (*ripple-carry*), com $n$ somadores completos para $n$ bits; porta universal.
+- **Resultados justificados:** toda tabela-verdade se monta com NOT, AND e OR; $a \oplus b \oplus c$ vale $1$ quando há uma quantidade ímpar de $1$; $c_{\text{sai}} = (a \land b) \lor \big((a \oplus b) \land c_{\text{entra}}\big)$; NOT, AND e OR só com NAND (o OR por De Morgan), logo a NAND é universal; a NOR também (exercício); o somador de 4 bits refaz $(1011)_2 + (0110)_2 = (10001)_2$.
+- **História:** relés em centrais telefônicas e controles de motores; Shannon (1916, Gaylord; Michigan, 1936; MIT e o analisador diferencial de Bush); a tese de mestrado (folha de rosto de 10 ago. 1937, registrada em 1940; versão de 1938 nas *Transactions of the AIEE*), com a convenção invertida ($0$ para fechado, "$+$" para série) e os exemplos do fim (fechadura, contagem de votos, tabela de fatores com o crivo, somador na base dois); Peirce (observação não publicada) e Sheffer (1913); o curso *Nand to Tetris*.
+- **Notação:** $\neg$, $\land$, $\lor$, $\oplus$ mantidos nos circuitos ($\overline{a}$, $ab$, $a + b$ só citados); tabelas de circuitos com $0$ e $1$, linhas contando para cima ($00$ a $11$); $s$ e $c$ no meio somador; $c_{\text{entra}}$ e $c_{\text{sai}}$ no completo; bits $a_3 a_2 a_1 a_0$ com $s_4$ para o último vai um; nomes das portas em inglês e maiúsculas.
+- **Termos:** relé, série, paralelo, porta lógica, NOT, AND, OR, XOR, NAND, NOR, soma de produtos, meio somador, somador completo, vai um (*carry*), somador com propagação do vai um, porta universal.
+- **Python:** `&`, `|`, `^` bit a bit (diferentes de `and`, `or`, `not`); `>>` e `<<` como divisão pelo piso e multiplicação por $2^i$; `(x >> i) & 1` para ler um bit; somador completo e somador de 4 bits conferidos nas 256 somas; `x & 1` para paridade.
+- **Fora do escopo, deixado para depois:** transistores e eletrônica, simplificação (mapas de Karnaugh), memória e flip-flops, atraso do vai um e somadores mais rápidos (só citados), números negativos (gancho para o complemento de dois).

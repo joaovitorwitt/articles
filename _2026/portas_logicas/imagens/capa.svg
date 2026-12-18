@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img">
+  <title>Meio somador em traço branco sobre fundo preto: as entradas 1 e 1 entram numa porta XOR, que dá 0, e numa porta AND, que dá 1</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+    <path d="M820,300 Q890,390 820,480 Q940,480 1020,390 Q940,300 820,300 Z"/>
+    <path d="M800,300 Q870,390 800,480"/>
+    <path d="M820,600 H920 A90,90 0 0 1 920,780 H820 Z"/>
+    <polyline points="520,450 700,450 700,345 846,345"/>
+    <polyline points="700,450 700,645 820,645"/>
+    <polyline points="520,630 760,630 760,435 846,435"/>
+    <polyline points="760,630 760,735 820,735"/>
+    <line x1="1020" y1="390" x2="1260" y2="390"/>
+    <line x1="1010" y1="690" x2="1260" y2="690"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="700" cy="450" r="9"/>
+    <circle cx="760" cy="630" r="9"/>
+  </g>
+  <g fill="#fff" font-family="Cambria Math, Cambria, Georgia, serif" font-size="96" text-anchor="middle">
+    <text x="450" y="482">1</text>
+    <text x="450" y="662">1</text>
+    <text x="1330" y="422">0</text>
+    <text x="1330" y="722">1</text>
+  </g>
+</svg>

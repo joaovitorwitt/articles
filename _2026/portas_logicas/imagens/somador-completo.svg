@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t" style="font-variant-numeric: lining-nums">
+  <title id="t">Somador completo: um primeiro meio somador soma a e b; um segundo meio somador soma o resultado com o vai um que entra, c entra, e dá a soma s; uma porta OR junta os dois vai um parciais no vai um que sai</title>
+  <rect x="0" y="0" width="600" height="440" fill="#ffffff"/>
+  <text x="25" y="55.0" font-size="24" text-anchor="middle" fill="#2d3748" font-style="italic">a</text>
+  <text x="25" y="79.0" font-size="24" text-anchor="middle" fill="#2d3748" font-style="italic">b</text>
+  <text x="30" y="167" font-size="24" text-anchor="end" fill="#2d3748" font-style="italic">c</text>
+  <text x="31" y="173" font-size="13" text-anchor="start" fill="#2b6cb0">entra</text>
+  <polyline points="45,48.0 211.76,48.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="45,72.0 211.76,72.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="110,48.0 110,318.0 200,318.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="110" cy="48.0" r="4" fill="#2d3748"/>
+  <polyline points="150,72.0 150,342.0 200,342.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="150" cy="72.0" r="4" fill="#2d3748"/>
+  <polyline points="280,60.0 330,60.0 330,68.0 391.76,68.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="330,68.0 330,208.0 380,208.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="330" cy="68.0" r="4" fill="#2d3748"/>
+  <polyline points="45,160 355,160 355,92.0 391.76,92.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="355,160 355,232.0 380,232.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="355" cy="160" r="4" fill="#2d3748"/>
+  <polyline points="460,220.0 470,220.0 470,318.0 490.29,318.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="280,330.0 440,330.0 440,342.0 490.29,342.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M200,30 Q228.0,60.0 200,90 Q248.0,90 280,60.0 Q248.0,30 200,30 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M190,30 Q218.0,60.0 190,90" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M200,300 h50.0 a30.0,30.0 0 0 1 0,60 h-50.0 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M380,50 Q408.0,80.0 380,110 Q428.0,110 460,80.0 Q428.0,50 380,50 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M370,50 Q398.0,80.0 370,110" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M380,190 h50.0 a30.0,30.0 0 0 1 0,60 h-50.0 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <path d="M480,300 Q504.5,330.0 480,360 Q522.0,360 550,330.0 Q522.0,300 480,300 z" fill="#ffffff" stroke="#2d3748" stroke-width="2.5"/>
+  <polyline points="460,80.0 560,80.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="568" y="87.0" font-size="24" text-anchor="start" fill="#2d3748" font-style="italic">s</text>
+  <polyline points="550,330.0 565,330.0" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <text x="560" y="370.0" font-size="24" text-anchor="start" fill="#2d3748" font-style="italic">c</text>
+  <text x="573" y="376.0" font-size="13" text-anchor="start" fill="#2b6cb0">sai</text>
+</svg>
