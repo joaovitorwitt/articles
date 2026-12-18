@@ -10,6 +10,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 |-------|--------|-------|
 | 1 | Existem 10 tipos de pessoas: bases numéricas e o sistema binário ([#3](https://github.com/joaovitorwitt/articles/issues/3)) | `_2026/bases_binario` |
 | 2 | Por que 0,1 + 0,2 não dá 0,3? Ponto flutuante ([#5](https://github.com/joaovitorwitt/articles/issues/5)) | `_2026/ponto_flutuante` |
+| 3 | Quais cartas você precisa virar? Lógica e tabelas-verdade ([#27](https://github.com/joaovitorwitt/articles/issues/27)) | `_2026/logica` |
 
 ## O que cada artigo apresentou
 
@@ -32,3 +33,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** ponto flutuante, mantissa, expoente, viés, bit oculto, double (precisão dupla), épsilon da máquina, erro absoluto, erro relativo, vírgula fixa, registrador.
 - **Python:** `float` como double, `repr` mais curto, `0.1 + 0.2`, `sys.float_info.epsilon`, `math.isclose` (com `rel_tol` e `abs_tol`), `decimal.Decimal` (`Decimal('0.1')` diferente de `Decimal(0.1)`), dinheiro em centavos inteiros, `sum` com precisão extra desde o 3.12.
 - **Fora do escopo, deixado para depois:** valores especiais (infinito, NaN e subnormais, só citados pelo nome), precisão simples e outros formatos, soma compensada de Kahan, análise de erro acumulado.
+
+### 3. Quais cartas você precisa virar? Lógica e tabelas-verdade (`_2026/logica`)
+
+- **Conceitos:** proposição e valor lógico (V ou F); o que não é proposição (pergunta, ordem, frase com variável sem valor); negação, conjunção, disjunção (inclusiva), ou exclusivo, implicação, bicondicional; tabela-verdade, montada de dentro para fora; equivalência; recíproca e contrapositiva; contradição; prova pela contrapositiva e prova por absurdo; tarefa de seleção de Wason (as cartas A, D, 4 e 7).
+- **Resultados justificados:** $n$ proposições dão $2^n$ linhas (cada linha é um número binário de $n$ bits); $p \to q \equiv \neg q \to \neg p$, e a recíproca não é equivalente; $p \to q \equiv \neg p \lor q$; leis de De Morgan (a primeira provada por tabela, a segunda como exercício); $\neg(p \to q) \equiv p \land \neg q$; provar $p \leftrightarrow q$ é provar as duas implicações; se $a^2$ é par, $a$ é par (pela contrapositiva); a prova de $\sqrt{2}$ do artigo de axiomas relida como prova por absurdo.
+- **História:** Boole (1815–1864), autodidata, o livro de 1847 motivado pela briga entre De Morgan e Hamilton, Cork (1849), *The Laws of Thought* (1854), $x^2 = x$, soma só entre classes disjuntas; De Morgan e o *Formal Logic* (1847); Jevons propõe o "ou" inclusivo (1863) e Boole recusa; Wason (1966) e Wason e Shapiro (1971): 5 acertos em 128, 2 de 16 no abstrato contra 10 de 16 com Manchester.
+- **Notação:** $\neg$, $\land$, $\lor$, $\oplus$, $\to$, $\leftrightarrow$, $\equiv$; V e F nas tabelas, na ordem VV, VF, FV, FF.
+- **Termos:** proposição, valor lógico, conectivo, tabela-verdade, negação, conjunção, disjunção, ou exclusivo, implicação, hipótese, conclusão, bicondicional, equivalência, recíproca, contrapositiva, contradição, prova por absurdo, leis de De Morgan, curto-circuito.
+- **Python:** `and`, `or`, `not`; `itertools.product` para gerar tabelas; `p != q` como ou exclusivo; `not p or q` como implicação; curto-circuito (`x != 0 and 10 / x > 1`); `and` e `or` devolvem um dos operandos; valores tratados como falsos; negar condição com De Morgan.
+- **Fora do escopo, deixado para depois:** quantificadores em detalhe, dedução natural, simplificação de expressões; circuitos e portas lógicas (o próximo da série, com o ou exclusivo e o "e" somando dois bits).

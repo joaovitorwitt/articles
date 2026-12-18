@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img">
+  <title>Quatro cartas de contorno branco sobre fundo preto, mostrando A, D, 4 e 7</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+    <rect x="370" y="375" width="220" height="330" rx="18"/>
+    <rect x="690" y="375" width="220" height="330" rx="18"/>
+    <rect x="1010" y="375" width="220" height="330" rx="18"/>
+    <rect x="1330" y="375" width="220" height="330" rx="18"/>
+  </g>
+  <g fill="#fff" font-family="Cambria, Georgia, serif" font-size="140" text-anchor="middle">
+    <text x="480" y="590">A</text>
+    <text x="800" y="590">D</text>
+    <text x="1120" y="590">4</text>
+    <text x="1440" y="590">7</text>
+  </g>
+</svg>

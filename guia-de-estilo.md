@@ -71,6 +71,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - Em $a^n$, **base** e **expoente** são os dois números e **potência** é o resultado. Na raiz $\sqrt[n]{a}$, **índice** e **radicando**. *(Origem: potencias_raizes, v4)*
 - Em notação científica, $a$ é o **coeficiente**, e não "mantissa", que fica para o ponto flutuante. *(Origem: notacao_cientifica_si, v4)*
 - Ponto flutuante: **mantissa** (não "significando"), **expoente**, **double** ou **precisão dupla**, e **épsilon da máquina** como a distância de $1$ ao próximo double ($\varepsilon = 2^{-52}$), avisando que alguns autores chamam de épsilon a metade disso. *(Origem: ponto_flutuante, v1)*
+- Lógica: **implicação** para $p \to q$, com **hipótese** e **conclusão**; **recíproca** ($q \to p$) e **contrapositiva** ($\neg q \to \neg p$); **bicondicional** para $p \leftrightarrow q$; **contradição** para a proposição falsa em todas as linhas. *(Origem: logica, v1)*
 - **Rapidez** é o módulo da velocidade, e **rapidez média** é a distância percorrida sobre o tempo. "Velocidade escalar média" não se usa, porque os livros dão a ela os dois sentidos. Ganhar ou perder rapidez se diz assim, e não "acelerar" ou "frear", quando o sinal da aceleração está em jogo. *(Origem: cinematica, v1 #7 e v2 #2)*
 
 ## Notação
@@ -90,6 +91,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - Base indicada por índice entre parênteses, também em frações: $(1101)_2$, $(D6)_{16}$, $(0{,}011)_2$. Na base 10, sem índice. *(Origem: bases_binario e ponto_flutuante, v1)*
 - Cinemática: posição $x$ (e $y$ na vertical, com o eixo para cima e $a = -g$), não $s$; médias com índice, $v_m$ e $a_m$; instantâneas sem índice, $v$ e $a$; valores em $t = 0$ com índice zero, $x_0$ e $v_0$. *(Origem: cinematica, v3)*
 - Dinâmica: peso $P$, normal $N$, tração $T$, atrito $f$ e resultante $\sum F$; segunda lei $\sum F = m \cdot a$ e peso $P = mg$. **Massa** em quilogramas e **peso** em newtons, sempre separados. *(Origem: leis_newton, v3)*
+- Lógica: proposições com letras minúsculas $p$, $q$, $r$; conectivos $\neg p$, $p \land q$, $p \lor q$ ("ou" sempre inclusivo), $p \oplus q$ (ou exclusivo), $p \to q$ e $p \leftrightarrow q$; equivalência com $\equiv$. Nas tabelas-verdade, V e F (não 1 e 0, que ficam para os circuitos), na ordem VV, VF, FV, FF. *(Origem: logica, v1)*
 
 ## Números e unidades
 

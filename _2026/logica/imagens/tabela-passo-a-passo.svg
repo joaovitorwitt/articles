@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Tabela-verdade de não (p e q) em três etapas: as colunas p e q, depois a coluna p e q, depois a negação, que inverte a coluna anterior</title>
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+  <g font-size="16" fill="#2b6cb0" text-anchor="middle">
+    <text x="130" y="30">1. os casos</text>
+    <text x="370" y="30">2. o que está dentro</text>
+    <text x="590" y="30">3. a negação</text>
+  </g>
+  <g font-size="24" font-style="italic" fill="#2d3748" text-anchor="middle">
+    <text x="90" y="80">p</text>
+    <text x="170" y="80">q</text>
+    <text x="370" y="80">p ∧ q</text>
+    <text x="590" y="80">¬(p ∧ q)</text>
+  </g>
+  <g stroke="#2d3748" stroke-width="1.5">
+    <line x1="50" y1="95" x2="670" y2="95"/>
+    <line x1="270" y1="55" x2="270" y2="310"/>
+    <line x1="470" y1="55" x2="470" y2="310"/>
+  </g>
+  <g font-size="24" fill="#2d3748" text-anchor="middle">
+    <text x="90" y="140">V</text><text x="170" y="140">V</text>
+    <text x="90" y="190">V</text><text x="170" y="190">F</text>
+    <text x="90" y="240">F</text><text x="170" y="240">V</text>
+    <text x="90" y="290">F</text><text x="170" y="290">F</text>
+    <text x="370" y="140">V</text>
+    <text x="370" y="190">F</text>
+    <text x="370" y="240">F</text>
+    <text x="370" y="290">F</text>
+  </g>
+  <g font-size="24" font-weight="bold" fill="#c05621" text-anchor="middle">
+    <text x="590" y="140">F</text>
+    <text x="590" y="190">V</text>
+    <text x="590" y="240">V</text>
+    <text x="590" y="290">V</text>
+  </g>
+</svg>
