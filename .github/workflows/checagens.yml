@@ -44,4 +44,7 @@ jobs:
       - name: Simular a publicação
         env:
           PORTFOLIO_URL: ${{ vars.PORTFOLIO_URL }}
+          # Exceção de 17/12/2026: sem a variable, vale 0 (sem janela). Para voltar aos 3 dias,
+          # crie a variable ANTECEDENCIA_DIAS=3 ou tire o || '0' daqui e do outro workflow.
+          ANTECEDENCIA_DIAS: ${{ vars.ANTECEDENCIA_DIAS || '0' }}
         run: python scripts/publicar.py --dry-run --desde HEAD^1 --ate HEAD

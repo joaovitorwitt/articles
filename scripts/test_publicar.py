@@ -244,6 +244,10 @@ class TesteTravaDeData(TestePublicar.__base__):
         hoje = mock.patch.object(publicar, "hoje_em_brasilia", return_value=date(2026, 12, 1))
         hoje.start()
         self.addCleanup(hoje.stop)
+        sem_variavel = mock.patch.dict(os.environ)
+        sem_variavel.start()
+        self.addCleanup(sem_variavel.stop)
+        os.environ.pop("ANTECEDENCIA_DIAS", None)
         return self.commitar()
 
     def escrever(self, data, nome="um", status="pronto", texto=ARTIGO, quando="2026-12-01T12:00:00-03:00"):
@@ -266,6 +270,23 @@ class TesteTravaDeData(TestePublicar.__base__):
             with self.subTest(data=data):
                 depois = self.escrever(data)
                 self.assertEqual(self.rodar(desde=antes, ate=depois)[0], esperado)
+
+    def test_antecedencia_configuravel(self):
+        antes = self.iniciar()
+        depois = self.escrever("2026-12-01")
+        for valor, esperado in (("0", 0), ("2", 1), (" ", 1)):
+            with self.subTest(valor=valor), mock.patch.dict(os.environ, {"ANTECEDENCIA_DIAS": valor}):
+                codigo, saida = self.rodar(desde=antes, ate=depois)
+                self.assertEqual(codigo, esperado, saida)
+
+    def test_antecedencia_invalida_e_erro(self):
+        antes = self.iniciar()
+        depois = self.escrever("2026-12-20")
+        with mock.patch.dict(os.environ, {"ANTECEDENCIA_DIAS": "-1"}):
+            codigo, saida = self.rodar(desde=antes, ate=depois)
+        self.assertEqual(codigo, 1)
+        self.assertIn("ANTECEDENCIA_DIAS precisa ser um número de dias", saida)
+        self.assertEqual(Site.pedidos, [])
 
     def test_dry_run_tambem_trava(self):
         antes = self.iniciar()
