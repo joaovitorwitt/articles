@@ -16,6 +16,12 @@ status: rascunho
 
 ## Exercícios
 
+1. Enunciado do exercício.
+
+   ::: resposta
+   Resposta do exercício.
+   :::
+
 ## Concluindo
 
 Até a próxima!

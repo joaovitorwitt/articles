@@ -16,7 +16,7 @@ Tirada dos artigos antigos do site (cinemática, medição de unidades, leis de 
 - **Termo novo em negrito** na primeira vez, já com a explicação.
 - **Ganchos internos e fechamento que retoma a abertura** ("Guarde isso, porque vamos provar essa regra mais adiante.").
 - **Quadros "Para programadores":** citação em bloco com título em negrito, para o que interessa ao leitor programador e o resto do público pode pular. *(Origem: notacao_cientifica_si, v4)*
-- **Estrutura fixa no fim:** Resumo (tabela, quando couber), Exercícios com respostas, Concluindo, "Até a próxima!" e a seção `## Fontes` (ver [Fontes](#fontes)).
+- **Estrutura fixa no fim:** Resumo (tabela, quando couber), Exercícios com a resposta de cada um num bloco `::: resposta` (ver [Exercícios](#exercícios)), Concluindo, "Até a próxima!" e a seção `## Fontes` (ver [Fontes](#fontes)).
 - **Tamanho:** de 2.000 a 3.500 palavras de **prosa**, contadas sem o frontmatter, as fórmulas em bloco, o código, as tabelas e as seções Exercícios e Fontes. Passar disso é aviso, não erro. O artigo de axiomas (cerca de 5.800 palavras) é a exceção. *(Origem: issue #18)*
 
 **Vícios de IA a evitar**
@@ -28,6 +28,21 @@ Tirada dos artigos antigos do site (cinemática, medição de unidades, leis de 
 - Subtítulo em forma de pergunta em todas as seções. Use pergunta só quando a seção de fato responde a ela.
 - Listas com marcador onde caberia um parágrafo.
 - Conclusão que só repete o texto. O "Concluindo" fecha o raciocínio e aponta o próximo passo.
+
+## Exercícios
+
+Cada exercício traz a resposta logo abaixo, num bloco `::: resposta` recuado com três espaços, para ficar dentro do item da lista. No site, ela fica escondida atrás de um botão "Ver resposta". *(Origem: issue #33)*
+
+```markdown
+1. Escreva $(101101)_2$ em decimal.
+
+   ::: resposta
+   $32 + 8 + 4 + 1 = 45$.
+   :::
+```
+
+- A resposta mostra o caminho, não só o resultado, quando o caminho é o que o exercício treina.
+- O formato antigo, um parágrafo `**Respostas.** 1: … 2: …` no fim da seção, ainda funciona no site, mas não se usa em artigo novo. Os artigos publicados mudam na correção da #20.
 
 ## Fontes
 
