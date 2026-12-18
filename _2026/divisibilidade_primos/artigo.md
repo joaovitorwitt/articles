@@ -17,13 +17,13 @@ No mesmo ano, o sistema apareceu na coluna de Martin Gardner na *Scientific Amer
 
 A resposta saiu em 1994, depois de um esforço coletivo de computadores espalhados pelo mundo, ligados pela internet. A mensagem dizia "*The Magic Words are Squeamish Ossifrage*" (algo como "as palavras mágicas são quebra-ossos melindroso"; não tente entender). Os números usados hoje são bem maiores: para uso no governo americano, o NIST exige mais de 600 algarismos.
 
-Neste artigo vamos olhar para dentro dos inteiros: quem divide quem, o que é um primo e por que todo número é feito de primos de um jeito só. Muito disso já estava nos *Elementos* de Euclides, há mais de 2.300 anos.
+Neste artigo vamos olhar para dentro dos inteiros: quem divide quem, o que é um primo e por que todo número é feito de primos de um jeito só. Muito disso já estava nos *Elementos* de Euclides, há mais de 2300 anos.
 
 Então pegue papel e caneta, e vamos lá.
 
 ## A divisão com resto
 
-No artigo anterior, dividir era multiplicar pelo inverso, e $7 \div 2 = 3{,}5$. Mas existe a divisão que você fazia antes de aprender a vírgula: $7$ dividido por $2$ dá $3$ e sobra $1$. É essa que interessa quando só queremos inteiros (ninguém coloca três pessoas e meia em cada carro).
+No [artigo de axiomas](/articles/os-axiomas-por-tras-da-aritmetica), dividir era multiplicar pelo inverso, e $7 \div 2 = 3{,}5$. Mas existe a divisão que você fazia antes de aprender a vírgula: $7$ dividido por $2$ dá $3$ e sobra $1$. É essa que interessa quando só queremos inteiros (ninguém coloca três pessoas e meia em cada carro).
 
 A ideia é escrever $7 = 2 \cdot 3 + 1$. O $3$ é o **quociente** e o $1$ é o **resto**, que precisa ser menor que o divisor. Se sobrassem $3$ pessoas, daria para colocar mais uma em cada carro.
 
@@ -39,7 +39,7 @@ Por que funciona? A ideia, para $b$ positivo: os múltiplos de $b$ ($\dots, -b, 
 
 O segundo derruba muita gente. A tentação é escrever $-7 = 3 \cdot (-2) + (-1)$, mas o resto não pode ser negativo. Na reta, o múltiplo de $3$ logo abaixo de $-7$ é $-9$, e de $-9$ até $-7$ sobram $2$.
 
-Guarde esse teorema: ele volta no algoritmo de Euclides e no artigo de bases numéricas.
+Guarde esse teorema: ele volta no algoritmo de Euclides e no [artigo de bases numéricas](/articles/existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario).
 
 ## Divisores e múltiplos
 
@@ -77,7 +77,7 @@ Aqui a regra é bem mais curiosa: um número é divisível por $3$ (ou por $9$) 
 
 **Exemplo:** em $8721$, a soma é $8 + 7 + 2 + 1 = 18$, que é divisível por $9$. De fato, $8721 = 9 \cdot 969$.
 
-Mas o que somar algarismos tem a ver com dividir? A resposta está no **sistema posicional**, a ideia dos babilônios que vimos no artigo anterior. Num número de três algarismos $a$, $b$ e $c$, o $a$ vale centenas, o $b$ dezenas e o $c$ unidades:
+Mas o que somar algarismos tem a ver com dividir? A resposta está no **sistema posicional**, a ideia dos babilônios que vimos no artigo de axiomas. Num número de três algarismos $a$, $b$ e $c$, o $a$ vale centenas, o $b$ dezenas e o $c$ unidades:
 
 $$n = 100a + 10b + c$$
 
@@ -85,7 +85,7 @@ $$n = 100a + 10b + c$$
 
 $$n = (99a + 9b) + (a + b + c) = 9 \cdot (11a + b) + (a + b + c)$$
 
-A primeira parcela é múltiplo de $9$, e portanto de $3$. Pelo teorema das parcelas, $9$ divide $n$ se e só se divide $a + b + c$, a soma dos algarismos. Com o $3$ é igual. Com mais algarismos o raciocínio se repete, porque $1000 = 999 + 1$, $10000 = 9999 + 1$, e todo número da forma $99\dots9$ é múltiplo de $9$.
+A primeira parcela é múltiplo de $9$, e portanto de $3$. Pelo teorema das parcelas, $9$ divide $n$ se e só se divide $a + b + c$, a soma dos algarismos. Com o $3$ é igual. Com mais algarismos o raciocínio se repete, porque $1000 = 999 + 1$, $10\,000 = 9999 + 1$, e todo número da forma $99\dots9$ é múltiplo de $9$.
 
 Repare que a prova dependeu de escrevermos os números na base $10$. Os babilônios, que contavam em base $60$, teriam outras regras.
 
@@ -101,7 +101,7 @@ O $1$ ficou de fora de propósito, e o motivo aparece no Teorema Fundamental da 
 
 ## O crivo de Eratóstenes
 
-Como achar todos os primos até $100$ sem testar um por um? Há mais de 2.200 anos, o grego Eratóstenes teve uma ideia melhor: em vez de procurar os primos, eliminar os compostos.
+Como achar todos os primos até $100$ sem testar um por um? Há mais de 2200 anos, o grego Eratóstenes teve uma ideia melhor: em vez de procurar os primos, eliminar os compostos.
 
 Eratóstenes nasceu em Cirene, no norte da África, por volta de 276 a.C., e foi o terceiro bibliotecário de Alexandria. Estimou a circunferência da Terra e se destacou em tantas áreas que os contemporâneos o apelidaram de **Beta**: era muito bom em todas, mas, segundo eles, nunca o primeiro em nenhuma (um apelido que muita gente aceitaria de bom grado).
 
@@ -131,11 +131,11 @@ O número $N$ é maior que $1$, então tem um divisor primo $p$. Se $p$ estivess
 
 Um erro comum é achar que $N$ é sempre primo. Não é:
 
-$$2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 + 1 = 30031 = 59 \cdot 509$$
+$$2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 + 1 = 30\,031 = 59 \cdot 509$$
 
 Mas $59$ e $509$ não estão na lista, como a prova garante. Ela não diz que $N$ é primo, diz que $N$ tem um divisor primo novo.
 
-E como sempre existe mais um, ninguém vai encontrar "o maior primo", só o **maior primo conhecido**. O recorde atual foi encontrado em outubro de 2024 por Luke Durant, do GIMPS, um projeto de voluntários. Escrito por extenso, o número tem $41.024.320$ algarismos.
+E como sempre existe mais um, ninguém vai encontrar "o maior primo", só o **maior primo conhecido**. O recorde atual foi encontrado em outubro de 2024 por Luke Durant, do GIMPS, um projeto de voluntários. Escrito por extenso, o número tem $41\,024\,320$ algarismos.
 
 ## O Teorema Fundamental da Aritmética
 
@@ -203,7 +203,7 @@ O **mínimo múltiplo comum** de dois naturais $a$ e $b$, maiores que zero, é o
 
 O jeito mais direto é pela fatoração. Com $12 = 2 \cdot 2 \cdot 3$ e $18 = 2 \cdot 3 \cdot 3$, o mmc precisa conter os dois números, então leva cada primo o **maior** número de vezes que ele aparece: $\text{mmc}(12, 18) = 2 \cdot 2 \cdot 3 \cdot 3 = 36$. Já o mdc precisa caber dentro dos dois, então leva cada primo o **menor** número de vezes: $\text{mdc}(12, 18) = 2 \cdot 3 = 6$.
 
-(Escrever $2 \cdot 2 \cdot 3 \cdot 3$ dá preguiça, não dá? Isso tem solução no próximo artigo.)
+(Escrever $2 \cdot 2 \cdot 3 \cdot 3$ dá preguiça, não dá? Isso tem solução no próximo artigo, sobre as [potências](/articles/por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes).)
 
 Repare que cada primo vai para o mdc com a menor quantidade e para o mmc com a maior. Juntando os dois, ele aparece tantas vezes quanto em $a$ e $b$ juntos. Por isso, para quaisquer naturais $a$ e $b$ maiores que zero,
 
@@ -219,7 +219,7 @@ $$\frac{462}{1071} = \frac{462 \div 21}{1071 \div 21} = \frac{22}{51}$$
 
 E $22 = 2 \cdot 11$ e $51 = 3 \cdot 17$ não têm primo em comum.
 
-Lembra da prova de que $\sqrt{2}$ é irracional, no artigo anterior? Ela começava com uma fração "já simplificada ao máximo". Agora você sabe que isso sempre é possível: basta dividir pelo mdc.
+Lembra da prova de que $\sqrt{2}$ é irracional, no artigo de axiomas? Ela começava com uma fração "já simplificada ao máximo". Agora você sabe que isso sempre é possível: basta dividir pelo mdc.
 
 ## Resumo
 
@@ -240,7 +240,7 @@ Lembra da prova de que $\sqrt{2}$ é irracional, no artigo anterior? Ela começa
 3. Decomponha $360$ e $84$ em fatores primos.
 4. Calcule $\text{mdc}(360, 84)$ pelo algoritmo de Euclides e use o resultado para achar o $\text{mmc}(360, 84)$. Confira pela fatoração do exercício 3.
 5. Escreva $\frac{84}{360}$ como fração irredutível.
-6. Mostre que $2 \cdot 3 \cdot 5 \cdot 7 + 1$ é primo (dica: use o argumento que deixou o crivo parar no $7$). Isso contradiz o exemplo do $30031$?
+6. Mostre que $2 \cdot 3 \cdot 5 \cdot 7 + 1$ é primo (dica: use o argumento que deixou o crivo parar no $7$). Isso contradiz o exemplo do $30\,031$?
 
 **Respostas.** 1: $47 = 5 \cdot 9 + 2$ e $-47 = 5 \cdot (-10) + 3$. 2: $4536$ é divisível por $3$ e por $9$; $1234$, por nenhum; $7290$, pelos três. 3: $360 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 \cdot 5$ e $84 = 2 \cdot 2 \cdot 3 \cdot 7$. 4: $360 = 84 \cdot 4 + 24$, $84 = 24 \cdot 3 + 12$ e $24 = 12 \cdot 2 + 0$, então $\text{mdc} = 12$ e $\text{mmc} = \frac{360 \cdot 84}{12} = 2520$. 5: $\frac{7}{30}$. 6: o número é $211$. Como $15 \cdot 15 = 225 > 211$, se $211$ fosse composto, pelo argumento do crivo algum fator dele estaria entre $2$ e $14$, e seria múltiplo de $2$, $3$, $5$, $7$, $11$ ou $13$. Nenhum deles divide $211$. Não há contradição: a prova não diz se $N$ é primo ou composto; às vezes é um, às vezes o outro.
 
@@ -248,6 +248,18 @@ Lembra da prova de que $\sqrt{2}$ é irracional, no artigo anterior? Ela começa
 
 Começamos com o cadeado do navegador e um desafio que levou 17 anos para ser resolvido. Agora dá para ver o que está por trás dele: pelo Teorema Fundamental da Aritmética, o produto de dois primos tem **uma única** decomposição. A resposta existe e é só uma. O difícil é encontrá-la.
 
-No próximo artigo, vamos dar um nome mais curto para $2 \cdot 2 \cdot 2$: as potências. Depois, a divisão euclidiana volta no artigo de bases numéricas, e as frações irredutíveis voltam numa pergunta curiosa: por que, para um computador, $0{,}1 + 0{,}2$ não dá $0{,}3$?
+No artigo de potências, vamos dar um nome mais curto para $2 \cdot 2 \cdot 2$. Depois, a divisão euclidiana volta no artigo de bases numéricas, e as frações irredutíveis voltam no de [ponto flutuante](/articles/como-o-computador-guarda-numeros-com-virgula), numa pergunta curiosa: por que, para um computador, $0{,}1 + 0{,}2$ não dá $0{,}3$?
 
 Até a próxima!
+
+## Fontes
+
+- [Euclides, *Elementos*, Livro VII, edição de D. E. Joyce (Clark University)](http://aleph0.clarku.edu/~djoyce/elements/bookVII/bookVII.html): as definições de primo, composto e primos entre si, o algoritmo de Euclides (VII.1 e VII.2) e todo composto ter divisor primo (VII.31). O site está com o certificado HTTPS vencido, por isso o link é HTTP.
+- [Euclides, *Elementos*, proposição IX.20](http://aleph0.clarku.edu/~djoyce/elements/bookIX/propIX20.html): a infinitude dos primos.
+- [MacTutor: Eratosthenes](https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/): a vida de Eratóstenes e o crivo.
+- [Gauss, *Disquisitiones Arithmeticae*, seção 2 (tradução no Wikisource)](https://en.wikisource.org/wiki/Translation:Disquisitiones_Arithmeticae/Second_Section): o artigo 16, com o enunciado da unicidade da decomposição em primos.
+- [GIMPS: M136279841](https://www.mersenne.org/primes/press/M136279841.html): o maior primo conhecido, descoberto em outubro de 2024 por Luke Durant, com 41\,024\,320 algarismos.
+- [Rivest, Shamir e Adleman, *A Method for Obtaining Digital Signatures and Public-key Cryptosystems* (MIT, 1977)](https://dspace.mit.edu/handle/1721.1/148910): o RSA e a segurança apoiada na dificuldade de fatorar.
+- [Weisstein, *CRC Concise Encyclopedia of Mathematics*: RSA Number](https://archive.lib.msu.edu/crcmath/math/math/r/r404.htm): o desafio de 129 algarismos da coluna de Gardner (1977) e a fatoração em 1994.
+- [IETF, RFC 9846 (TLS 1.3)](https://www.rfc-editor.org/rfc/rfc9846): a exigência de suporte a assinaturas RSA, na seção 9.1.
+- [NIST, SP 800-131A Rev. 2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf): o módulo RSA de pelo menos 2048 bits para o governo americano.

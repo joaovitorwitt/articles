@@ -13,9 +13,9 @@ status: pronto
 >
 > Leopold Kronecker
 
-Toda vez que você olha o relógio, está usando uma ideia de uns 5 mil anos.
+Toda vez que você olha o relógio, está usando uma ideia de uns 4 mil anos.
 
-Os sumérios, na antiga Mesopotâmia, contavam em grupos de 60. Os babilônios herdaram esse costume, os astrônomos gregos o usaram para dividir o grau em minutos e segundos de arco, e séculos depois a mesma divisão foi aplicada às horas. Impérios caíram, línguas morreram, mas o 60 dos sumérios sobreviveu até o seu celular.
+Os sumérios, na antiga Mesopotâmia, contavam em grupos de 60. Os babilônios herdaram esse costume, os astrônomos gregos o usaram nas tabelas deles, e é dessa herança que a hora ganhou 60 minutos e o minuto, 60 segundos. Impérios caíram, línguas morreram, mas o 60 dos sumérios sobreviveu até o seu celular.
 
 Os números estão tão presentes no dia a dia que parece que sempre existiram, prontos. Você aprendeu cedo que $2 + 3 = 3 + 2$, que não se divide por zero e que "menos com menos dá mais". Mas alguma vez alguém te explicou **por quê**?
 
@@ -35,23 +35,23 @@ Para isso bastam os números $1, 2, 3, \dots$. Ninguém precisa de $-7$ ovelhas 
 
 ### Os babilônios e o valor da posição
 
-Os sumérios, que viveram no sul da Mesopotâmia, já usavam agrupamentos de 60 por volta de 3000 a.C. Mas o salto de verdade veio com os babilônios, por volta de 2000 a.C.: eles criaram o primeiro **sistema posicional** que se conhece.
+Os sumérios, que viveram no sul da Mesopotâmia, já contavam em grupos de 60. Mas o salto de verdade veio com os babilônios, que tomaram o lugar deles por volta de 2000 a.C.: eles criaram o primeiro **sistema posicional** que se conhece.
 
 E o que isso quer dizer? Que o valor de um símbolo depende da **posição** em que ele aparece. Nós fazemos o mesmo com o nosso sistema decimal: no número $222$, o primeiro $2$ vale duzentos, o segundo vale vinte e o último vale dois. Mesmo símbolo, três valores diferentes.
 
-Os babilônios faziam isso com base 60. Uma curiosidade: por muito tempo eles não tiveram um símbolo para o zero. Quando uma posição estava vazia, deixavam um espaço, e quem lia precisava adivinhar pelo contexto. Só bem mais tarde passaram a usar um sinal para marcar a posição vazia.
+Os babilônios faziam isso com base 60. Uma curiosidade: por muito tempo eles não tiveram um símbolo para o zero. Quando uma posição estava vazia, deixavam um espaço, e quem lia precisava adivinhar pelo contexto. Só por volta de 400 a.C. passaram a usar um sinal para marcar a posição vazia.
 
 ### Os egípcios e as pirâmides
 
 Os egípcios contavam em **base 10**, mas o sistema deles não era posicional: era **aditivo**. Havia um hieróglifo para o 1 (um traço), outro para o 10 (uma espécie de arco), outro para o 100 (uma corda enrolada) e assim por diante. Para escrever 23, desenhavam dois arcos e três traços, e a ordem não importava. Funcionava, mas escrever 999 exigia 27 símbolos.
 
-Para construir as pirâmides, eles usavam unidades de **comprimento**. O côvado real era dividido em 7 palmos, e cada palmo em 4 dedos. A inclinação de uma pirâmide era medida pelo **seked**: quantos palmos a face avança na horizontal a cada côvado de altura. A Grande Pirâmide de Gizé tem um seked de 5 palmos e 2 dedos, o que dá uma inclinação de cerca de $51{,}8°$.
+Para construir as pirâmides, eles usavam unidades de **comprimento**. O côvado real era dividido em 7 palmos, e cada palmo em 4 dedos. A inclinação de uma pirâmide era medida pelo **seked**: quantos palmos a face avança na horizontal a cada côvado de altura. No Papiro de Rhind, o problema 56 pede o seked de uma pirâmide de 360 côvados de base e 250 de altura, e a resposta do escriba é $5\frac{1}{25}$ palmos.
 
-O Papiro de Rhind, copiado pelo escriba Ahmes há uns 3.600 anos, traz problemas de seked e também problemas como repartir alguns pães entre dez homens. E repartir pães não dá para fazer só com números inteiros: aparecem as **frações**.
+O Papiro de Rhind, copiado pelo escriba Ahmes há uns 3700 anos, traz esses problemas de pirâmide e também problemas como repartir alguns pães entre dez homens. E repartir pães não dá para fazer só com números inteiros: aparecem as **frações**.
 
 ### Zero, dívidas e números negativos
 
-Os números negativos demoraram muito para serem aceitos. Na China, os matemáticos já faziam contas com varetas vermelhas para quantidades positivas e pretas para negativas, há uns 2 mil anos.
+Os números negativos demoraram muito para serem aceitos. Na China, o livro *Nove Capítulos sobre a Arte Matemática*, um manual de problemas práticos, já trazia regras para fazer contas com números positivos e negativos.
 
 Na Índia, em 628, o matemático Brahmagupta escreveu o *Brahmasphutasiddhanta*, o primeiro livro conhecido a tratar o zero como um número de verdade e a dar regras para contas com ele e com os negativos. Brahmagupta chamava os positivos de **fortunas** e os negativos de **dívidas**, e uma das regras dele dizia que dívida vezes dívida dá fortuna. Guarde isso, porque vamos provar essa regra mais adiante.
 
@@ -61,7 +61,7 @@ Na Europa, a resistência durou séculos. Em 1544, o alemão Michael Stifel aind
 
 Por último, os gregos. Os pitagóricos acreditavam que tudo no universo podia ser descrito por razões entre números inteiros. Até que alguém percebeu que a diagonal de um quadrado de lado 1, que mede $\sqrt{2}$, não pode ser escrita como uma fração.
 
-Diz a lenda que Hipaso de Metaponto, o pitagórico que teria revelado isso, foi jogado ao mar. Os historiadores duvidam bastante dessa história, mas o choque foi real: existiam números que não eram frações.
+O choque foi real: existiam números que não eram frações.
 
 Repare no padrão: contar deu origem aos naturais; dívidas e temperaturas abaixo de zero, aos negativos; repartir, às frações; e a diagonal do quadrado, a números que não são frações. Cada necessidade nova ampliou o que entendíamos por "número". É exatamente essa ampliação que os conjuntos numéricos organizam.
 
@@ -579,3 +579,16 @@ Kronecker dizia que Deus criou os inteiros. Talvez. Mas as regras que nos deixam
 Nos próximos artigos da série, essas regras vão estar por trás de cada conta. Agora que você sabe de onde elas vêm, nenhum sinal vai te pegar desprevenido.
 
 Até a próxima!
+
+## Fontes
+
+- [MacTutor: Babylonian mathematics](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/): os babilônios substituindo os sumérios por volta de 2000 a.C., o sistema posicional de base 60 e a divisão da hora em minutos e segundos.
+- [MacTutor: Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/): a falta de zero no sistema babilônico, o sinal de posição vazia por volta de 400 a.C. e as regras de Brahmagupta para o zero.
+- [MacTutor: Egyptian numerals](https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_numerals/): os numerais egípcios, de base 10 e aditivos (276 pedia quinze símbolos).
+- [The Rhind Mathematical Papyrus (Universidade de Washington)](https://sites.math.washington.edu/~greenber/Rhind.html): a data do papiro (por volta de 1650 a.C.), o escriba Ahmes e o problema 56, o seked da pirâmide.
+- [MacTutor: Nine Chapters on the Mathematical Art](https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/): o manual chinês de problemas práticos, com regras de cálculo para números negativos.
+- [MacTutor: Brahmagupta](https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/): o *Brahmasphutasiddhanta* de 628, as "fortunas" e "dívidas" e o erro em $0 \div 0$.
+- [MacTutor: Michael Stifel](https://mathshistory.st-andrews.ac.uk/Biographies/Stifel/): a *Arithmetica integra* (1544) e os números "absurdos".
+- [MacTutor: Giuseppe Peano](https://mathshistory.st-andrews.ac.uk/Biographies/Peano/): os axiomas de Peano, publicados em 1889.
+- [MacTutor: Leopold Kronecker](https://mathshistory.st-andrews.ac.uk/Biographies/Kronecker/): a frase "Deus criou os inteiros; todo o resto é obra do homem".
+- [Euclides, *Elementos*, edição de D. E. Joyce (Clark University)](http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html): os cinco postulados e as cinco noções comuns do Livro I. O site está com o certificado HTTPS vencido, por isso o link é HTTP.

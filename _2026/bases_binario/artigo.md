@@ -5,7 +5,7 @@ descricao: "Por que 10 nem sempre quer dizer dez: bases numéricas, conversões,
 serie: computacao
 ordem: 1
 tags: [ciência da computação]
-data: "2026-11-02"
+data: "2026-10-26"
 status: pronto
 ---
 
@@ -19,7 +19,7 @@ A piada só funciona porque "10" não quer dizer dez. Quer dizer dois. E isso n�
 
 Você já esbarrou nisso sem perceber. As capas dos artigos deste site têm fundo preto, e no código do site esse preto se escreve `#000000`. O branco dos traços é `#FFFFFF`. Isso também é um número, só que escrito em base 16, com letras no meio dos algarismos.
 
-No primeiro artigo da série de matemática básica, vimos que os babilônios contavam em base 60 e que o relógio herdou isso. Neste artigo vamos levar essa ideia até o fim: a base é uma escolha, e o computador escolheu a 2. Vamos ver o que muda de uma base para outra, como converter, por que o computador fala em zeros e uns e como somar nessa língua.
+No [artigo de axiomas](/articles/os-axiomas-por-tras-da-aritmetica), vimos que os babilônios contavam em base 60 e que o relógio herdou isso. Neste artigo vamos levar essa ideia até o fim: a base é uma escolha, e o computador escolheu a 2. Vamos ver o que muda de uma base para outra, como converter, por que o computador fala em zeros e uns e como somar nessa língua.
 
 Então pegue papel e caneta, e vamos lá.
 
@@ -242,7 +242,7 @@ Ou seja, cada cor são três bytes, um por canal:
 
 Quantas cores dá para escrever assim? São $6$ algarismos hexadecimais, ou $24$ bits, então
 
-$$16^6 = 2^{24} = 16.777.216$$
+$$16^6 = 2^{24} = 16\,777\,216$$
 
 cores, os "cerca de 17 milhões" que a especificação menciona.
 
@@ -298,7 +298,7 @@ cores, os "cerca de 17 milhões" que a especificação menciona.
 6. Quantos valores cabem em $16$ bits? Qual é o maior deles?
 7. Explique, usando a divisão euclidiana, por que um número é par exatamente quando termina em $0$ na escrita binária.
 
-**Respostas.** 1: $32 + 8 + 4 + 1 = 45$. 2: $(1100100)_2$. 3: $1 \cdot 60^2 + 1 \cdot 60 + 1 = 3661$ segundos, em base 60. 4: $(10100)_2$; em decimal, $13 + 7 = 20$. 5: $(FF)_{16}$; vermelho no máximo, sem verde e sem azul, ou seja, vermelho puro. 6: $2^{16} = 65.536$ valores; o maior é $65.535$. 7: o último algarismo binário é o resto da divisão por $2$, e um número é par exatamente quando esse resto é $0$.
+**Respostas.** 1: $32 + 8 + 4 + 1 = 45$. 2: $(1100100)_2$. 3: $1 \cdot 60^2 + 1 \cdot 60 + 1 = 3661$ segundos, em base 60. 4: $(10100)_2$; em decimal, $13 + 7 = 20$. 5: $(FF)_{16}$; vermelho no máximo, sem verde e sem azul, ou seja, vermelho puro. 6: $2^{16} = 65\,536$ valores; o maior é $65\,535$. 7: o último algarismo binário é o resto da divisão por $2$, e um número é par exatamente quando esse resto é $0$.
 
 ## Concluindo
 
@@ -306,6 +306,15 @@ Começamos com uma piada, e agora ela tem graça: em base 2, $10$ é dois, entã
 
 Os babilônios escolheram 60, os indianos escolheram 10 e o computador escolheu 2, porque é o que um circuito sabe fazer bem. Leibniz enxergou a beleza do 0 e do 1 muito antes de existir uma máquina para aproveitá-la, e ainda disse que contar de dezesseis em dezesseis seria mais vantajoso que de dez em dez. As capas deste site, em `#000000` e `#FFFFFF`, estão escritas justamente nessa base.
 
-Ficou faltando uma coisa: até aqui, só escrevemos números inteiros em binário. E as frações? Como se escreve $0{,}1$ só com zeros e uns? A resposta é mais estranha do que parece, e é por causa dela que, no Python, `0.1 + 0.2` dá `0.30000000000000004`. Esse é o assunto de um próximo artigo da série de computação.
+Ficou faltando uma coisa: até aqui, só escrevemos números inteiros em binário. E as frações? Como se escreve $0{,}1$ só com zeros e uns? A resposta é mais estranha do que parece, e é por causa dela que, no Python, `0.1 + 0.2` dá `0.30000000000000004`. Esse é o assunto do artigo sobre [ponto flutuante](/articles/como-o-computador-guarda-numeros-com-virgula).
 
 Até a próxima!
+
+## Fontes
+
+- [Leibniz, *Explication de l'Arithmétique Binaire* (1703), tradução de L. Strickland](https://www.leibniz-translations.com/binary): o artigo de 1703, os exemplos em binário e as figuras de Fuxi.
+- [MacTutor: Gottfried Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/): o sistema binário pronto por volta de 1679 e publicado só depois.
+- [MacTutor: Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/): o numeral decimal posicional com zero da inscrição de Gwalior (876).
+- [Shannon, *A Mathematical Theory of Communication* (1948)](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf): a palavra "bit" e a sugestão de Tukey, na nota de rodapé da introdução.
+- [NIST: Prefixes for binary multiples](https://physics.nist.gov/cuu/Units/binary.html): $1\ \text{B} = 8\ \text{bit}$.
+- [W3C, CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/): as cores em `#RRGGBB`.
