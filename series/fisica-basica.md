@@ -10,6 +10,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 |-------|--------|-------|
 | 1 | Quantos grãos de areia cabem no universo? Notação científica e o SI ([#4](https://github.com/joaovitorwitt/articles/issues/4)) | `_2026/notacao_cientifica_si` |
 | 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` |
+| 3 | Por que o martelo e a pena caem juntos? As leis de Newton ([#26](https://github.com/joaovitorwitt/articles/issues/26)) | `_2026/leis_newton` |
 
 ## O que cada artigo apresentou
 
@@ -32,3 +33,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Valores que o artigo fixou:** $g \approx 9{,}8\ \text{m/s}^2$ (padrão convencional $9{,}806\,65\ \text{m/s}^2$; vestibulares usam $10$); $g_{\text{Lua}} \approx 1{,}62\ \text{m/s}^2$.
 - **Python:** simulação da queda em passos `dt` (método de Euler, sem o nome), comparada com a fórmula.
 - **Fora do escopo, deixado para depois:** limite e derivada, vetores e movimento em duas dimensões, resistência do ar, a causa da aceleração (gancho para as leis de Newton).
+
+### 3. Por que o martelo e a pena caem juntos? As leis de Newton (`_2026/leis_newton`)
+
+- **Conceitos:** dinâmica; força como empurrão ou puxão, com sentido dado pelo sinal numa reta; força resultante $\sum F$; primeira lei (inércia); referencial inercial (o chão serve, com a ressalva de que a Terra gira); segunda lei $\sum F = m \cdot a$; massa como quantidade de matéria e medida da inércia; newton; peso $P = mg$, diferente de massa; a balança mede força; terceira lei, com o par em corpos diferentes; força normal (perpendicular à superfície), tração, atrito (só como força contra o deslizamento, sem coeficiente); força interna não acelera o corpo inteiro; diagrama de corpo livre e um roteiro de 5 passos.
+- **Resultados deduzidos:** a primeira lei como caso $\sum F = 0$ da segunda (pelo produto nulo); $a = \frac{mg}{m} = g$ para qualquer massa, sem ar; peso e normal não são par de ação e reação, e só são iguais quando a segunda lei manda; balança no elevador, $N = P + m \cdot a$ (e zero em queda livre); a frenagem do carro da cinemática feita pelo atrito do chão.
+- **História:** Aristóteles (movimento natural e forçado, todo movimento com um motor); Galileu nos *Discorsi* (1638): a bola que sobe até a mesma altura e o movimento perpétuo no plano horizontal; Newton (1643–1727), as primeiras versões das leis em 1666, Halley e os *Principia* (1687, em latim), na tradução de Andrew Motte; exemplos de Newton (projéteis, dedo e pedra, cavalo e pedra).
+- **Notação:** $\sum F$ sem limites; $P$, $N$, $T$, $f$; $P_{\text{martelo}}$; $1\ \text{N} = 1\ \text{kg} \cdot \text{m/s}^2$; $g_{\text{Lua}}$.
+- **Termos:** dinâmica, força, força resultante, inércia, referencial inercial, massa, peso, newton, ação e reação, força normal, tração, atrito, força interna, diagrama de corpo livre.
+- **Valores que o artigo fixou:** martelo $1{,}32\ \text{kg}$ e pena $0{,}03\ \text{kg}$ (valor do relatório da NASA, que ela mesma acha alto demais).
+- **Fora do escopo, deixado para depois:** forças em duas dimensões e vetores, plano inclinado, coeficiente de atrito, corpos ligados, gravitação universal, quantidade de movimento; trabalho e energia anunciados como o próximo passo da física.

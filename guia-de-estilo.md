@@ -89,6 +89,7 @@ Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos f
 - Notação científica: $a \times 10^n$, com `\times` e $1 \leq |a| < 10$. *(Origem: notacao_cientifica_si, v4)*
 - Base indicada por índice entre parênteses, também em frações: $(1101)_2$, $(D6)_{16}$, $(0{,}011)_2$. Na base 10, sem índice. *(Origem: bases_binario e ponto_flutuante, v1)*
 - Cinemática: posição $x$ (e $y$ na vertical, com o eixo para cima e $a = -g$), não $s$; médias com índice, $v_m$ e $a_m$; instantâneas sem índice, $v$ e $a$; valores em $t = 0$ com índice zero, $x_0$ e $v_0$. *(Origem: cinematica, v3)*
+- Dinâmica: peso $P$, normal $N$, tração $T$, atrito $f$ e resultante $\sum F$; segunda lei $\sum F = m \cdot a$ e peso $P = mg$. **Massa** em quilogramas e **peso** em newtons, sempre separados. *(Origem: leis_newton, v3)*
 
 ## Números e unidades
 
