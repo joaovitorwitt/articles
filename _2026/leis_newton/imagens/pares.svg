@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" font-family="Cambria, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Caixa, mesa e Terra desenhadas separadas. Na caixa agem o peso P, para baixo, e a normal N, para cima. A reação do peso é a caixa puxando a Terra para cima; a reação da normal é a caixa empurrando a mesa para baixo.</title>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker>
+  </defs>
+  <rect width="600" height="860" fill="#fff"/>
+  <rect x="30" y="22" width="22" height="22" fill="#c05621"/>
+  <text x="64" y="41" font-size="24" fill="#2d3748">par do peso: Terra e caixa</text>
+  <rect x="30" y="62" width="22" height="22" fill="#2b6cb0"/>
+  <text x="64" y="81" font-size="24" fill="#2d3748">par da normal: mesa e caixa</text>
+  <!-- caixa -->
+  <rect x="220" y="230" width="160" height="110" rx="4" fill="#edf2f7" stroke="#2d3748" stroke-width="3"/>
+  <text x="300" y="294" font-size="26" fill="#2d3748" text-anchor="middle">caixa</text>
+  <line x1="260" y1="230" x2="260" y2="130" stroke="#2b6cb0" stroke-width="5" marker-end="url(#b)"/>
+  <text x="240" y="160" font-size="30" fill="#2b6cb0" text-anchor="end" font-style="italic">N</text>
+  <line x1="340" y1="340" x2="340" y2="440" stroke="#c05621" stroke-width="5" marker-end="url(#o)"/>
+  <text x="360" y="430" font-size="30" fill="#c05621" font-style="italic">P</text>
+  <!-- mesa -->
+  <rect x="110" y="480" width="380" height="28" fill="#edf2f7" stroke="#2d3748" stroke-width="3"/>
+  <line x1="140" y1="508" x2="140" y2="620" stroke="#2d3748" stroke-width="3"/>
+  <line x1="460" y1="508" x2="460" y2="620" stroke="#2d3748" stroke-width="3"/>
+  <text x="400" y="560" font-size="26" fill="#2d3748" text-anchor="middle">mesa</text>
+  <line x1="260" y1="508" x2="260" y2="600" stroke="#2b6cb0" stroke-width="5" marker-end="url(#b)"/>
+  <!-- Terra -->
+  <path d="M20,850 Q300,690 580,850" fill="#edf2f7" stroke="#2d3748" stroke-width="3"/>
+  <text x="300" y="830" font-size="26" fill="#2d3748" text-anchor="middle">Terra</text>
+  <line x1="340" y1="772" x2="340" y2="672" stroke="#c05621" stroke-width="5" marker-end="url(#o)"/>
+</svg>
