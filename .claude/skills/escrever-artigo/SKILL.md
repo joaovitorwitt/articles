@@ -31,7 +31,7 @@ Argumento: número da issue. Se não vier, use a próxima da trilha: a issue abe
 
 ## 4. Escrever
 
-- Siga a estrutura da voz do autor: gancho concreto, história antes da teoria, conceitos com definição e exemplo, resultados provados quando couber, Resumo, Exercícios com respostas, Concluindo, "Até a próxima!" e `## Fontes` (de 4 a 10 itens, com link e o que cada um sustenta; ver "Fontes" no guia).
+- Siga a estrutura da voz do autor: gancho concreto, história antes da teoria, conceitos com definição e exemplo, resultados provados quando couber, Resumo, Exercícios com a resposta de cada um num bloco `::: resposta` (ver "Exercícios" no guia), Concluindo, "Até a próxima!" e `## Fontes` (de 4 a 10 itens, com link e o que cada um sustenta; ver "Fontes" no guia).
 - Tamanho: de 2.000 a 3.500 palavras de prosa, sem contar frontmatter, fórmulas em bloco, código, tabelas, Exercícios e Fontes.
 - Outro artigo da trilha já publicado leva o link `/articles/<slug>` na primeira menção; o que ainda não foi publicado é citado sem link, pelo assunto (ver "Links entre artigos" no guia).
 - Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags` com uma tag só, a área do artigo (`[física]`, `[matemática]` ou `[ciência da computação]`), `status: em-revisao`. A `data` fica vazia até o artigo virar `pronto` (passo 6).
