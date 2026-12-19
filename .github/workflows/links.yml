@@ -1,0 +1,48 @@
+name: Conferir links
+
+# Fica fora do PR de propósito: um site fora do ar não pode travar o merge.
+on:
+  schedule:
+    - cron: "0 12 1 * *" # dia 1 de cada mês, 9h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+# Uma rodada de cada vez, para duas não abrirem a mesma issue.
+concurrency:
+  group: links
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Testar os links
+        run: python scripts/links.py --relatorio "$RUNNER_TEMP/quebrados.md"
+
+      # O relatório só existe quando há link quebrado.
+      - name: Abrir ou atualizar a issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITULO: Links de fontes quebrados
+        run: |
+          relatorio="$RUNNER_TEMP/quebrados.md"
+          [ -f "$relatorio" ] || exit 0
+          numero=$(gh issue list --state open --limit 500 --json number,title \
+            --jq 'map(select(.title == env.TITULO))[0].number // empty')
+          if [ -n "$numero" ]; then
+            gh issue edit "$numero" --body-file "$relatorio"
+          else
+            gh issue create --title "$TITULO" --label bug --body-file "$relatorio"
+          fi
