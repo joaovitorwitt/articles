@@ -32,7 +32,10 @@ Leia, nesta ordem:
 
 ```sh
 py scripts/checagens.py <caminho/do/artigo.md>
+py scripts/verificar.py <caminho/do/artigo.md>
 ```
+
+O `verificar.py` roda o código, converte as fórmulas e refaz as contas do `verificacoes.py`. Confira também se o `verificacoes.py` cobre os exemplos e as respostas do texto atual: conta nova ou mudada sem teste é apontamento `importante`.
 
 Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento existente); os avisos entram na seção de português ou metadados quando forem relevantes. Não repita o relatório bruto.
 
@@ -92,7 +95,7 @@ Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois
 - [ ] Nenhum apontamento bloqueante aberto (<quantos e quais números>)
 - [ ] Título e descrição preenchidos (descrição até ~160 caracteres)
 - [ ] Seção `## Fontes` no fim, com 4 a 10 itens
-- [ ] `scripts/checagens.py` sem erros
+- [ ] `scripts/checagens.py` e `scripts/verificar.py` sem erros
 - [ ] <itens específicos deste artigo>
 ```
 

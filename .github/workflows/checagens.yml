@@ -28,6 +28,10 @@ jobs:
         with:
           python-version: "3.13"
 
+      # Só o verificar.py tem dependência.
+      - name: Instalar as dependências da verificação
+        run: python -m pip install --quiet -r requirements-dev.txt
+
       - name: Testar os scripts
         run: python -m unittest discover -s scripts
 
@@ -37,6 +41,7 @@ jobs:
           falhou=0
           for artigo in _*/*/artigo.md; do
             python scripts/checagens.py "$artigo" || falhou=1
+            python scripts/verificar.py "$artigo" || falhou=1
           done
           exit "$falhou"
 

@@ -37,8 +37,10 @@ Argumento: número da issue. Se não vier, use a próxima da trilha: a issue abe
 - Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags` com uma tag só, a área do artigo (`[física]`, `[matemática]` ou `[ciência da computação]`), `status: em-revisao`. A `data` fica vazia até o artigo virar `pronto` (passo 6).
 - Ilustrações em SVG em `imagens/`, conferidas renderizadas com o Chrome headless:
   `chrome.exe --headless=new --disable-gpu --hide-scrollbars --window-size=W,H --screenshot=out.png file:///<caminho>.svg`
+- Código em blocos `python`, que precisam rodar (com `>>>`, dando a saída mostrada); o que não deve rodar usa `text`.
+- Se há resposta numérica, escreva `verificacoes.py` na pasta do artigo, com funções `test_*` que refazem as contas dos exemplos e das respostas com `fractions`, `decimal` ou `math`, a partir dos dados do enunciado (e não repetindo o resultado do texto).
 - Leia o texto em voz alta, mentalmente: frase que o autor não diria sai.
-- Rode `py scripts/checagens.py <artigo.md>` até não sobrar erro nem aviso. Dois avisos podem ficar: o de `data` vazia (esperado até o passo 6) e o de "próximo artigo" sem link quando o artigo citado ainda não foi publicado.
+- Rode `py scripts/verificar.py <artigo.md>` até não sobrar erro, e `py scripts/checagens.py <artigo.md>` até não sobrar erro nem aviso. Dois avisos podem ficar: o de `data` vazia (esperado até o passo 6) e o de "próximo artigo" sem link quando o artigo citado ainda não foi publicado.
 
 ## 5. Revisar
 

@@ -13,6 +13,7 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 - `guia-de-estilo.md`: convenções de termos, notação e escrita.
 - `_templates/artigo.md`: modelo com o frontmatter.
 - `scripts/checagens.py`: checagens automáticas.
+- `scripts/verificar.py`: roda o código, converte as fórmulas e refaz as contas.
 - `scripts/publicar.py`: publicação no site, rodada pelo GitHub Actions.
 - `.claude/skills/`: as skills `novo-artigo`, `escrever-artigo` e `revisar-artigo` do Claude Code.
 
@@ -53,10 +54,27 @@ O relatório traz o total de erros, avisos, "no qual" e palavras de prosa. Erro 
 
 Se um link externo abre, o script não confere.
 
+## Verificação
+
+```sh
+py -m pip install -r requirements-dev.txt   # uma vez
+py scripts/verificar.py _2026/ponto_flutuante/artigo.md
+```
+
+Tudo o que o script aponta é erro. Cada artigo tem 60 segundos, num processo à parte.
+
+| Verificação | O que falha |
+|---|---|
+| Código: blocos com cerca `python`, `py` ou sem linguagem, também dentro de citação, na ordem do texto e com as mesmas variáveis | bloco com `>>>` que não dá a saída mostrada, ou bloco sem `>>>` que termina em erro. O que não deve rodar usa outra linguagem, como `text` |
+| Fórmulas: toda `$...$` e `$$...$$`, convertida pelo `latex2mathml` na versão do portfolio | fórmula que o site não converte |
+| Respostas: as funções `test_*` do `verificacoes.py` na pasta do artigo | conta errada; arquivo sem nenhum teste; artigo com resposta numérica sem o arquivo |
+
+O `verificacoes.py` refaz as contas dos exemplos e das respostas com `fractions`, `decimal` ou `math`, e não é enviado ao site. Os artigos anteriores a ele que não têm o arquivo estão listados em `SEM_VERIFICACOES`, no script; artigo novo não entra na lista. Ao mudar uma versão em `requirements-dev.txt`, use a do portfolio.
+
 Em todo pull request, o job `checagens` da Action [Checagens](.github/workflows/checagens.yml) roda:
 
 1. os testes dos scripts;
-2. o `checagens.py` em todos os artigos, inclusive os rascunhos, e só falha depois de checar todos;
+2. o `checagens.py` e o `verificar.py` em todos os artigos, inclusive os rascunhos, e só falha depois de checar todos;
 3. o `publicar.py --dry-run` entre a base e o commit de merge do PR, que mostra no log o que o merge publicaria, com a mesma trava de data dos artigos novos.
 
 Nada é enviado ao site: o job não recebe o `PORTFOLIO_PUBLISH_TOKEN`.
@@ -81,7 +99,7 @@ Para ver o que seria enviado, sem enviar:
 py scripts/publicar.py --dry-run _2026/axiomas
 ```
 
-Testes: `py -m unittest discover -s scripts`.
+Testes: `py -m unittest discover -s scripts` (precisa do `requirements-dev.txt`).
 
 Os exemplos usam `py`, o lançador do Python no Windows; em outro sistema, troque por `python` (os workflows usam `python`).
 
