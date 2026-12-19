@@ -38,7 +38,7 @@ Argumento: número da issue. Se não vier, use a próxima da trilha: a issue abe
 - Ilustrações em SVG em `imagens/`, conferidas renderizadas com o Chrome headless:
   `chrome.exe --headless=new --disable-gpu --hide-scrollbars --window-size=W,H --screenshot=out.png file:///<caminho>.svg`
 - Leia o texto em voz alta, mentalmente: frase que o autor não diria sai.
-- Rode `py scripts/checagens.py <artigo.md>` até não sobrar erro nem aviso (menos o de `data` vazia, esperado até o passo 6).
+- Rode `py scripts/checagens.py <artigo.md>` até não sobrar erro nem aviso. Dois avisos podem ficar: o de `data` vazia (esperado até o passo 6) e o de "próximo artigo" sem link quando o artigo citado ainda não foi publicado.
 
 ## 5. Revisar
 
