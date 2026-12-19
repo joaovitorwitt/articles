@@ -56,4 +56,7 @@ Sem esperar a leitura do autor:
 4. PR para a `main` com `Closes #n` na descrição e o resumo das revisões (`gh pr create`).
 5. Espere o CI (`gh pr checks --watch`). Se o job `checagens` falhar, corrija no branch e espere de novo.
 6. Merge (`gh pr merge --merge --delete-branch`), que fecha a issue e envia ao site, que mostra o artigo na `data`. Confira se a Action "Publicar no site" passou (`gh run list --workflow publicar.yml`).
-7. Avise o autor com a data, o link do PR e o do artigo.
+7. Comente na issue (`gh issue comment <n>`) o dia e a hora em que o artigo sai, em horário de Brasília (`data` sem hora vale 9h), e o link:
+   - artigo agendado: o link de prévia, que a Action mostra na linha `prévia:` (`gh run view <id> --log`). Vale 7 dias; para gerar outro, republique com `gh workflow run publicar.yml -f pasta=<pasta>`;
+   - artigo que já saiu (sem a linha `prévia:`): o link do artigo.
+8. Avise o autor com a data, o link do PR e o do artigo ou da prévia.

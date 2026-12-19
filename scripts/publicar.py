@@ -369,6 +369,8 @@ def executar(args, raiz=RAIZ):
             continue
         acao = "publicado" if resultado["created"] else "atualizado"
         print(f"  {acao}: {urljoin(url_site + '/', resultado['url'])}")
+        if resultado.get("preview_url"):  # só vem para artigo agendado
+            print(f"  prévia: {urljoin(url_site + '/', resultado['preview_url'])}")
         for aviso in resultado.get("warnings") or []:
             registrar("AVISO", f"{pasta}: {aviso}")
     return 1 if falhou else 0
