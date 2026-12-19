@@ -206,6 +206,20 @@ class TestePublicar(unittest.TestCase):
                 self.assertIn(esperado, saida)
                 self.assertNotIn("segredo", saida)
 
+    def test_mostra_o_link_de_previa_do_artigo_agendado(self):
+        self.criar("um")
+        previa = "https://s/articles/um?preview=abc.def"
+        Site.resposta = (201, {"url": "https://s/articles/um", "created": True, "preview_url": previa})
+        codigo, saida = self.rodar("_2026/um")
+        self.assertEqual(codigo, 0, saida)
+        self.assertIn(f"prévia: {previa}\n", saida)
+
+    def test_sem_preview_url_nao_fala_em_previa(self):
+        self.criar("um")
+        codigo, saida = self.rodar("_2026/um")
+        self.assertEqual(codigo, 0, saida)
+        self.assertNotIn("prévia", saida)
+
     def test_mostra_avisos_do_site(self):
         self.criar("um")
         Site.resposta = (200, {"url": "https://s/articles/um", "created": False, "warnings": ["sem figura"]})
