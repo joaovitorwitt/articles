@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img">
+  <title>Um círculo de dezesseis marcas em traço branco sobre fundo preto: um passo para trás a partir de 0000 cai em 1111, o −1</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round">
+    <circle cx="960" cy="560" r="330"/>
+    <line x1="960.0" y1="248.0" x2="960.0" y2="212.0"/>
+    <line x1="1079.4" y1="271.7" x2="1093.2" y2="238.5"/>
+    <line x1="1180.6" y1="339.4" x2="1206.1" y2="313.9"/>
+    <line x1="1248.3" y1="440.6" x2="1281.5" y2="426.8"/>
+    <line x1="1272.0" y1="560.0" x2="1308.0" y2="560.0"/>
+    <line x1="1248.3" y1="679.4" x2="1281.5" y2="693.2"/>
+    <line x1="1180.6" y1="780.6" x2="1206.1" y2="806.1"/>
+    <line x1="1079.4" y1="848.3" x2="1093.2" y2="881.5"/>
+    <line x1="960.0" y1="872.0" x2="960.0" y2="908.0"/>
+    <line x1="840.6" y1="848.3" x2="826.8" y2="881.5"/>
+    <line x1="739.4" y1="780.6" x2="713.9" y2="806.1"/>
+    <line x1="671.7" y1="679.4" x2="638.5" y2="693.2"/>
+    <line x1="648.0" y1="560.0" x2="612.0" y2="560.0"/>
+    <line x1="671.7" y1="440.6" x2="638.5" y2="426.8"/>
+    <line x1="739.4" y1="339.4" x2="713.9" y2="313.9"/>
+    <line x1="840.6" y1="271.7" x2="826.8" y2="238.5"/>
+    <path d="M953.0,160.1 A400,400 0 0 0 813.4,187.8"/>
+    <path d="M834.0,163.6 L813.4,187.8 L844.9,191.5"/>
+  </g>
+  <g fill="#fff" font-family="Cambria Math, Cambria, Georgia, serif" font-size="80" text-anchor="middle">
+    <text x="1070" y="160">0000</text>
+    <text x="700" y="200">1111</text>
+    <text x="960" y="590">0 − 1 = −1</text>
+  </g>
+</svg>
