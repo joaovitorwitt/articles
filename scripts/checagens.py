@@ -11,6 +11,7 @@ import sys
 from datetime import date
 from pathlib import Path
 from urllib.parse import unquote
+from xml.etree import ElementTree
 
 CAMPOS = ["titulo", "slug", "descricao", "serie", "ordem", "tags", "data", "status"]
 STATUS_VALIDOS = {"rascunho", "em-revisao", "pronto"}
@@ -63,6 +64,9 @@ VIZINHO = re.compile(r"\b(pr[óo]xim[oa]s? artigos?|artigos? (anterior(es)?|pass
 # Sites sem certificado válido: o link http é o único que abre. Conferido em 19/12/2026.
 SEM_HTTPS = ("http://aleph0.clarku.edu/",)
 MINIMO_PALAVRAS, MAXIMO_PALAVRAS = 2000, 3500
+# No celular a figura fica com cerca de 360 px de largura, e letra menor que 11 px não se lê.
+LARGURA_CELULAR, MINIMO_LETRA = 360, 11
+TAMANHO_PADRAO = 16  # o do navegador, para texto sem font-size
 
 
 def ler_frontmatter(linhas):
@@ -247,6 +251,40 @@ def checar_imagens(linhas, inicio, pasta, erros):
                 erros.append(f"linha {n}: imagem não encontrada: {caminho}")
 
 
+def menor_letra(elemento, herdado=TAMANHO_PADRAO):
+    """Menor font-size (em unidades do viewBox) entre os textos do elemento, ou None sem texto."""
+    estilo = re.search(r"(?:^|;)\s*font-size\s*:\s*([\d.]+)", elemento.get("style", ""))
+    declarado = estilo.group(1) if estilo else elemento.get("font-size")
+    tamanho = float(declarado.strip().removesuffix("px")) if declarado else herdado
+    eh_texto = elemento.tag.rsplit("}", 1)[-1] in ("text", "tspan")
+    tamanhos = [tamanho] if eh_texto and (elemento.text or "").strip() else []
+    tamanhos += [t for t in (menor_letra(filho, tamanho) for filho in elemento) if t is not None]
+    return min(tamanhos, default=None)
+
+
+def checar_letras(linhas, inicio, pasta, erros):
+    """Tamanho das letras dos SVG usados no texto, com a figura na largura do celular."""
+    for n, linha in enumerate(linhas[inicio:], start=inicio + 1):
+        for caminho in IMAGEM_MD.findall(linha) + IMAGEM_HTML.findall(linha):
+            arquivo = pasta / unquote(caminho)
+            if arquivo.suffix.lower() != ".svg" or arquivo.stem == "capa" or not arquivo.is_file():
+                continue
+            try:
+                raiz = ElementTree.parse(arquivo).getroot()
+                menor = menor_letra(raiz)
+                if menor is None:
+                    continue
+                largura = float(raiz.get("viewBox", "").replace(",", " ").split()[2])
+                no_celular = menor * LARGURA_CELULAR / largura
+            except (ElementTree.ParseError, ValueError, IndexError, ZeroDivisionError):
+                erros.append(f"linha {n}: não deu para medir as letras de {caminho} (XML, viewBox ou font-size)")
+                continue
+            if no_celular < MINIMO_LETRA:
+                erros.append(
+                    f"linha {n}: letra com {no_celular:.1f} px no celular em {caminho} (mínimo: {MINIMO_LETRA} px)"
+                )
+
+
 def mascarar_formulas(linhas):
     """Troca as fórmulas por um 'F', mantendo as quebras de linha e a numeração."""
     texto = FORMULA.sub(lambda m: "F" + "\n" * m.group(0).count("\n"), "\n".join(linhas))
@@ -400,6 +438,7 @@ def checar(caminho):
     checar_lembretes(corpo, inicio, erros)
     checar_delimitadores(corpo, inicio, erros)
     checar_imagens(corpo, inicio, caminho.parent, erros)
+    checar_letras(corpo, inicio, caminho.parent, erros)
     checar_texto_alternativo(corpo, inicio, erros)
     checar_links(corpo, inicio, caminho, erros)
     checar_milhar(corpo, inicio, erros)
