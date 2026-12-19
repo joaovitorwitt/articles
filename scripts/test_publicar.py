@@ -35,6 +35,10 @@ status: {status}
 Texto com figura.
 
 ![Figura](imagens/figura.svg)
+
+## Fontes
+
+- Fonte de teste.
 """
 
 
@@ -69,6 +73,19 @@ class Site(BaseHTTPRequestHandler):
         pass
 
 
+def registrar_na_serie(raiz, pasta):
+    """Põe a pasta na tabela da série, se ainda não estiver, e devolve a ordem dela."""
+    serie = raiz / "series" / "matematica-basica.md"
+    serie.parent.mkdir(exist_ok=True)
+    linhas = serie.read_text(encoding="utf-8").splitlines() if serie.is_file() else []
+    for ordem, linha in enumerate(linhas, start=1):
+        if f"`{pasta}`" in linha:
+            return ordem
+    linhas.append(f"| {len(linhas) + 1} | Artigo | `{pasta}` |")
+    serie.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    return len(linhas)
+
+
 class TestePublicar(unittest.TestCase):
     def setUp(self):
         temporaria = tempfile.TemporaryDirectory()
@@ -96,6 +113,8 @@ class TestePublicar(unittest.TestCase):
     def criar(self, nome, slug="um", status="pronto", texto=ARTIGO):
         pasta = self.raiz / "_2026" / nome
         (pasta / "imagens").mkdir(parents=True, exist_ok=True)
+        ordem = registrar_na_serie(self.raiz, f"_2026/{nome}")
+        texto = texto.replace("ordem: 1\n", f"ordem: {ordem}\n")
         (pasta / "artigo.md").write_text(texto.format(slug=slug, status=status), encoding="utf-8")
         (pasta / "imagens" / "figura.svg").write_bytes(b"<svg/>")
         (pasta / "imagens" / "capa.png").write_bytes(b"\x89PNG\r\n\x00")
@@ -407,6 +426,7 @@ class TesteTags(unittest.TestCase):
             (pasta / "imagens" / "figura.svg").write_bytes(b"<svg/>")
             texto = ARTIGO.format(slug="a", status="rascunho").replace("[matemática]", "[]")
             (pasta / "artigo.md").write_text(texto, encoding="utf-8")
+            registrar_na_serie(Path(temporaria), "_2026/a")
             erros, avisos, _ = checagens.checar(pasta / "artigo.md")
         self.assertEqual((len(erros), avisos), (1, []))
         self.assertIn("0 tags", erros[0])

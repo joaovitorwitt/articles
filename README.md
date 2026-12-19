@@ -32,7 +32,26 @@ O status de cada artigo fica só no frontmatter (`status`); os arquivos de `seri
 py scripts/checagens.py _2026/axiomas/artigo.md
 ```
 
-Verifica frontmatter, slug (formato e repetição), tamanho da descrição, lembretes esquecidos, delimitadores `$`/`$$`, imagens ausentes, ocorrências de "no qual" e vícios de escrita de IA listados no guia de estilo. Sai com código 1 se encontrar erro.
+O relatório traz o total de erros, avisos, "no qual" e palavras de prosa. Erro dá saída com código 1; aviso não. Nada usa a rede.
+
+| Checagem | Nível |
+|---|---|
+| Frontmatter: campos, `status`, tag única da lista, descrição até 160 caracteres | erro (campo vazio só é erro em artigo `pronto`) |
+| `slug` fora do formato ou repetido | erro |
+| `data` fora do formato `AAAA-MM-DD`, com hora opcional | erro |
+| `serie` sem arquivo em `series/`, `ordem` ou pasta diferentes da tabela da série, `ordem` repetida | erro |
+| Artigo `pronto` sem a seção `## Fontes`, ou com ela vazia | erro |
+| Lembrete esquecido (`TODO`, `(exemplo)` etc.) | erro |
+| `$` ou `$$` sem par | erro |
+| Milhar com ponto dentro de fórmula (`16.777.216`) | erro |
+| Imagem que não existe ou sem texto alternativo | erro |
+| Link vazio, `http://` ou relativo quebrado (exceção: `aleph0.clarku.edu`, sem certificado válido) | erro |
+| `/articles/<slug>` que não existe no repositório | erro |
+| "no qual" e variações, vícios de escrita de IA do guia de estilo | aviso |
+| Prosa fora de 2.000 a 3.500 palavras, contadas como no guia (não vale para rascunho) | aviso |
+| "próximo artigo" ou "artigo anterior" sem link na mesma frase | aviso |
+
+Se um link externo abre, o script não confere.
 
 Em todo pull request, o job `checagens` da Action [Checagens](.github/workflows/checagens.yml) roda:
 
