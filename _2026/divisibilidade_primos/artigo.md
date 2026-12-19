@@ -5,6 +5,7 @@ descricao: "Divisão com resto, critérios de divisibilidade, o crivo de Eratós
 serie: matematica-basica
 ordem: 2
 tags: [matemática]
+requisitos: [os-axiomas-por-tras-da-aritmetica]
 data: "2026-10-12"
 status: pronto
 ---

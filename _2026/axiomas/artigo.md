@@ -5,6 +5,7 @@ descricao: "Dos babilônios aos axiomas: os conjuntos numéricos e as regras da 
 serie: matematica-basica
 ordem: 1
 tags: [matemática]
+requisitos: []
 data: "2026-10-05"
 status: pronto
 ---

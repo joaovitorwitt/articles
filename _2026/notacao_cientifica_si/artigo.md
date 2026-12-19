@@ -5,6 +5,7 @@ descricao: "De Arquimedes ao SI de 2019: notação científica, ordens de grande
 serie: fisica-basica
 ordem: 1
 tags: [física]
+requisitos: [os-axiomas-por-tras-da-aritmetica, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes]
 data: "2026-11-02"
 status: pronto
 ---

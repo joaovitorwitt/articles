@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import unquote
 from xml.etree import ElementTree
 
-CAMPOS = ["titulo", "slug", "descricao", "serie", "ordem", "tags", "data", "status"]
+CAMPOS = ["titulo", "slug", "descricao", "serie", "ordem", "tags", "requisitos", "data", "status"]
 STATUS_VALIDOS = {"rascunho", "em-revisao", "pronto"}
 # A tag é a área do artigo e aparece assim no site. Para aceitar outra área, basta acrescentá-la aqui.
 TAGS_VALIDAS = ["física", "matemática", "ciência da computação"]
@@ -106,9 +106,9 @@ def checar_frontmatter(campos, erros, avisos):
         erros.append(f"frontmatter: status '{status}' inválido (use {', '.join(sorted(STATUS_VALIDOS))})")
 
     # Campos vazios são esperados em rascunho; só viram erro quando o artigo está pronto.
-    # As tags ficam de fora: checar_tags exige uma em qualquer status.
+    # Tags e requisitos ficam de fora: têm checagem própria, e requisitos pode ser [].
     for campo in CAMPOS:
-        if campo != "tags" and campo in campos and valor_vazio(campos[campo]):
+        if campo not in ("tags", "requisitos") and campo in campos and valor_vazio(campos[campo]):
             msg = f"frontmatter: campo '{campo}' vazio"
             (erros if status == "pronto" else avisos).append(msg)
 
@@ -166,6 +166,41 @@ def checar_data(campos, erros):
         date.fromisoformat(m.group(1) if m else "")
     except ValueError:
         erros.append(f"frontmatter: data '{valor}' inválida (use AAAA-MM-DD, com hora opcional)")
+
+
+def dia(campos):
+    """O dia da 'data' do frontmatter, ou None se estiver vazia ou inválida."""
+    m = DATA.fullmatch(sem_aspas(campos.get("data", "")))
+    try:
+        return date.fromisoformat(m.group(1) if m else "")
+    except ValueError:
+        return None
+
+
+def checar_requisitos(campos, caminho, erros, avisos):
+    """Os slugs do que ler antes: existem e vão ao ar antes deste artigo."""
+    if not campos or "requisitos" not in campos:
+        return
+    valor = campos["requisitos"]
+    if not (valor.startswith("[") and valor.endswith("]")):
+        erros.append(f"frontmatter: requisitos '{valor}' fora do formato de lista na mesma linha (ou [])")
+        return
+    outros = {sem_aspas(c.get("slug", "")): c for _, c in campos_dos_outros(caminho)}
+    data = dia(campos)
+    for slug in (sem_aspas(s.strip()) for s in valor[1:-1].split(",") if s.strip()):
+        if slug == sem_aspas(campos.get("slug", "")):
+            erros.append(f"frontmatter: o artigo está nos próprios requisitos: {slug}")
+        elif slug not in outros:
+            erros.append(f"frontmatter: requisito que não existe no repositório: {slug}")
+        elif data:
+            antes = dia(outros[slug])
+            if not antes:
+                erros.append(f"frontmatter: requisito sem data de publicação: {slug}")
+            elif antes > data:
+                erros.append(f"frontmatter: requisito {slug} vai ao ar em {antes}, depois deste artigo ({data})")
+            elif antes == data:
+                # Aviso, e não erro: artigos que se dependem podem sair no mesmo dia.
+                avisos.append(f"frontmatter: requisito {slug} vai ao ar no mesmo dia deste artigo ({data})")
 
 
 def checar_serie(campos, caminho, erros):
@@ -433,6 +468,7 @@ def checar(caminho):
     checar_slug(campos, caminho, erros)
     checar_data(campos, erros)
     checar_serie(campos, caminho, erros)
+    checar_requisitos(campos, caminho, erros, avisos)
 
     corpo = mascarar_codigo(linhas)
     checar_lembretes(corpo, inicio, erros)

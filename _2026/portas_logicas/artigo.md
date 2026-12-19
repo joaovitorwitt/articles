@@ -5,6 +5,7 @@ descricao: "De Boole a Shannon: as portas lógicas, o meio somador, o somador co
 serie: computacao
 ordem: 4
 tags: [ciência da computação]
+requisitos: [existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, quais-cartas-voce-precisa-virar-logica-e-tabelas-verdade]
 data: "2026-12-17"
 status: pronto
 ---

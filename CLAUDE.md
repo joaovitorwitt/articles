@@ -81,6 +81,7 @@ articles/
 | `serie`     | nome do arquivo da série, sem extensão (ex.: `matematica-basica`) |
 | `ordem`     | posição na série                                                |
 | `tags`      | uma tag só, a área do artigo, em lista e com acento: `[física]`, `[matemática]` ou `[ciência da computação]`. A lista de opções fica em `scripts/checagens.py` |
+| `requisitos` | slugs dos artigos a ler antes, só os diretos, em lista na mesma linha; `[]` quando não há. Requisito com `data` posterior é erro; no mesmo dia, aviso |
 | `data`      | data de publicação (`AAAA-MM-DD`; sem hora, vai ao ar às 9h de Brasília). Ver "Data de publicação" |
 | `status`    | `rascunho`, `em-revisao` ou `pronto`. É o único lugar do status: os arquivos de `series/` não repetem |
 

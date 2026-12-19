@@ -13,6 +13,7 @@ descricao: "Descrição."
 serie: {serie}
 ordem: {ordem}
 tags: [matemática]
+requisitos: {requisitos}
 data: "{data}"
 status: {status}
 ---
@@ -46,7 +47,7 @@ class Base(unittest.TestCase):
         (self.raiz / "series" / "matematica-basica.md").write_text(texto, encoding="utf-8")
 
     def criar(self, nome, texto=None, **campos):
-        valores = dict(slug=nome, serie="matematica-basica", ordem=2, data="2026-12-19", status="pronto", corpo="Texto.")
+        valores = dict(slug=nome, serie="matematica-basica", ordem=2, data="2026-12-19", status="pronto", corpo="Texto.", requisitos="[]")
         valores.update(campos)
         pasta = self.raiz / "_2026" / nome
         (pasta / "imagens").mkdir(parents=True, exist_ok=True)
@@ -65,6 +66,30 @@ class Base(unittest.TestCase):
         with self.subTest(corpo=corpo, **campos):
             erros = self.checar(corpo, **campos)[0]
             self.assertTrue(any(trecho in e for e in erros), erros)
+
+
+class TesteRequisitos(Base):
+    def test_requisito_publicado_antes(self):
+        self.criar("um", ordem=1, slug="um", data="2026-12-01")
+        self.passa(requisitos="[um]")
+
+    def test_formato(self):
+        self.falha("formato de lista", requisitos="um")
+
+    def test_slug_inexistente(self):
+        self.falha("não existe", requisitos="[nada]")
+
+    def test_proprio_artigo(self):
+        self.falha("próprios requisitos", requisitos="[dois]")
+
+    def test_data_posterior(self):
+        self.criar("um", ordem=1, slug="um", data="2026-12-20")
+        self.falha("depois deste artigo", requisitos="[um]")
+
+    def test_mesmo_dia_e_so_aviso(self):
+        erros, avisos, _ = self.checar(requisitos="[um]")
+        self.assertEqual(erros, [])
+        self.assertTrue(any("mesmo dia" in a for a in avisos), avisos)
 
 
 class TesteImagens(Base):
@@ -113,7 +138,7 @@ class TesteFontesEData(Base):
     def test_fontes(self):
         for corpo_fontes, erro in (("", "sem a seção"), ("## Fontes\n\n## Outra\n\ntexto", "vazia")):
             texto = ARTIGO.split("## Fontes")[0] + corpo_fontes
-            valores = dict(slug="dois", serie="matematica-basica", ordem=2, data="2026-12-19", corpo="Texto.")
+            valores = dict(slug="dois", serie="matematica-basica", ordem=2, data="2026-12-19", corpo="Texto.", requisitos="[]")
             caminho = self.criar("dois", texto=texto.format(status="pronto", **valores))
             self.assertTrue(any(erro in e for e in checagens.checar(caminho)[0]))
             caminho = self.criar("dois", texto=texto.format(status="rascunho", **valores))
@@ -132,7 +157,7 @@ class TesteMilhar(Base):
         self.passa("$16\\,777\\,216$ e $3{,}141$ e $0{,}000\\,52$")
         self.passa("A saída é `19.502`.\n\n```\n>>> 19.502\n```")
         self.falha("milhar com ponto em fórmula: 16.777.216", "São $16.777.216$ cores.")
-        self.falha("linha 13: milhar", "$$\nx = 1.000\n$$")
+        self.falha("linha 14: milhar", "$$\nx = 1.000\n$$")
 
 
 class TesteAvisos(Base):

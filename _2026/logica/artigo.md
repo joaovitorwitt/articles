@@ -5,6 +5,7 @@ descricao: "O teste de quatro cartas que quase todo mundo erra: proposições, \
 serie: computacao
 ordem: 3
 tags: [ciência da computação]
+requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, como-o-computador-guarda-numeros-com-virgula]
 data: "2026-12-17"
 status: pronto
 ---
