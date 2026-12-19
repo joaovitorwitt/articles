@@ -5,6 +5,7 @@ descricao: "Da queda do martelo e da pena na Lua até as equações do movimento
 serie: fisica-basica
 ordem: 2
 tags: [física]
+requisitos: [os-axiomas-por-tras-da-aritmetica, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si]
 data: "2026-12-07"
 status: pronto
 ---

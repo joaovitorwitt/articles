@@ -28,6 +28,7 @@ descricao: "Descrição."
 serie: matematica-basica
 ordem: 1
 tags: [matemática]
+requisitos: []
 data: "2026-12-11"
 status: {status}
 ---

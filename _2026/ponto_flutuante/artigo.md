@@ -5,6 +5,7 @@ descricao: "Por que o Python diz que 0.1 + 0.2 dá 0.30000000000000004: fraçõe
 serie: computacao
 ordem: 2
 tags: [ciência da computação]
+requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si]
 data: "2026-11-09"
 status: pronto
 ---

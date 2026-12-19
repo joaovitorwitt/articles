@@ -6,6 +6,8 @@ serie: ""
 ordem: 
 # uma só: física, matemática ou ciência da computação
 tags: []
+# slugs do que ler antes, só os diretos, na mesma linha
+requisitos: []
 data: ""
 status: rascunho
 ---
