@@ -12,6 +12,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 2 | Por que 0,1 + 0,2 não dá 0,3? Ponto flutuante ([#5](https://github.com/joaovitorwitt/articles/issues/5)) | `_2026/ponto_flutuante` |
 | 3 | Quais cartas você precisa virar? Lógica e tabelas-verdade ([#27](https://github.com/joaovitorwitt/articles/issues/27)) | `_2026/logica` |
 | 4 | Como uma chave aprende a somar? Portas lógicas e o circuito que soma ([#28](https://github.com/joaovitorwitt/articles/issues/28)) | `_2026/portas_logicas` |
+| 5 | O número que dá a volta: como o computador guarda os negativos ([#39](https://github.com/joaovitorwitt/articles/issues/39)) | `_2026/complemento_de_dois` |
 
 ## O que cada artigo apresentou
 
@@ -54,3 +55,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** relé, série, paralelo, porta lógica, NOT, AND, OR, XOR, NAND, NOR, soma de produtos, meio somador, somador completo, vai um (*carry*), somador com propagação do vai um, porta universal.
 - **Python:** `&`, `|`, `^` bit a bit (diferentes de `and`, `or`, `not`); `>>` e `<<` como divisão pelo piso e multiplicação por $2^i$; `(x >> i) & 1` para ler um bit; somador completo e somador de 4 bits conferidos nas 256 somas; `x & 1` para paridade.
 - **Fora do escopo, deixado para depois:** transistores e eletrônica, simplificação (mapas de Karnaugh), memória e flip-flops, atraso do vai um e somadores mais rápidos (só citados), números negativos (gancho para o complemento de dois).
+
+### 5. O número que dá a volta: como o computador guarda os negativos (`_2026/complemento_de_dois`)
+
+- **Conceitos:** largura fixa de bits; descarte dos bits que sobram como resto da divisão por $2^n$ (imagem do relógio); sinal e magnitude; complemento de dois ($-x$ guardado como $2^n - x$); inverter e somar $1$; complemento de um e complemento de nove (só citados); leitura com e sem sinal; peso negativo do bit da esquerda; intervalo de $-2^{n-1}$ a $2^{n-1} - 1$; subtração com o mesmo somador e portas XOR; estouro (*overflow*).
+- **Resultados justificados:** $x + \neg x = 2^n - 1$, logo $\neg x + 1 = 2^n - x$; a soma sem sinal dá o desenho certo com sinal; $a - b = a + \neg b + 1$; há estouro quando os operandos têm o mesmo sinal e o resultado o contrário, e nunca com sinais diferentes.
+- **História:** Pascalina (1642–1645) e o complemento de nove; o rascunho de von Neumann sobre o EDVAC (30 jun. 1945), com o bit de sinal e a subtração por $2^i - x$.
+- **Notação:** $\neg x$ para a inversão de todos os bits de $x$; $m$ para o fio que escolhe entre somar e subtrair.
+- **Termos:** largura, sinal e magnitude, complemento de dois, complemento de um, sem sinal, com sinal, estouro.
+- **Python:** `~x` $= -(x+1)$; inteiros de precisão ilimitada; `x & 0xFF`; função `com_sinal`.
+- **Fora do escopo, deixado para depois:** multiplicação e divisão em binário, representação em excesso, tipos inteiros de outras linguagens.

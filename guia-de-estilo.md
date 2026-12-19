@@ -105,6 +105,8 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Intervalos: $[a, b]$ fechado, $(a, b)$ aberto, $[a, b)$ e $(a, b]$ semiabertos, $(a, +\infty)$ e $(-\infty, b]$ sem fim, com parêntese sempre no $\pm\infty$; avisar que também se escreve $]a, b[$. Na reta, bolinha vazia para a ponta que não entra e cheia para a que entra. Resolver uma equação passo a passo é escrito em prosa ou com $\Rightarrow$ numa linha só, porque o site não renderiza `aligned`. *(Origem: equacoes_1grau, v1 #1)*
 - Circuitos: $1$ e $0$ no lugar de V e F, linhas contando para cima ($00$, $01$, $10$, $11$); conectivos com os mesmos símbolos da lógica ($\neg$, $\land$, $\lor$, $\oplus$), e não $\overline{a}$, $ab$, $a + b$; portas pelo nome em inglês e maiúsculas (NOT, AND, OR, XOR, NAND, NOR); no somador, $s$ para a soma, $c$ para o vai um e $c_{\text{entra}}$, $c_{\text{sai}}$ no somador completo. *(Origem: portas_logicas, v4)*
 
+- Binário com sinal: **complemento de dois**, **sinal e magnitude**, leitura **sem sinal** e **com sinal**, **largura** (quantidade fixa de bits) e **estouro** (*overflow*). A inversão de todos os bits de $x$ é $\neg x$. *(Origem: complemento_de_dois, v1)*
+
 ## Números e unidades
 
 Regras do SI na versão brasileira oficial, o Quadro Geral de Unidades de Medida (Portaria Inmetro n.º 615/2023). *(Origem: notacao_cientifica_si, v4)*
