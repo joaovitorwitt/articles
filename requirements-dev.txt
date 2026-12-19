@@ -1,0 +1,5 @@
+# Só para o CI e para o verificar.py. checagens.py e publicar.py não têm dependência.
+# Mesmas versões do requirements-dev.txt do portfolio: o site converte as fórmulas com elas.
+latex2mathml==3.81.1
+markdown-it-py==4.2.0
+mdit-py-plugins==0.6.1

@@ -34,7 +34,7 @@ Consequência para a escrita e a revisão: o texto precisa funcionar para o leit
 - Português do Brasil em tudo: artigos, revisões, commits e mensagens.
 - Artigos em Markdown, com fórmulas em LaTeX: `$...$` inline e `$$...$$` em bloco (o site já renderiza assim).
 - Convenções de escrita e notação ficam em [guia-de-estilo.md](guia-de-estilo.md), que cresce a cada revisão.
-- Comandos locais com `py` (`py scripts/checagens.py ...`): no PC do autor, `python` não abre. Os workflows continuam com `python`.
+- Comandos locais com `py` (`py scripts/checagens.py ...`, `py scripts/verificar.py ...`): no PC do autor, `python` não abre. Os workflows continuam com `python`.
 
 ## Estrutura
 
@@ -60,6 +60,7 @@ articles/
 ├── scripts/
 │   ├── checagens.py             checagens automáticas (sem IA)
 │   ├── publicar.py              envia os artigos prontos para o site
+│   ├── verificar.py             roda o código, converte as fórmulas e refaz as contas
 │   └── test_publicar.py         testes da publicação
 ├── .github/workflows/
 │   ├── checagens.yml            testes e checagens em todo PR

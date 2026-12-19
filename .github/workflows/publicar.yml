@@ -33,8 +33,9 @@ jobs:
         with:
           python-version: "3.13"
 
+      # Sem o verificar.py, que roda no PR e tem dependências que este job não instala.
       - name: Testar o script
-        run: python -m unittest discover -s scripts
+        run: python -m unittest discover -s scripts -p "test_[cp]*.py"
 
       - name: Publicar
         env:
