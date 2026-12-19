@@ -14,6 +14,7 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 - `_templates/artigo.md`: modelo com o frontmatter.
 - `scripts/checagens.py`: checagens automáticas.
 - `scripts/verificar.py`: roda o código, converte as fórmulas e refaz as contas.
+- `scripts/links.py`: confere se os links das fontes abrem.
 - `scripts/publicar.py`: publicação no site, rodada pelo GitHub Actions.
 - `.claude/skills/`: as skills `novo-artigo`, `escrever-artigo` e `revisar-artigo` do Claude Code.
 
@@ -52,7 +53,7 @@ O relatório traz o total de erros, avisos, "no qual" e palavras de prosa. Erro 
 | Prosa fora de 2.000 a 3.500 palavras, contadas como no guia (não vale para rascunho) | aviso |
 | "próximo artigo" ou "artigo anterior" sem link na mesma frase | aviso |
 
-Se um link externo abre, o script não confere.
+Se um link externo abre, o `checagens.py` não confere: isso é do [links.py](#links-das-fontes).
 
 ## Verificação
 
@@ -78,6 +79,19 @@ Em todo pull request, o job `checagens` da Action [Checagens](.github/workflows/
 3. o `publicar.py --dry-run` entre a base e o commit de merge do PR, que mostra no log o que o merge publicaria, com a mesma trava de data dos artigos novos.
 
 Nada é enviado ao site: o job não recebe o `PORTFOLIO_PUBLISH_TOKEN`.
+
+## Links das fontes
+
+```sh
+py scripts/links.py
+```
+
+Lê os links externos dos `artigo.md` (as revisões ficam de fora), testa cada endereço uma vez, com 20 segundos de limite e uma nova tentativa, e lista o estado de todos:
+
+- **quebrado:** 404, 410 ou domínio que não existe;
+- **conferir:** 403, 429, 5xx, sem resposta ou outra falha, porque muitos sites bloqueiam robôs.
+
+A Action [Conferir links](.github/workflows/links.yml) roda no dia 1 de cada mês e à mão (`gh workflow run links.yml`). Se houver link quebrado, abre a issue "Links de fontes quebrados", ou reescreve a que já estiver aberta. Não roda em PR.
 
 ## Publicação
 
