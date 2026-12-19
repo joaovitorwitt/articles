@@ -1,63 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
-<title id="t">Duas balanças: x mais 3 equilibra 8; tirando 3 dos dois pratos, x equilibra 5</title>
-<rect width="880" height="340" fill="#fff"/>
-<path d="M160,280 L240,280 L200,250 Z" fill="#2d3748"/>
-<line x1="200" y1="250" x2="200" y2="220" stroke="#2d3748" stroke-width="5"/>
-<line x1="70" y1="220" x2="330" y2="220" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
-<circle cx="200" cy="220" r="7" fill="#2d3748"/>
-<line x1="80" y1="220" x2="80" y2="190" stroke="#2d3748" stroke-width="4"/>
-<line x1="12" y1="190" x2="148" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
-<rect x="18.5" y="144" width="44" height="44" fill="#2b6cb0"/>
-<text x="40.5" y="175" font-size="26" font-style="italic" fill="#fff" text-anchor="middle">x</text>
-<rect x="66.5" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="77.5" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="91.5" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="102.5" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="116.5" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="127.5" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<line x1="320" y1="220" x2="320" y2="190" stroke="#2d3748" stroke-width="4"/>
-<line x1="252" y1="190" x2="388" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
-<rect x="270.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="281.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="295.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="306.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="320.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="331.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="345.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="356.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="270.0" y="141" width="22" height="22" fill="#90cdf4"/>
-<text x="281.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="295.0" y="141" width="22" height="22" fill="#90cdf4"/>
-<text x="306.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="320.0" y="141" width="22" height="22" fill="#90cdf4"/>
-<text x="331.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="345.0" y="141" width="22" height="22" fill="#90cdf4"/>
-<text x="356.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<path d="M640,280 L720,280 L680,250 Z" fill="#2d3748"/>
-<line x1="680" y1="250" x2="680" y2="220" stroke="#2d3748" stroke-width="5"/>
-<line x1="550" y1="220" x2="810" y2="220" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
-<circle cx="680" cy="220" r="7" fill="#2d3748"/>
-<line x1="560" y1="220" x2="560" y2="190" stroke="#2d3748" stroke-width="4"/>
-<line x1="492" y1="190" x2="628" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
-<rect x="538.0" y="144" width="44" height="44" fill="#2b6cb0"/>
-<text x="560.0" y="175" font-size="26" font-style="italic" fill="#fff" text-anchor="middle">x</text>
-<line x1="800" y1="220" x2="800" y2="190" stroke="#2d3748" stroke-width="4"/>
-<line x1="732" y1="190" x2="868" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
-<rect x="750.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="761.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="775.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="786.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="800.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="811.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="825.0" y="166" width="22" height="22" fill="#90cdf4"/>
-<text x="836.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<rect x="750.0" y="141" width="22" height="22" fill="#90cdf4"/>
-<text x="761.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
-<line x1="405" y1="150" x2="465" y2="150" stroke="#2b6cb0" stroke-width="4"/>
-<path d="M465,140 L480,150 L465,160 Z" fill="#2b6cb0"/>
-<text x="440" y="130" font-size="20" fill="#2d3748" text-anchor="middle">−3</text>
-<text x="200" y="320" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">x</tspan> + 3 = 8</text>
-<text x="680" y="320" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">x</tspan> = 5</text>
-<text x="440" y="185" font-size="15" fill="#2d3748" text-anchor="middle">dos dois</text>
-<text x="440" y="204" font-size="15" fill="#2d3748" text-anchor="middle">pratos</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Duas balanças: x mais 3 equilibra 8; tirando 3 dos dois pratos, x equilibra 5</title>
+  <rect width="480" height="520" fill="#ffffff"/>
+  <g transform="translate(40,-120)">
+  <path d="M160,280 L240,280 L200,250 Z" fill="#2d3748"/>
+  <line x1="200" y1="250" x2="200" y2="220" stroke="#2d3748" stroke-width="5"/>
+  <line x1="70" y1="220" x2="330" y2="220" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="200" cy="220" r="7" fill="#2d3748"/>
+  <line x1="80" y1="220" x2="80" y2="190" stroke="#2d3748" stroke-width="4"/>
+  <line x1="12" y1="190" x2="148" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+  <rect x="18.5" y="144" width="44" height="44" fill="#2b6cb0"/>
+  <text x="40.5" y="175" font-size="26" font-style="italic" fill="#fff" text-anchor="middle">x</text>
+  <rect x="66.5" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="77.5" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="91.5" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="102.5" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="116.5" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="127.5" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <line x1="320" y1="220" x2="320" y2="190" stroke="#2d3748" stroke-width="4"/>
+  <line x1="252" y1="190" x2="388" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+  <rect x="270.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="281.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="295.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="306.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="320.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="331.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="345.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="356.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="270.0" y="141" width="22" height="22" fill="#90cdf4"/>
+  <text x="281.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="295.0" y="141" width="22" height="22" fill="#90cdf4"/>
+  <text x="306.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="320.0" y="141" width="22" height="22" fill="#90cdf4"/>
+  <text x="331.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="345.0" y="141" width="22" height="22" fill="#90cdf4"/>
+  <text x="356.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <text x="200" y="320" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">x</tspan> + 3 = 8</text>
+  </g>
+  <line x1="240" y1="222" x2="240" y2="270" stroke="#2b6cb0" stroke-width="4"/>
+  <path d="M230,270 L240,285 L250,270 Z" fill="#2b6cb0"/>
+  <text x="266" y="248" font-size="22" fill="#2d3748" text-anchor="start">−3</text>
+  <text x="214" y="244" font-size="17" fill="#2d3748" text-anchor="end">dos dois</text>
+  <text x="214" y="266" font-size="17" fill="#2d3748" text-anchor="end">pratos</text>
+  <g transform="translate(-440,185)">
+  <path d="M640,280 L720,280 L680,250 Z" fill="#2d3748"/>
+  <line x1="680" y1="250" x2="680" y2="220" stroke="#2d3748" stroke-width="5"/>
+  <line x1="550" y1="220" x2="810" y2="220" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="680" cy="220" r="7" fill="#2d3748"/>
+  <line x1="560" y1="220" x2="560" y2="190" stroke="#2d3748" stroke-width="4"/>
+  <line x1="492" y1="190" x2="628" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+  <rect x="538.0" y="144" width="44" height="44" fill="#2b6cb0"/>
+  <text x="560.0" y="175" font-size="26" font-style="italic" fill="#fff" text-anchor="middle">x</text>
+  <line x1="800" y1="220" x2="800" y2="190" stroke="#2d3748" stroke-width="4"/>
+  <line x1="732" y1="190" x2="868" y2="190" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+  <rect x="750.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="761.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="775.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="786.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="800.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="811.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="825.0" y="166" width="22" height="22" fill="#90cdf4"/>
+  <text x="836.0" y="183" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <rect x="750.0" y="141" width="22" height="22" fill="#90cdf4"/>
+  <text x="761.0" y="158" font-size="15" fill="#2d3748" text-anchor="middle">1</text>
+  <text x="680" y="320" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">x</tspan> = 5</text>
+  </g>
 </svg>

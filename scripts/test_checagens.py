@@ -176,5 +176,28 @@ codigo = 1
         self.assertEqual(len(vizinhos("> Como no artigo anterior.")), 1)
 
 
+class TesteLetras(Base):
+    def figura(self, conteudo, viewbox="0 0 480 100", nome="figura"):
+        pasta = self.criar("dois", corpo=f"![Figura](imagens/{nome}.svg)").parent
+        svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{viewbox}">{conteudo}</svg>'
+        (pasta / "imagens" / f"{nome}.svg").write_text(svg, encoding="utf-8")
+        return [e for e in checagens.checar(pasta / "artigo.md")[0] if "letra" in e]
+
+    def test_tamanho_da_letra_no_celular(self):
+        self.assertEqual(self.figura('<text font-size="15">a</text>'), [])
+        self.assertEqual(self.figura("<rect/>", viewbox="0 0 2000 100"), [])
+        self.assertEqual(self.figura("<text>a</text>"), [])  # sem font-size vale 16
+        self.assertIn("10.5 px", self.figura('<text font-size="14">a</text>')[0])
+        self.assertTrue(self.figura('<g font-size="14"><text>a</text></g>'))  # herdado
+        self.assertTrue(self.figura('<text style="font-size: 14px">a</text>'))
+        self.assertTrue(self.figura('<text font-size="20">10<tspan font-size="11">5</tspan></text>'))
+        self.assertTrue(self.figura("<text>a</text>", viewbox="0 0 960 100"))
+        self.assertEqual(self.figura('<text font-size="4">a</text>', nome="capa"), [])
+
+    def test_svg_que_nao_da_para_medir(self):
+        self.assertIn("não deu para medir", self.figura("<text>a</text>", viewbox="")[0])
+        self.assertIn("não deu para medir", self.figura("<text>a")[0])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -65,6 +65,15 @@ Todo artigo termina com a seção `## Fontes`, depois do "Até a próxima!". *(O
 
 Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos finos (cerca de 4 px numa largura de 1920), fonte serifada (Cambria Math nas fórmulas), muito espaço vazio e nenhum título escrito. O PNG tem 1920x1080 e é gerado a partir de um SVG; os dois ficam em `imagens/capa.svg` e `imagens/capa.png`. Uma única ideia do artigo, desenhada de forma mínima (no de axiomas: os conjuntos aninhados e $2 + 3 = 3 + 2$). *(Origem: axiomas, capa)*
 
+## Figuras
+
+No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode passar de pequena demais para ler. *(Origem: issue #21)*
+
+- Menor `font-size` × 360 ÷ largura do `viewBox` é pelo menos 11. Vale para índices e expoentes também. O `checagens.py` recusa o SVG que passa disso; a capa fica de fora.
+- Na prática: `viewBox` de até 480 de largura e `font-size` a partir de 15.
+- O que não cabe na largura vai para baixo: régua em pé, desenhos empilhados, sequência longa quebrada em linhas.
+- Aumentar a letra não basta. Antes do commit, olhar a figura renderizada a 360 px e a 900 px, sem texto sobre texto nem linha cortando rótulo.
+
 ## Termos
 
 - **Oposto** para o aditivo ($-a$) e **inverso** para o multiplicativo ($\frac{1}{a}$ ou $a^{-1}$). Nunca misturar. *(Origem: axiomas, v1 #17)*
