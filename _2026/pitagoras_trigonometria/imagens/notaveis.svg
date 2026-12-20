@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280">
+<rect width="440" height="280" fill="#000"/>
+<g fill="none" stroke="#fff" stroke-width="2">
+<path d="M30,90 H180 V240 H30 Z"/>
+<path d="M30,240 L180,90" stroke-width="4"/>
+<path d="M230,240 H410 L320,84.1 Z"/>
+<path d="M320,84.1 V240" stroke-width="4"/>
+<path d="M320,226 H334 V240"/>
+</g>
+<g font-family="Cambria Math, Cambria, serif" font-size="18" fill="#fff" text-anchor="middle">
+<text x="105" y="264">1</text><text x="196" y="171">1</text>
+<text x="88" y="158">√2</text>
+<text x="80" y="232">45°</text><text x="156" y="142">45°</text>
+<text x="275" y="264">1</text><text x="365" y="264">1</text>
+<text x="256" y="162">2</text><text x="384" y="162">2</text>
+<text x="338" y="192">√3</text>
+<text x="264" y="230">60°</text>
+<text x="338" y="146" font-size="16">30°</text>
+</g>
+</svg>
