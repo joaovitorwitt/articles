@@ -14,6 +14,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 4 | Subiu 10% e caiu 10%: voltou ao mesmo preço? Frações, razão e porcentagem ([#29](https://github.com/joaovitorwitt/articles/issues/29)) | `_2026/fracoes_porcentagem` |
 | 5 | Por que chutar errado dá a resposta certa? Equações e inequações do 1º grau ([#30](https://github.com/joaovitorwitt/articles/issues/30)) | `_2026/equacoes_1grau` |
 | 6 | O que o taxímetro calcula? Funções e gráficos ([#41](https://github.com/joaovitorwitt/articles/issues/41)) | `_2026/funcoes` |
+| 7 | Quando a bola volta ao chão? Equação do 2º grau ([#43](https://github.com/joaovitorwitt/articles/issues/43)) | `_2026/equacao_2_grau` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -80,3 +81,13 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** função, domínio, contradomínio, imagem, gráfico, função afim, valor inicial, inclinação, crescente, decrescente, constante, raiz, zero.
 - **Python:** `def`, `return`, `global`; função pura; `random.randint`; `ZeroDivisionError`.
 - **Fora do escopo, deixado para depois:** função quadrática (gancho para a equação do 2º grau), exponencial e logaritmo, função inversa e composta, limite.
+
+### 7. Quando a bola volta ao chão? Equação do 2º grau (`_2026/equacao_2_grau`)
+
+- **Conceitos:** equação do 2º grau e coeficientes; produtos notáveis; colocar em evidência; completar o quadrado; discriminante; raízes; função quadrática, parábola, concavidade, vértice, mínimo e máximo, simetria; cancelamento em ponto flutuante.
+- **Resultados provados:** $(a \pm b)^2 = a^2 \pm 2ab + b^2$ e $(a + b)(a - b) = a^2 - b^2$; a fórmula resolutiva; número de raízes reais pelo sinal de $\Delta$; soma $-\frac{b}{a}$ e produto $\frac{c}{a}$; $f(x) = a(x + \frac{b}{2a})^2 - \frac{\Delta}{4a}$; vértice.
+- **História:** tábua babilônica (retângulo de área 60); al-Khwarizmi e $x^2 + 10x = 39$; Brahmagupta; Sridhara e Bhaskara II; *Elementos* II.4.
+- **Notação:** $\Delta = b^2 - 4ac$; $x_1$ e $x_2$; vértice $(x_v, y_v)$; $\pm$ e $\mp$.
+- **Termos:** produtos notáveis, discriminante, parábola, vértice, função quadrática, cancelamento.
+- **Python:** `math.sqrt`, função `raizes`, a forma $\frac{2c}{-b \mp \sqrt{\Delta}}$.
+- **Fora do escopo, deixado para depois:** números complexos, equações biquadradas e irracionais, inequações do 2º grau; energia (gancho para trabalho e energia).

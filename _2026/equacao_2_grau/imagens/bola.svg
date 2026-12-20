@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 385" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Altura da bola em função do tempo: parábola que sai do zero, chega a 20 metros em 2 segundos e volta ao chão em 4 segundos</title>
+  <rect width="480" height="385" fill="#ffffff"/>
+  <line x1="40" y1="320" x2="450" y2="320" stroke="#2d3748" stroke-width="2"/>
+  <path d="M458,320 L448,316 L448,324 Z" fill="#2d3748"/>
+  <line x1="60" y1="335" x2="60" y2="40" stroke="#2d3748" stroke-width="2"/>
+  <path d="M60,32 L56,42 L64,42 Z" fill="#2d3748"/>
+  <line x1="60" y1="200" x2="420" y2="200" stroke="#c05621" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="240" y1="320" x2="240" y2="80" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <polyline points="60.0,320.0 63.0,312.1 66.0,304.3 69.0,296.6 72.0,289.1 75.0,281.7 78.0,274.4 81.0,267.3 84.0,260.3 87.0,253.4 90.0,246.7 93.0,240.1 96.0,233.6 99.0,227.3 102.0,221.1 105.0,215.0 108.0,209.1 111.0,203.3 114.0,197.6 117.0,192.1 120.0,186.7 123.0,181.4 126.0,176.3 129.0,171.3 132.0,166.4 135.0,161.7 138.0,157.1 141.0,152.6 144.0,148.3 147.0,144.1 150.0,140.0 153.0,136.1 156.0,132.3 159.0,128.6 162.0,125.1 165.0,121.7 168.0,118.4 171.0,115.3 174.0,112.3 177.0,109.4 180.0,106.7 183.0,104.1 186.0,101.6 189.0,99.3 192.0,97.1 195.0,95.0 198.0,93.1 201.0,91.3 204.0,89.6 207.0,88.1 210.0,86.7 213.0,85.4 216.0,84.3 219.0,83.3 222.0,82.4 225.0,81.7 228.0,81.1 231.0,80.6 234.0,80.3 237.0,80.1 240.0,80.0 243.0,80.1 246.0,80.3 249.0,80.6 252.0,81.1 255.0,81.7 258.0,82.4 261.0,83.3 264.0,84.3 267.0,85.4 270.0,86.7 273.0,88.1 276.0,89.6 279.0,91.3 282.0,93.1 285.0,95.0 288.0,97.1 291.0,99.3 294.0,101.6 297.0,104.1 300.0,106.7 303.0,109.4 306.0,112.3 309.0,115.3 312.0,118.4 315.0,121.7 318.0,125.1 321.0,128.6 324.0,132.3 327.0,136.1 330.0,140.0 333.0,144.1 336.0,148.3 339.0,152.6 342.0,157.1 345.0,161.7 348.0,166.4 351.0,171.3 354.0,176.3 357.0,181.4 360.0,186.7 363.0,192.1 366.0,197.6 369.0,203.3 372.0,209.1 375.0,215.0 378.0,221.1 381.0,227.3 384.0,233.6 387.0,240.1 390.0,246.7 393.0,253.4 396.0,260.3 399.0,267.3 402.0,274.4 405.0,281.7 408.0,289.1 411.0,296.6 414.0,304.3 417.0,312.1 420.0,320.0" fill="none" stroke="#2b6cb0" stroke-width="4"/>
+  <line x1="150" y1="315" x2="150" y2="325" stroke="#2d3748" stroke-width="2"/>
+  <text x="150" y="344" font-size="17" fill="#2d3748" text-anchor="middle">1</text>
+  <line x1="240" y1="315" x2="240" y2="325" stroke="#2d3748" stroke-width="2"/>
+  <text x="240" y="344" font-size="17" fill="#2d3748" text-anchor="middle">2</text>
+  <line x1="330" y1="315" x2="330" y2="325" stroke="#2d3748" stroke-width="2"/>
+  <text x="330" y="344" font-size="17" fill="#2d3748" text-anchor="middle">3</text>
+  <line x1="420" y1="315" x2="420" y2="325" stroke="#2d3748" stroke-width="2"/>
+  <text x="420" y="344" font-size="17" fill="#2d3748" text-anchor="middle">4</text>
+  <line x1="55" y1="200" x2="65" y2="200" stroke="#2d3748" stroke-width="2"/>
+  <text x="50" y="206" font-size="17" fill="#2d3748" text-anchor="end">10</text>
+  <line x1="55" y1="80" x2="65" y2="80" stroke="#2d3748" stroke-width="2"/>
+  <text x="50" y="86" font-size="17" fill="#2d3748" text-anchor="end">20</text>
+  <circle cx="60.0" cy="320" r="6" fill="#c05621"/>
+  <circle cx="420.0" cy="320" r="6" fill="#c05621"/>
+  <circle cx="240.0" cy="80" r="6" fill="#c05621"/>
+  <circle cx="112.7" cy="200" r="6" fill="#c05621"/>
+  <circle cx="367.3" cy="200" r="6" fill="#c05621"/>
+  <text x="240" y="66" font-size="19" fill="#2d3748" text-anchor="middle">vértice (2, 20)</text>
+  <text x="448" y="368" font-size="18" fill="#2d3748" text-anchor="end"><tspan font-style="italic">t</tspan> (s)</text>
+  <text x="72" y="38" font-size="18" fill="#2d3748" text-anchor="start"><tspan font-style="italic">y</tspan> (m)</text>
+</svg>
