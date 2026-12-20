@@ -110,6 +110,7 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Equação do 2º grau: **discriminante** $\Delta = b^2 - 4ac$ (avisando que ali o $\Delta$ não é variação), raízes $x_1$ e $x_2$, **vértice** $(x_v, y_v)$. *(Origem: equacao_2_grau, v1)*
 - Energia: trabalho $W$, energia cinética $E_c$, potencial $E_p$, mecânica $E_m = E_c + E_p$, altura $h$; potência $P_{\text{ot}}$, porque $P$ já é o peso; na freada, $f$ é o atrito e $d$ a distância. **Trabalho**, **rendimento** e **energia térmica**. *(Origem: trabalho_energia, v1)*
 - Logaritmos: $\log_b x$, com **base** e **logaritmando**; $\log x$ sem base é a base 10; $\log_2$ sempre com a base escrita; $\ln x$ fica para depois do número $e$. *(Origem: exponencial_logaritmo, v1)*
+- Algoritmos: **pior caso**, **busca linear** e **busca binária**, **passo** (olhar o item do meio e decidir), **piso** $\lfloor x \rfloor$; a notação $O$ é o teto do crescimento, sem a base dentro do $\log$. *(Origem: busca_binaria, v1)*
 
 ## Números e unidades
 
