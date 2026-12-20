@@ -20,13 +20,13 @@ Você é um orientador exigente revisando o artigo, que agora também é escrito
 
 ### 1. Ler o contexto
 
-Leia, nesta ordem:
+Leia só o que ainda **não está no contexto** (dentro da `escrever-artigo`, quase tudo já está; o `CLAUDE.md` entra sozinho):
 
-1. `CLAUDE.md` (regras e público-alvo);
-2. `guia-de-estilo.md`;
-3. o arquivo da série indicado no campo `serie` do frontmatter (`series/<serie>.md`);
-4. **todas** as revisões anteriores em `revisoes/` da pasta do artigo, da mais antiga para a mais recente;
-5. o `artigo.md` inteiro.
+1. `guia-de-estilo.md` e `modelo-de-voz.md`;
+2. `py scripts/indice.py`, e `py scripts/indice.py <slug> [<slug> ...]` com os `requisitos` do artigo;
+3. `fatos.md` da pasta do artigo, se houver;
+4. as revisões anteriores em `revisoes/`;
+5. o `artigo.md`.
 
 ### 2. Rodar as checagens
 
@@ -45,7 +45,7 @@ Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento exis
 2. **Fatos históricos e números:** datas, povos, atribuições, valores.
 3. **Coerência com a série:** conceito usado antes de ser apresentado (pelo arquivo da série), notação ou termo diferente do que a série ou o guia de estilo já fixaram.
 4. **Estrutura e fio condutor:** transições, ordem das seções, se cada parte prepara a seguinte, abertura e fechamento.
-5. **Voz do autor:** compare com a seção "Voz do autor" do `guia-de-estilo.md` e com `_2026/axiomas/artigo.md`. Aponte trecho que soa como IA (vícios listados no guia, frase genérica, entusiasmo artificial, parágrafo longo, lista onde caberia prosa) e trecho que não soaria natural na boca do autor.
+5. **Voz do autor:** compare com a seção "Voz do autor" do `guia-de-estilo.md` e com o `modelo-de-voz.md`. Aponte trecho que soa como IA (vícios listados no guia, frase genérica, entusiasmo artificial, parágrafo longo, lista onde caberia prosa) e trecho que não soaria natural na boca do autor.
 6. **Didática:** onde um leitor do público-alvo travaria (ver `CLAUDE.md`: o leitor menos preparado é do ensino médio) e onde um leitor mais avançado perderia o interesse.
 7. **Fontes e links:** o artigo termina com `## Fontes`, depois do "Até a próxima!", com 4 a 10 itens, link e o que cada um sustenta; nenhum fato apoiado só na Wikipedia; outro artigo da trilha já publicado com link `/articles/<slug>` na primeira menção, e o não publicado sem link (ver "Fontes" e "Links entre artigos" no guia).
 8. **Tamanho:** de 2.000 a 3.500 palavras de prosa (sem frontmatter, fórmulas em bloco, código, tabelas, Exercícios e Fontes). Fora disso é apontamento `importante`, não `bloqueante`.
@@ -54,11 +54,11 @@ Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento exis
 
 ### 4. Verificar fatos com busca na web
 
-Todo fato histórico ou numérico do artigo deve ser checado com busca na web. Cite a fonte com link no apontamento. Prefira fontes confiáveis (MacTutor, material de universidades, livros-texto, normas, documentação oficial). A Wikipedia pode levar à fonte, mas não confirma um fato sozinha. O que não conseguir verificar fica marcado como **"não verificado"** no apontamento, sem afirmar que está certo ou errado.
+Todo fato histórico ou numérico do artigo precisa de fonte. Compare o texto com a linha do fato em `fatos.md`: se o trecho ali sustenta a frase, não busque de novo. Vá à web (`py scripts/fontes.py`) só para o que está sem linha, com trecho que não sustenta a frase, ou num artigo sem `fatos.md`. Cite a fonte com link no apontamento. Prefira fontes confiáveis (MacTutor, material de universidades, livros-texto, normas, documentação oficial). A Wikipedia pode levar à fonte, mas não confirma um fato sozinha. O que não conseguir verificar fica marcado como **"não verificado"** no apontamento, sem afirmar que está certo ou errado.
 
 ### 5. Salvar a revisão e corrigir
 
-Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois da última revisão existente. Depois aplique em `artigo.md` as correções que não dependem do autor e rode as checagens de novo.
+Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois da última revisão existente. A v1 lista em "Fontes para estudar" tudo o que foi consultado. A revisão final, sem apontamento, é um registro curto: título, data, versão revisada, uma linha por pendência da anterior e "Sem apontamentos. `checagens.py` e `verificar.py` sem erros.", sem as outras seções. Depois aplique em `artigo.md` as correções que não dependem do autor e rode as checagens de novo.
 
 ## Formato de `revisoes/vN.md`
 

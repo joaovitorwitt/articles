@@ -6,7 +6,7 @@ Repositório de rascunhos dos artigos de matemática, física e programação do
 
 > **Desde dezembro de 2026, o Claude escreve e revisa os artigos.** O autor decidiu isso depois do primeiro artigo (`_2026/axiomas`), e a regra antiga, de que o revisor nunca escrevia pelo autor, deixou de valer.
 >
-> - **Voz do autor:** o texto tem que soar como o João, não como uma IA. As marcas da voz e os vícios a evitar estão em [guia-de-estilo.md](guia-de-estilo.md#voz-do-autor). O artigo de referência é `_2026/axiomas/artigo.md`.
+> - **Voz do autor:** o texto tem que soar como o João, não como uma IA. As marcas da voz e os vícios a evitar estão em [guia-de-estilo.md](guia-de-estilo.md#voz-do-autor). O artigo de referência é `_2026/axiomas/artigo.md`; no dia a dia, lê-se só o trecho dele em [modelo-de-voz.md](modelo-de-voz.md).
 > - **Fontes oficiais:** todo fato histórico, número, definição ou constante sai de fonte confiável e verificável (normas como BIPM/SI e IEEE 754, documentação oficial, MacTutor, *Os Elementos* na edição de Clark University, livros-texto, material de universidades). O que não der para verificar não entra no texto. O artigo termina com a seção `## Fontes` (de 4 a 10 itens, com link e o que cada uma sustenta; regras no [guia](guia-de-estilo.md#fontes)), e a lista completa do que foi consultado fica na revisão v1.
 > - **Revisão continua obrigatória:** depois do rascunho, roda-se a skill `revisar-artigo`, aplicam-se as correções e repete-se até não sobrar apontamento. As revisões ficam em `revisoes/vN.md`, como registro.
 > - **Pronto sem esperar:** quando a última revisão sai sem apontamento, o próprio Claude marca `pronto`, atualiza a série, abre o PR com `Closes #n`, espera o CI passar e faz o merge, sem pedir confirmação. O autor lê quando quiser e pede correções numa issue ou num PR.
@@ -45,6 +45,7 @@ articles/
 ├── README.md                    visão geral e fluxo
 ├── CLAUDE.md                    este arquivo
 ├── guia-de-estilo.md            convenções do autor
+├── modelo-de-voz.md             trechos do artigo de referência
 ├── series/
 │   ├── matematica-basica.md     ordem dos artigos e o que cada um apresentou
 │   ├── fisica-basica.md
@@ -54,6 +55,7 @@ articles/
 ├── _2026/
 │   └── axiomas/
 │       ├── artigo.md
+│       ├── fatos.md             fato, fonte e trecho (artigos novos)
 │       ├── imagens/
 │       └── revisoes/
 │           └── v1.md
@@ -61,7 +63,12 @@ articles/
 │   ├── checagens.py             checagens automáticas (sem IA)
 │   ├── publicar.py              envia os artigos prontos para o site
 │   ├── verificar.py             roda o código, converte as fórmulas e refaz as contas
-│   └── test_publicar.py         testes da publicação
+│   ├── indice.py                termos e notação de cada artigo, tirados das séries
+│   ├── fontes.py                trechos de páginas e PDFs
+│   ├── figuras.py               capa.png e folha de conferência das figuras
+│   ├── entregar.py              PR, CI, merge e conferência da publicação
+│   ├── links.py                 confere os links das fontes
+│   └── test_*.py                testes dos scripts
 ├── .github/workflows/
 │   ├── checagens.yml            testes e checagens em todo PR
 │   └── publicar.yml             roda o publicar.py no merge na main
@@ -105,7 +112,7 @@ O `publicar.py` recusa, no push, artigo novo com data mais próxima que isso (ou
 2. Criar a pasta com a skill `novo-artigo` (título e série).
 3. Escrever o artigo com a skill `escrever-artigo`, que pesquisa as fontes, escreve na voz do autor e roda o ciclo de revisão.
 4. Revisar com a skill `revisar-artigo`, que gera `revisoes/vN.md`, e aplicar as correções. Repetir até não sobrar apontamento.
-5. Fazer a capa (padrão no guia de estilo, sem parar para oferecer opções).
-6. Com a revisão zerada: `status: pronto`, `data` pela regra de [Data de publicação](#data-de-publicação) e o arquivo da série atualizado com o que o artigo apresentou. Commit, push e PR com `Closes #n` (`gh pr create`). Quando o job `checagens` passar (`gh pr checks --watch`), merge (`gh pr merge --merge --delete-branch`), que fecha a issue. Não precisa esperar a leitura do autor. O merge na `main` envia ao site, que mostra o artigo na `data`.
-7. Conferir se a Action "Publicar no site" passou (`gh run list --workflow publicar.yml`). Se falhou, corrigir a causa e republicar (ver [README.md](README.md#publicação)).
+5. Fazer a capa (padrão no guia de estilo, sem parar para oferecer opções) e conferir capa e figuras com `py scripts/figuras.py <pasta>`.
+6. Com a revisão zerada: `status: pronto`, `data` pela regra de [Data de publicação](#data-de-publicação) e o arquivo da série atualizado com o que o artigo apresentou. Commit e `py scripts/entregar.py`, que faz o push, abre o PR (a descrição leva `Closes #n`), espera o job `checagens` e faz o merge, que fecha a issue. Não precisa esperar a leitura do autor. O merge na `main` envia ao site, que mostra o artigo na `data`.
+7. O `entregar.py` acompanha a Action "Publicar no site". Se falhou, corrigir a causa e republicar (ver [README.md](README.md#publicação)).
 

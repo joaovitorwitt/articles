@@ -1,5 +1,6 @@
-# Só para o CI e para o verificar.py. checagens.py e publicar.py não têm dependência.
-# Mesmas versões do requirements-dev.txt do portfolio: o site converte as fórmulas com elas.
+# Para o CI, o verificar.py e o fontes.py (PDF). checagens.py e publicar.py não têm dependência.
+# latex2mathml e markdown-it: mesmas versões do portfolio, porque o site converte as fórmulas com elas.
 latex2mathml==3.81.1
 markdown-it-py==4.2.0
 mdit-py-plugins==0.6.1
+pypdf==7.4.2
