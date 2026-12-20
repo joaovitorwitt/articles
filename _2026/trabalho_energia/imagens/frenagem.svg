@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="Cambria Math, Cambria, serif" font-size="18">
+<rect width="440" height="210" fill="#fff"/>
+<text x="20" y="34" fill="#000">10 m/s: energia 1</text>
+<rect x="20" y="46" width="100" height="34" fill="#bbb" stroke="#000" stroke-width="2"/>
+<text x="130" y="69" fill="#000">10 m</text>
+<text x="20" y="128" fill="#000">20 m/s: energia 4</text>
+<g fill="#bbb" stroke="#000" stroke-width="2"><rect x="20" y="140" width="100" height="34"/><rect x="120" y="140" width="100" height="34"/><rect x="220" y="140" width="100" height="34"/><rect x="320" y="140" width="100" height="34"/></g>
+<text x="380" y="198" fill="#000">40 m</text>
+</svg>
