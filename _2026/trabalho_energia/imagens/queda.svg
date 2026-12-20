@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" font-family="Cambria Math, Cambria, serif" font-size="18">
+<rect width="440" height="340" fill="#fff"/>
+<rect x="150" y="16" width="16" height="16" fill="#000"/><text x="176" y="30" fill="#000">potencial</text>
+<rect x="290" y="16" width="16" height="16" fill="#fff" stroke="#000" stroke-width="2"/><text x="316" y="30" fill="#000">cinética</text>
+<line x1="20" y1="310" x2="420" y2="310" stroke="#000" stroke-width="3"/>
+<g fill="#000"><circle cx="60" cy="72" r="14"/><circle cx="60" cy="178" r="14"/><circle cx="60" cy="284" r="14"/></g>
+<line x1="60" y1="94" x2="60" y2="154" stroke="#000" stroke-width="2" stroke-dasharray="4 5"/>
+<line x1="60" y1="200" x2="60" y2="260" stroke="#000" stroke-width="2" stroke-dasharray="4 5"/>
+<g stroke="#000" stroke-width="2">
+<rect x="150" y="56" width="240" height="32" fill="#000"/>
+<rect x="150" y="162" width="120" height="32" fill="#000"/><rect x="270" y="162" width="120" height="32" fill="#fff"/>
+<rect x="150" y="268" width="240" height="32" fill="#fff"/>
+</g>
+<text x="150" y="112" fill="#000">no alto</text>
+<text x="150" y="218" fill="#000">no meio</text>
+<text x="150" y="258" fill="#000">chegando ao chão</text>
+</svg>

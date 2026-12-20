@@ -11,6 +11,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 1 | Quantos grãos de areia cabem no universo? Notação científica e o SI ([#4](https://github.com/joaovitorwitt/articles/issues/4)) | `_2026/notacao_cientifica_si` |
 | 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` |
 | 3 | Por que o martelo e a pena caem juntos? As leis de Newton ([#26](https://github.com/joaovitorwitt/articles/issues/26)) | `_2026/leis_newton` |
+| 4 | Por que dobrar a velocidade quadruplica a freada? Trabalho e energia ([#45](https://github.com/joaovitorwitt/articles/issues/45)) | `_2026/trabalho_energia` |
 
 ## O que cada artigo apresentou
 
@@ -43,3 +44,14 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** dinâmica, força, força resultante, inércia, referencial inercial, massa, peso, newton, ação e reação, força normal, tração, atrito, força interna, diagrama de corpo livre.
 - **Valores que o artigo fixou:** martelo $1{,}32\ \text{kg}$ e pena $0{,}03\ \text{kg}$ (valor do relatório da NASA, que ela mesma acha alto demais).
 - **Fora do escopo, deixado para depois:** forças em duas dimensões e vetores, plano inclinado, coeficiente de atrito, corpos ligados, gravitação universal, quantidade de movimento; trabalho e energia anunciados como o próximo passo da física.
+
+### 4. Por que dobrar a velocidade quadruplica a freada? Trabalho e energia (`_2026/trabalho_energia`)
+
+- **Conceitos:** quantidade de movimento (só a ideia de Descartes, $mv$) e *vis viva*; trabalho de uma força constante na direção do movimento, com sinal; trabalho da resultante; força perpendicular não trabalha; energia cinética; energia potencial gravitacional perto do chão, com o zero da altura escolhido; energia mecânica e sua conservação; atrito como energia mecânica que vira energia térmica; conservação da energia (contando a térmica); potência; rendimento.
+- **Resultados deduzidos:** $W_{\text{resultante}} = \Delta E_c$ (de Torricelli e da segunda lei); $W_{\text{peso}} = -\Delta E_p$; $E_m$ constante na queda sem ar; $v = \sqrt{2gh}$; distância de frenagem $d = \frac{mv_0^2}{2f}$.
+- **Aceito sem prova:** em rampas sem atrito, o trabalho do peso só depende do desnível.
+- **História:** Descartes e a quantidade de movimento; Leibniz (1686) e o argumento dos dois tijolos; du Châtelet (1740) e Mairan; Coriolis (1829), a palavra "trabalho" e o $\frac{1}{2}$; Joule (1850), a roda de pás e as 772 libras descendo um pé.
+- **Notação:** $W$, $E_c$, $E_p$, $E_m$, $h$, $P_{\text{ot}}$; $\text{J}$ e $\text{W}$.
+- **Termos:** trabalho, joule, energia cinética, energia potencial gravitacional, energia mecânica, energia térmica, potência, watt, rendimento, teorema do trabalho e energia cinética.
+- **Python:** a energia por quilograma como teste da simulação da queda (cresce com o erro do método, na proporção de `dt`).
+- **Fora do escopo, deixado para depois:** força em ângulo, força variável, energia potencial elástica, quantidade de movimento, gravitação, termodinâmica.
