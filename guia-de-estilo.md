@@ -109,6 +109,7 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Funções: $f: A \to B$ e $f(x)$ (avisando que não é produto), domínio $D(f)$, imagem $\text{Im}(f)$, contradomínio por extenso; **função afim** $f(x) = ax + b$, com **inclinação** $a$ e **valor inicial** $b$; **raiz** ou zero. *(Origem: funcoes, v1)*
 - Equação do 2º grau: **discriminante** $\Delta = b^2 - 4ac$ (avisando que ali o $\Delta$ não é variação), raízes $x_1$ e $x_2$, **vértice** $(x_v, y_v)$. *(Origem: equacao_2_grau, v1)*
 - Energia: trabalho $W$, energia cinética $E_c$, potencial $E_p$, mecânica $E_m = E_c + E_p$, altura $h$; potência $P_{\text{ot}}$, porque $P$ já é o peso; na freada, $f$ é o atrito e $d$ a distância. **Trabalho**, **rendimento** e **energia térmica**. *(Origem: trabalho_energia, v1)*
+- Logaritmos: $\log_b x$, com **base** e **logaritmando**; $\log x$ sem base é a base 10; $\log_2$ sempre com a base escrita; $\ln x$ fica para depois do número $e$. *(Origem: exponencial_logaritmo, v1)*
 
 ## Números e unidades
 
