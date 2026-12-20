@@ -11,10 +11,15 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 - `_<ano>/<nome_curto>/`: um artigo por pasta, com `artigo.md`, `imagens/` e `revisoes/`.
 - `series/`: a ordem dos artigos de cada série e o que cada um já apresentou.
 - `guia-de-estilo.md`: convenções de termos, notação e escrita.
+- `modelo-de-voz.md`: trechos do artigo de referência, para pegar a voz sem ler um artigo inteiro.
 - `_templates/artigo.md`: modelo com o frontmatter.
 - `scripts/checagens.py`: checagens automáticas.
 - `scripts/verificar.py`: roda o código, converte as fórmulas e refaz as contas.
 - `scripts/links.py`: confere se os links das fontes abrem.
+- `scripts/indice.py`: índice de termos e notação, tirado dos arquivos de `series/`; com slugs, mostra as entradas completas.
+- `scripts/fontes.py`: mostra só os trechos pedidos de páginas e PDFs (`-t "termo"`).
+- `scripts/figuras.py`: gera o `capa.png` e uma folha com as figuras a 360 e 900 px (precisa do Chrome).
+- `scripts/entregar.py`: push, PR, espera do CI, merge e conferência da publicação (precisa do `gh`).
 - `scripts/publicar.py`: publicação no site, rodada pelo GitHub Actions.
 - `.claude/skills/`: as skills `novo-artigo`, `escrever-artigo` e `revisar-artigo` do Claude Code.
 
@@ -24,7 +29,7 @@ Os próximos artigos são as [issues com o rótulo `artigo`](https://github.com/
 2. **Escrever:** `/escrever-artigo <issue>` cria o branch e a pasta (via `novo-artigo`), pesquisa as fontes e escreve o artigo.
 3. **Revisar:** `/revisar-artigo _2026/<nome_curto>/artigo.md` gera `revisoes/vN.md` e aplica as correções, repetindo até zerar os apontamentos.
 4. **Entregar:** capa, `status: pronto`, `data`, a seção do artigo no arquivo da série, commit e push do branch.
-5. **Publicar:** o Claude abre um PR com `Closes #<issue>`, espera o CI ([Checagens](.github/workflows/checagens.yml)) passar e faz o merge, que fecha a issue e publica no site. Eu leio quando quiser e peço correções numa issue.
+5. **Publicar:** o Claude roda o `scripts/entregar.py`, que abre um PR com `Closes #<issue>`, espera o CI ([Checagens](.github/workflows/checagens.yml)) passar e faz o merge, que fecha a issue e publica no site. Eu leio quando quiser e peço correções numa issue.
 
 O status de cada artigo fica só no frontmatter (`status`); os arquivos de `series/` não repetem.
 

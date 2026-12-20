@@ -17,16 +17,19 @@ Argumento: número da issue. Se não vier, use a próxima da trilha: a issue abe
 
 ## 2. Ler o contexto
 
-1. `CLAUDE.md` e `guia-de-estilo.md` inteiros, com atenção à seção "Voz do autor".
-2. Os arquivos de **todas** as séries em `series/`: o que cada artigo anterior já apresentou. Só use conceito, notação ou termo que já apareceu, ou apresente-o no próprio artigo.
-3. `_2026/axiomas/artigo.md` (ou o artigo pronto mais recente) como modelo de voz, ritmo e estrutura.
+Cada arquivo é lido **uma vez** por sessão: o que já está no contexto não se lê de novo, nem para revisar. O `CLAUDE.md` entra sozinho.
+
+1. `guia-de-estilo.md` inteiro, com atenção à seção "Voz do autor".
+2. `modelo-de-voz.md`, como modelo de voz e ritmo. Não leia um artigo inteiro para isso.
+3. `py scripts/indice.py`: os termos e a notação de cada artigo anterior. Só use conceito, notação ou termo que já apareceu, ou apresente-o no próprio artigo.
+4. `py scripts/indice.py <slug> [<slug> ...]`: as entradas completas dos requisitos. Não leia os arquivos de `series/` inteiros; para saber se algo já foi apresentado, procure nesses arquivos pela palavra (Grep).
 
 ## 3. Pesquisar
 
 - Cada fato histórico, data, número, constante ou definição vem de fonte confiável: norma (BIPM/SI, IEEE 754), documentação oficial, MacTutor, *Os Elementos* (edição de D. E. Joyce, Clark University), livros-texto, material de universidade. Comece pelas fontes da issue.
-- Confirme com busca na web e abra a página. Não cite de memória.
+- Abra a página com `py scripts/fontes.py <url> [<url> ...] -t "<termo>" -t "<termo>"`, que lê HTML e PDF e mostra só os trechos. Junte as páginas e os termos numa chamada só. A busca na web serve para achar o endereço; subagente, só quando o script falhar. Não cite de memória.
+- Anote cada fato em `<pasta do artigo>/fatos.md`, uma linha por fato: `| fato | link | trecho da fonte |`, com o trecho curto e literal. Fato sem linha na tabela não entra no texto. A revisão usa essa tabela, e dela saem a lista da v1 e a seção `## Fontes`.
 - Datas incertas: aproximação que valha para todas as fontes (ver "Rigor" no guia).
-- Anote as fontes usadas, com link, para a revisão v1 e para a seção `## Fontes` do artigo.
 - A Wikipedia não é fonte única de um fato: serve para achar a fonte, que precisa confirmar o fato.
 
 ## 4. Escrever
@@ -35,8 +38,7 @@ Argumento: número da issue. Se não vier, use a próxima da trilha: a issue abe
 - Tamanho: de 2.000 a 3.500 palavras de prosa, sem contar frontmatter, fórmulas em bloco, código, tabelas, Exercícios e Fontes.
 - Outro artigo da trilha já publicado leva o link `/articles/<slug>` na primeira menção; o que ainda não foi publicado é citado sem link, pelo assunto (ver "Links entre artigos" no guia).
 - Frontmatter completo: `titulo` que dê vontade de ler, `slug` refeito se o título mudou (só antes da primeira publicação; depois ele não muda), `descricao` até 160 caracteres, `tags` com uma tag só, a área do artigo (`[física]`, `[matemática]` ou `[ciência da computação]`), `requisitos` com os slugs do que o leitor precisa ter lido (só os diretos: os pré-requisitos da issue que o texto de fato usa), `status: em-revisao`. A `data` fica vazia até o artigo virar `pronto` (passo 6).
-- Ilustrações em SVG em `imagens/`, conferidas renderizadas com o Chrome headless:
-  `chrome.exe --headless=new --disable-gpu --hide-scrollbars --window-size=W,H --screenshot=out.png file:///<caminho>.svg`
+- Ilustrações em SVG em `imagens/`, e a capa (`imagens/capa.svg`, no padrão do guia, uma só, sem parar para oferecer opções). `py scripts/figuras.py <pasta do artigo>` gera o `capa.png` e uma folha com tudo a 360 e 900 px: abra a folha e corrija o que estiver ruim.
 - Código em blocos `python`, que precisam rodar (com `>>>`, dando a saída mostrada); o que não deve rodar usa `text`.
 - Se há resposta numérica, escreva `verificacoes.py` na pasta do artigo, com funções `test_*` que refazem as contas dos exemplos e das respostas com `fractions`, `decimal` ou `math`, a partir dos dados do enunciado (e não repetindo o resultado do texto).
 - Leia o texto em voz alta, mentalmente: frase que o autor não diria sai.
@@ -50,13 +52,13 @@ Rode a skill `revisar-artigo` até uma revisão sair sem apontamentos. A v1 list
 
 Sem esperar a leitura do autor:
 
-1. Capa no padrão do guia (`imagens/capa.svg` e `capa.png`): uma só, sem parar para oferecer opções.
-2. `status: pronto`, `data` pela regra de "Data de publicação" do `CLAUDE.md` (veja as datas dos outros artigos e se há exceção em vigor) e a seção do artigo no arquivo da série.
-3. Commit no branch (mensagem em português) e push.
-4. PR para a `main` com `Closes #n` na descrição e o resumo das revisões (`gh pr create`).
-5. Espere o CI (`gh pr checks --watch`). Se o job `checagens` falhar, corrija no branch e espere de novo.
-6. Merge (`gh pr merge --merge --delete-branch`), que fecha a issue e envia ao site, que mostra o artigo na `data`. Confira se a Action "Publicar no site" passou (`gh run list --workflow publicar.yml`).
+1. Capa feita e figuras conferidas (`scripts/figuras.py`, passo 4).
+2. `status: pronto`, `data` pela regra de "Data de publicação" do `CLAUDE.md` (veja as datas dos outros artigos e se há exceção em vigor) e a seção do artigo no arquivo da série, com as linhas **Termos** e **Notação**, que formam o índice.
+3. Commit no branch (mensagem em português).
+4. Escreva a descrição do PR num arquivo temporário, fora do repositório, com `Closes #n` e o resumo das revisões.
+5. `py scripts/entregar.py --titulo "<título>" --corpo <arquivo>`, em segundo plano se passar do limite do terminal. Ele faz o push, abre o PR, espera o CI, faz o merge (que fecha a issue e envia ao site), acompanha a Action "Publicar no site" e testa a página.
+6. Se o CI falhar, corrija no branch, faça o commit e rode o script de novo.
 7. Comente na issue (`gh issue comment <n>`) o dia e a hora em que o artigo sai, em horário de Brasília (`data` sem hora vale 9h), e o link:
-   - artigo agendado: o link de prévia, que a Action mostra na linha `prévia:` (`gh run view <id> --log`). Vale 7 dias; para gerar outro, republique com `gh workflow run publicar.yml -f pasta=<pasta>`;
+   - artigo agendado: o link de prévia, que o `entregar.py` mostra na linha `prévia:`. Vale 7 dias; para gerar outro, republique com `gh workflow run publicar.yml -f pasta=<pasta>`;
    - artigo que já saiu (sem a linha `prévia:`): o link do artigo.
 8. Avise o autor com a data, o link do PR e o do artigo ou da prévia.

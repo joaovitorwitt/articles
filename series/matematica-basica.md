@@ -113,6 +113,7 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Aceito sem prova:** soma dos ângulos do triângulo (I.32); lados iguais opostos a ângulos iguais (I.5); lados proporcionais em triângulos semelhantes (VI.4); a recíproca de Pitágoras (I.48).
 - **História:** Tales e a sombra da pirâmide; YBC 7289 e Plimpton 322; Pitágoras; Hiparco, Ptolomeu e as cordas; Aryabhata e a palavra "seno".
 - **Notação:** $\alpha$, $\beta$, $\theta$; $°$; $\text{sen}$, $\cos$, $\text{tg}$; $\text{sen}^2\theta$.
+- **Termos:** ângulo, grau, ângulo reto, agudo, complementares, triângulo retângulo, hipotenusa, cateto oposto, cateto adjacente, triângulos semelhantes, seno, cosseno, tangente, ângulo notável, ângulo de elevação.
 - **Python:** `math.sin`, `math.cos`, `math.tan`, `math.radians`, `math.hypot`, `math.isclose`; $\pi$ citado.
 - **Fora do escopo, deixado para depois:** círculo trigonométrico, ângulos obtusos, radianos, lei dos senos e dos cossenos; vetores e lançamento oblíquo (o próximo da trilha).
 
