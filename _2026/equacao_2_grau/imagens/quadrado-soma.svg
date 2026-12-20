@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Um quadrado de lado a mais b dividido em um quadrado de lado a, um de lado b e dois retângulos a por b</title>
+  <rect width="480" height="420" fill="#ffffff"/>
+  <rect x="80" y="60" width="210" height="210" fill="#bee3f8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="290" y="60" width="110" height="210" fill="#feebc8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="80" y="270" width="210" height="110" fill="#feebc8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="290" y="270" width="110" height="110" fill="#c6f6d5" stroke="#2d3748" stroke-width="2"/>
+  <text x="185" y="172" font-size="24" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">a</tspan><tspan baseline-shift="super" font-size="16">2</tspan></text>
+  <text x="345" y="172" font-size="24" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">a</tspan><tspan font-style="italic">b</tspan></text>
+  <text x="185" y="332" font-size="24" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">a</tspan><tspan font-style="italic">b</tspan></text>
+  <text x="345" y="332" font-size="24" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">b</tspan><tspan baseline-shift="super" font-size="16">2</tspan></text>
+  <text x="185" y="45" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">a</tspan></text>
+  <text x="345" y="45" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">b</tspan></text>
+  <text x="55" y="172" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">a</tspan></text>
+  <text x="55" y="332" font-size="22" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">b</tspan></text>
+</svg>

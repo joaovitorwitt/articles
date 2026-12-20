@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 383" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Quadrado de lado x com quatro retângulos de largura 5 sobre 2 nos lados e quatro quadradinhos tracejados nos cantos</title>
+  <rect width="480" height="383" fill="#ffffff"/>
+  <rect x="186" y="135" width="108" height="108" fill="#bee3f8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="186" y="45" width="108" height="90" fill="#feebc8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="186" y="243" width="108" height="90" fill="#feebc8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="96" y="135" width="90" height="108" fill="#feebc8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="294" y="135" width="90" height="108" fill="#feebc8" stroke="#2d3748" stroke-width="2"/>
+  <rect x="96" y="45" width="90" height="90" fill="#ffffff" stroke="#2d3748" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="141" y="96" font-size="18" fill="#c05621" text-anchor="middle">25/4</text>
+  <rect x="96" y="243" width="90" height="90" fill="#ffffff" stroke="#2d3748" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="141" y="294" font-size="18" fill="#c05621" text-anchor="middle">25/4</text>
+  <rect x="294" y="45" width="90" height="90" fill="#ffffff" stroke="#2d3748" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="339" y="96" font-size="18" fill="#c05621" text-anchor="middle">25/4</text>
+  <rect x="294" y="243" width="90" height="90" fill="#ffffff" stroke="#2d3748" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="339" y="294" font-size="18" fill="#c05621" text-anchor="middle">25/4</text>
+  <text x="240" y="196" font-size="24" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan baseline-shift="super" font-size="16">2</tspan></text>
+  <text x="240" y="96" font-size="18" fill="#2d3748" text-anchor="middle">5<tspan font-style="italic">x</tspan>/2</text>
+  <text x="240" y="294" font-size="18" fill="#2d3748" text-anchor="middle">5<tspan font-style="italic">x</tspan>/2</text>
+  <text x="141" y="195" font-size="18" fill="#2d3748" text-anchor="middle">5<tspan font-style="italic">x</tspan>/2</text>
+  <text x="339" y="195" font-size="18" fill="#2d3748" text-anchor="middle">5<tspan font-style="italic">x</tspan>/2</text>
+  <text x="141" y="30" font-size="19" fill="#2d3748" text-anchor="middle">5/2</text>
+  <text x="240" y="30" font-size="19" fill="#2d3748" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+  <text x="339" y="30" font-size="19" fill="#2d3748" text-anchor="middle">5/2</text>
+  <text x="240" y="365" font-size="19" fill="#2d3748" text-anchor="middle">lado do quadrado grande: <tspan font-style="italic">x</tspan> + 5</text>
+</svg>
