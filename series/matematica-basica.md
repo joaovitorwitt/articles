@@ -17,6 +17,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 7 | Quando a bola volta ao chão? Equação do 2º grau ([#43](https://github.com/joaovitorwitt/articles/issues/43)) | `_2026/equacao_2_grau` |
 | 8 | Em quanto tempo uma dívida dobra? Exponencial e logaritmo ([#47](https://github.com/joaovitorwitt/articles/issues/47)) | `_2026/exponencial_logaritmo` |
 | 9 | Como medir uma pirâmide sem subir nela? Pitágoras e trigonometria ([#61](https://github.com/joaovitorwitt/articles/issues/61)) | `_2026/pitagoras_trigonometria` |
+| 10 | O que o velocímetro mede num instante? Limite e derivada ([#65](https://github.com/joaovitorwitt/articles/issues/65)) | `_2026/limite_derivada` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -114,3 +115,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Notação:** $\alpha$, $\beta$, $\theta$; $°$; $\text{sen}$, $\cos$, $\text{tg}$; $\text{sen}^2\theta$.
 - **Python:** `math.sin`, `math.cos`, `math.tan`, `math.radians`, `math.hypot`, `math.isclose`; $\pi$ citado.
 - **Fora do escopo, deixado para depois:** círculo trigonométrico, ângulos obtusos, radianos, lei dos senos e dos cossenos; vetores e lançamento oblíquo (o próximo da trilha).
+
+### 10. O que o velocímetro mede num instante? Limite e derivada (`_2026/limite_derivada`)
+
+- **Conceitos:** limite como aproximação; limite que não existe; secante; quociente de diferenças; reta tangente; derivada num ponto e como função; aproximação pela tangente; unidade da derivada; máximo e mínimo onde a derivada zera; derivada numérica.
+- **Resultados provados:** $(ax + b)' = a$; $(x^2)' = 2x$; $(ax^2 + bx + c)' = 2ax + b$, que reencontra o vértice; a tangente a $x^2$ em $1$ só toca a parábola nesse ponto; $|x|$ não tem derivada em $0$; $(x^3)' = 3x^2$ (exercício).
+- **Aceito sem prova:** nas expressões em $h$ sem divisão por $h$, o limite em zero é a troca por zero.
+- **História:** Fermat (máximos, mínimos e tangentes); Newton e o tratado das fluxões (out. 1666); Leibniz (1684); Keill, a Royal Society e o relatório de 1713; Berkeley (*The Analyst*, 1734); Cauchy.
+- **Notação:** $\lim_{h \to 0}$; $f'(x)$; $v_m$; $h$ para o intervalo.
+- **Termos:** limite, secante, tangente, quociente de diferenças, derivada.
+- **Python:** derivada numérica, diferença central, erro por cancelamento.
+- **Fora do escopo, deixado para depois:** definição formal de limite, regras do produto, quociente e cadeia, integral, o número $e$.
