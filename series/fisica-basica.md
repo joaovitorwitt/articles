@@ -12,6 +12,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 2 | Qual cai primeiro, o martelo ou a pena? Cinemática em uma dimensão ([#7](https://github.com/joaovitorwitt/articles/issues/7)) | `_2026/cinematica` |
 | 3 | Por que o martelo e a pena caem juntos? As leis de Newton ([#26](https://github.com/joaovitorwitt/articles/issues/26)) | `_2026/leis_newton` |
 | 4 | Por que dobrar a velocidade quadruplica a freada? Trabalho e energia ([#45](https://github.com/joaovitorwitt/articles/issues/45)) | `_2026/trabalho_energia` |
+| 5 | Com que ângulo chutar para a bola ir mais longe? Vetores e lançamento oblíquo ([#63](https://github.com/joaovitorwitt/articles/issues/63)) | `_2026/vetores_lancamento` |
 
 ## O que cada artigo apresentou
 
@@ -55,3 +56,14 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** trabalho, joule, energia cinética, energia potencial gravitacional, energia mecânica, energia térmica, potência, watt, rendimento, teorema do trabalho e energia cinética.
 - **Python:** a energia por quilograma como teste da simulação da queda (cresce com o erro do método, na proporção de `dt`).
 - **Fora do escopo, deixado para depois:** força em ângulo, força variável, energia potencial elástica, quantidade de movimento, gravitação, termodinâmica.
+
+### 5. Com que ângulo chutar para a bola ir mais longe? Vetores e lançamento oblíquo (`_2026/vetores_lancamento`)
+
+- **Conceitos:** grandeza escalar e vetorial; módulo, direção e sentido; soma de vetores (ponta com cauda e por componentes); multiplicação por número; componentes e decomposição; segunda lei em forma vetorial, válida em cada eixo; independência dos movimentos; composição de velocidades (barco no rio); lançamento horizontal e oblíquo; a trajetória como parábola; tempo de voo, altura máxima e alcance.
+- **Resultados provados:** $y = (\text{tg}\,\theta)x - \frac{g}{2v_0^2\cos^2\theta}x^2$; $T$, $H$ e $R$; $2sc = 1 - (s - c)^2$, logo o alcance máximo em $45°$; ângulos complementares têm o mesmo alcance.
+- **Aceito sem prova:** forças se somam como vetores (fato experimental).
+- **História:** a pergunta do artilheiro a Tartaglia (Verona, 1532) e a *Nova Scientia* (1537); o triângulo de forças de Stevin (1586); a parábola de Galileu e os *Discorsi* (1638), com o "sexto ponto do quadrante".
+- **Notação:** $\vec{v}$ e o módulo $v$; $v_x$, $v_y$; $\sum \vec{F}$; $T$ tempo de voo, $H$ altura máxima, $R$ alcance, $R_{\text{máx}}$; $s$ e $c$ como abreviação local de seno e cosseno.
+- **Termos:** escalar, vetor, módulo, direção, sentido, componentes, lançamento oblíquo, tempo de voo, altura máxima, alcance, triângulo de forças.
+- **Python:** simulação do lançamento em passos `dt`.
+- **Fora do escopo, deixado para depois:** resistência do ar, produto escalar e vetorial, três dimensões, arco duplo; plano inclinado, batidas e órbitas; limite e derivada (o próximo da trilha).
