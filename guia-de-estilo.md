@@ -112,6 +112,7 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Logaritmos: $\log_b x$, com **base** e **logaritmando**; $\log x$ sem base é a base 10; $\log_2$ sempre com a base escrita; $\ln x$ fica para depois do número $e$. *(Origem: exponencial_logaritmo, v1)*
 - Algoritmos: **pior caso**, **busca linear** e **busca binária**, **passo** (olhar o item do meio e decidir), **piso** $\lfloor x \rfloor$; a notação $O$ é o teto do crescimento, sem a base dentro do $\log$. *(Origem: busca_binaria, v1)*
 - Trigonometria: $\text{sen}\,\theta$, $\cos\theta$, $\text{tg}\,\theta$ no texto (o código e a calculadora usam `sin` e `tan`); ângulos com letras gregas e em graus ($35°$); **cateto oposto**, **cateto adjacente**, **hipotenusa**. *(Origem: pitagoras_trigonometria, v1)*
+- Vetores: $\vec{v}$, com o módulo na mesma letra sem a seta; componentes $v_x$ e $v_y$; **módulo**, **direção** e **sentido**; no lançamento, $T$ (tempo de voo), $H$ (altura máxima) e $R$ (alcance). *(Origem: vetores_lancamento, v1)*
 
 ## Números e unidades
 
