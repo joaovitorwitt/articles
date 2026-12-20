@@ -13,6 +13,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 3 | Quais cartas você precisa virar? Lógica e tabelas-verdade ([#27](https://github.com/joaovitorwitt/articles/issues/27)) | `_2026/logica` |
 | 4 | Como uma chave aprende a somar? Portas lógicas e o circuito que soma ([#28](https://github.com/joaovitorwitt/articles/issues/28)) | `_2026/portas_logicas` |
 | 5 | O número que dá a volta: como o computador guarda os negativos ([#39](https://github.com/joaovitorwitt/articles/issues/39)) | `_2026/complemento_de_dois` |
+| 6 | Como achar um nome entre um milhão em 20 passos? Busca binária ([#57](https://github.com/joaovitorwitt/articles/issues/57)) | `_2026/busca_binaria` |
 
 ## O que cada artigo apresentou
 
@@ -65,3 +66,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** largura, sinal e magnitude, complemento de dois, complemento de um, sem sinal, com sinal, estouro.
 - **Python:** `~x` $= -(x+1)$; inteiros de precisão ilimitada; `x & 0xFF`; função `com_sinal`.
 - **Fora do escopo, deixado para depois:** multiplicação e divisão em binário, representação em excesso, tipos inteiros de outras linguagens.
+
+### 6. Como achar um nome entre um milhão em 20 passos? Busca binária (`_2026/busca_binaria`)
+
+- **Conceitos:** algoritmo; busca linear; busca binária em lista ordenada; passo (olhar o item do meio e decidir); pior caso; piso $\lfloor x \rfloor$; notação $O$ como teto do crescimento, sem definição formal; $O(\log n)$, $O(n)$ e $O(n^2)$; estouro na conta do meio.
+- **Resultados provados:** cada passo deixa no máximo $\lfloor m/2 \rfloor$ itens; o pior caso é $\lfloor \log_2 n \rfloor + 1$ passos, a quantidade de bits de $n$.
+- **História:** $O$ em Bachmann (1894); busca binária publicada em 1946 e correta para todo tamanho em 1962; o erro do Java e de *Programming Pearls* (Bloch, 2006).
+- **Notação:** $\lfloor x \rfloor$; $O(\dots)$.
+- **Termos:** algoritmo, busca linear (sequencial), busca binária, pior caso, piso, notação O.
+- **Python:** listas e posição a partir de zero, `enumerate`, `bisect_left`, `insort`, custo de `insert` e de `x in lista`.
+- **Fora do escopo, deixado para depois:** algoritmos de ordenação, definição formal de $O$, árvores de busca, análise de caso médio.
