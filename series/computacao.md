@@ -14,6 +14,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 4 | Como uma chave aprende a somar? Portas lógicas e o circuito que soma ([#28](https://github.com/joaovitorwitt/articles/issues/28)) | `_2026/portas_logicas` |
 | 5 | O número que dá a volta: como o computador guarda os negativos ([#39](https://github.com/joaovitorwitt/articles/issues/39)) | `_2026/complemento_de_dois` |
 | 6 | Como achar um nome entre um milhão em 20 passos? Busca binária ([#57](https://github.com/joaovitorwitt/articles/issues/57)) | `_2026/busca_binaria` |
+| 7 | O que uma catraca consegue lembrar? Autômatos finitos ([#59](https://github.com/joaovitorwitt/articles/issues/59)) | `_2026/automatos_finitos` |
 
 ## O que cada artigo apresentou
 
@@ -76,3 +77,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** algoritmo, busca linear (sequencial), busca binária, pior caso, piso, notação O.
 - **Python:** listas e posição a partir de zero, `enumerate`, `bisect_left`, `insort`, custo de `insert` e de `x in lista`.
 - **Fora do escopo, deixado para depois:** algoritmos de ordenação, definição formal de $O$, árvores de busca, análise de caso médio.
+
+### 7. O que uma catraca consegue lembrar? Autômatos finitos (`_2026/automatos_finitos`)
+
+- **Conceitos:** estado e transição; tabela de transição e diagrama de estados; alfabeto, palavra, palavra vazia; produto cartesiano e par ordenado; autômato finito determinístico (cinco componentes); estado inicial e de aceitação; palavra aceita; linguagem reconhecida; linguagem regular.
+- **Resultados provados:** a máquina de três estados aceita exatamente os binários múltiplos de $3$ (indução no tamanho, com o resto de $2n + b$); nenhum autômato finito reconhece os parênteses balanceados (princípio da casa dos pombos e absurdo).
+- **História:** Turing (1936); McCulloch e Pitts (1943); Kleene (RAND, 1951, eventos regulares); Rabin e Scott (1959).
+- **Notação:** $\Sigma$, $\varepsilon$, $A \times B$, $Q$, $\delta: Q \times \Sigma \to Q$, $q_0$, $F$, $E(w)$ para o estado depois de ler $w$.
+- **Termos:** estado, transição, alfabeto, palavra, palavra vazia, produto cartesiano, autômato finito determinístico, estado inicial, estado de aceitação, linguagem, linguagem regular, princípio da casa dos pombos.
+- **Python:** dicionário com tuplas como chaves, `all`, `%`, fatiar `bin(n)[2:]`.
+- **Fora do escopo, deixado para depois:** não determinismo (só citado), expressões regulares, gramáticas, lema do bombeamento, máquina de Turing (só citada).
