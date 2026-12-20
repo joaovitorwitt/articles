@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" font-family="Cambria Math, Cambria, serif" font-size="56">
+  <title>Três estados ligados por setas com 0 e 1</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
+  <g fill="none" stroke="#fff" stroke-width="4">
+    <circle cx="560" cy="580" r="90"/><circle cx="560" cy="580" r="72"/>
+    <circle cx="960" cy="580" r="90"/>
+    <circle cx="1360" cy="580" r="90"/>
+    <path d="M320 580H470" marker-end="url(#p)"/>
+    <path d="M515 502C450 330 670 330 605 502" marker-end="url(#p)"/>
+    <path d="M636 532Q760 450 884 532" marker-end="url(#p)"/>
+    <path d="M884 628Q760 710 636 628" marker-end="url(#p)"/>
+    <path d="M1036 532Q1160 450 1284 532" marker-end="url(#p)"/>
+    <path d="M1284 628Q1160 710 1036 628" marker-end="url(#p)"/>
+    <path d="M1315 502C1250 330 1470 330 1405 502" marker-end="url(#p)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle">
+    <text x="560" y="340">0</text>
+    <text x="760" y="460">1</text>
+    <text x="760" y="730">1</text>
+    <text x="1160" y="460">0</text>
+    <text x="1160" y="730">0</text>
+    <text x="1360" y="340">1</text>
+  </g>
+</svg>

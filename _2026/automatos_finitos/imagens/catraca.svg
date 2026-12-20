@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" role="img" font-family="Cambria Math, Cambria, serif" font-size="22">
+  <title>Diagrama de estados da catraca</title>
+  <rect width="480" height="220" fill="#fff"/>
+  <defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <circle cx="140" cy="130" r="34"/>
+    <circle cx="340" cy="130" r="34"/>
+    <path d="M40 130H104" marker-end="url(#p)"/>
+    <path d="M170 113Q240 70 310 113" marker-end="url(#p)"/>
+    <path d="M310 147Q240 190 170 147" marker-end="url(#p)"/>
+    <path d="M124 100C100 30 180 30 156 100" marker-end="url(#p)"/>
+    <path d="M324 100C300 30 380 30 356 100" marker-end="url(#p)"/>
+  </g>
+  <g fill="#111" text-anchor="middle" font-style="italic">
+    <text x="140" y="138">T</text>
+    <text x="340" y="138">D</text>
+    <text x="240" y="80">f</text>
+    <text x="240" y="194">e</text>
+    <text x="140" y="38">e</text>
+    <text x="340" y="38">f</text>
+  </g>
+</svg>
