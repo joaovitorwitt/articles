@@ -15,6 +15,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 5 | Por que chutar errado dá a resposta certa? Equações e inequações do 1º grau ([#30](https://github.com/joaovitorwitt/articles/issues/30)) | `_2026/equacoes_1grau` |
 | 6 | O que o taxímetro calcula? Funções e gráficos ([#41](https://github.com/joaovitorwitt/articles/issues/41)) | `_2026/funcoes` |
 | 7 | Quando a bola volta ao chão? Equação do 2º grau ([#43](https://github.com/joaovitorwitt/articles/issues/43)) | `_2026/equacao_2_grau` |
+| 8 | Em quanto tempo uma dívida dobra? Exponencial e logaritmo ([#47](https://github.com/joaovitorwitt/articles/issues/47)) | `_2026/exponencial_logaritmo` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -91,3 +92,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** produtos notáveis, discriminante, parábola, vértice, função quadrática, cancelamento.
 - **Python:** `math.sqrt`, função `raizes`, a forma $\frac{2c}{-b \mp \sqrt{\Delta}}$.
 - **Fora do escopo, deixado para depois:** números complexos, equações biquadradas e irracionais, inequações do 2º grau; energia (gancho para trabalho e energia).
+
+### 8. Em quanto tempo uma dívida dobra? Exponencial e logaritmo (`_2026/exponencial_logaritmo`)
+
+- **Conceitos:** juros simples (função afim) e compostos; função exponencial, crescimento e decaimento; por que a base é positiva e diferente de 1; logaritmo, base e logaritmando; logaritmo na base 10; mudança de base; escala logarítmica (régua de cálculo, pH); tempo de dobrar; quantos bits para $N$ valores ($\log_2 N$ arredondado para cima).
+- **Resultados provados:** $f(x + 1) = a \cdot f(x)$; logaritmo do produto, do quociente e da potência; mudança de base.
+- **Aceito sem prova:** $a^x$ existe para todo real $x$ e mantém as propriedades das potências; todo real positivo tem logaritmo; a monotonia da exponencial fora dos inteiros.
+- **História:** Napier (1614) e a palavra "logaritmo"; Briggs, a base 10 e as tabelas de 1617 e 1624; Vlacq (1628); Bürgi (por volta de 1588, impresso em 1620); Laplace; Gunter e Oughtred.
+- **Notação:** $a^x$; $\log_b x$; $\log x$ para a base 10; $\ln x$ só citado; $\approx$.
+- **Termos:** juros compostos e simples, função exponencial, logaritmo, logaritmando, mudança de base, escala logarítmica, tempo de dobrar, pH.
+- **Python:** `math.log`, `math.log10`, `math.log2`, o erro de `math.log(1000, 10)`, `int.bit_length()`.
+- **Fora do escopo, deixado para depois:** o número $e$ e o logaritmo natural, juros contínuos, equações exponenciais; busca binária (o próximo artigo da trilha).
