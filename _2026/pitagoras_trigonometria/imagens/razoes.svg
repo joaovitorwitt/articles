@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260">
+<rect width="440" height="260" fill="#000"/>
+<g fill="none" stroke="#fff" stroke-width="3">
+<path d="M40,210 H300 V40 Z"/>
+<path d="M286,210 V196 H300 M84,210 A44,44 0 0 0 76.8,186" stroke-width="2"/>
+</g>
+<g font-family="Cambria Math, Cambria, serif" font-size="18" fill="#fff" text-anchor="middle">
+<text x="100" y="202">θ</text>
+<text x="170" y="240">cateto adjacente</text>
+<text x="368" y="130">cateto oposto</text>
+<text x="128" y="108">hipotenusa</text>
+</g>
+</svg>

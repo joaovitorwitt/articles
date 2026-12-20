@@ -16,6 +16,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 6 | O que o taxímetro calcula? Funções e gráficos ([#41](https://github.com/joaovitorwitt/articles/issues/41)) | `_2026/funcoes` |
 | 7 | Quando a bola volta ao chão? Equação do 2º grau ([#43](https://github.com/joaovitorwitt/articles/issues/43)) | `_2026/equacao_2_grau` |
 | 8 | Em quanto tempo uma dívida dobra? Exponencial e logaritmo ([#47](https://github.com/joaovitorwitt/articles/issues/47)) | `_2026/exponencial_logaritmo` |
+| 9 | Como medir uma pirâmide sem subir nela? Pitágoras e trigonometria ([#61](https://github.com/joaovitorwitt/articles/issues/61)) | `_2026/pitagoras_trigonometria` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -103,3 +104,13 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** juros compostos e simples, função exponencial, logaritmo, logaritmando, mudança de base, escala logarítmica, tempo de dobrar, pH.
 - **Python:** `math.log`, `math.log10`, `math.log2`, o erro de `math.log(1000, 10)`, `int.bit_length()`.
 - **Fora do escopo, deixado para depois:** o número $e$ e o logaritmo natural, juros contínuos, equações exponenciais; busca binária (o próximo artigo da trilha).
+
+### 9. Como medir uma pirâmide sem subir nela? Pitágoras e trigonometria (`_2026/pitagoras_trigonometria`)
+
+- **Conceitos:** ângulo, grau, ângulo reto, agudo e complementares; triângulo retângulo, hipotenusa e catetos; triângulos semelhantes e lados correspondentes; área do quadrado, do retângulo e do triângulo retângulo; seno, cosseno e tangente de um ângulo agudo, como razões e como funções do ângulo; ângulos notáveis; ângulo de elevação; altura de um triângulo equilátero.
+- **Resultados provados:** a razão entre dois lados não depende do tamanho; $a^2 + b^2 = c^2$ (quatro triângulos num quadrado); $\cos\theta = \text{sen}(90° - \theta)$; $\text{sen}^2\theta + \cos^2\theta = 1$; $\text{tg}\,\theta = \text{sen}\,\theta / \cos\theta$; valores de $30°$, $45°$ e $60°$.
+- **Aceito sem prova:** soma dos ângulos do triângulo (I.32); lados iguais opostos a ângulos iguais (I.5); lados proporcionais em triângulos semelhantes (VI.4); a recíproca de Pitágoras (I.48).
+- **História:** Tales e a sombra da pirâmide; YBC 7289 e Plimpton 322; Pitágoras; Hiparco, Ptolomeu e as cordas; Aryabhata e a palavra "seno".
+- **Notação:** $\alpha$, $\beta$, $\theta$; $°$; $\text{sen}$, $\cos$, $\text{tg}$; $\text{sen}^2\theta$.
+- **Python:** `math.sin`, `math.cos`, `math.tan`, `math.radians`, `math.hypot`, `math.isclose`; $\pi$ citado.
+- **Fora do escopo, deixado para depois:** círculo trigonométrico, ângulos obtusos, radianos, lei dos senos e dos cossenos; vetores e lançamento oblíquo (o próximo da trilha).

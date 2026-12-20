@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#000"/>
+<g transform="translate(-70,0)">
+<g fill="none" stroke="#fff" stroke-width="4">
+<path d="M460,240 H1060 V840 H460 Z"/>
+<path d="M660,240 L1060,440 L860,840 L460,640 Z"/>
+</g>
+<g fill="#fff" font-family="Cambria Math, Cambria, serif" font-size="80" text-anchor="middle">
+<text x="760" y="568">c²</text>
+<text x="1400" y="568">a² + b² = c²</text>
+</g>
+</g>
+</svg>
