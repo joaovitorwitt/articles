@@ -106,6 +106,7 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Circuitos: $1$ e $0$ no lugar de V e F, linhas contando para cima ($00$, $01$, $10$, $11$); conectivos com os mesmos símbolos da lógica ($\neg$, $\land$, $\lor$, $\oplus$), e não $\overline{a}$, $ab$, $a + b$; portas pelo nome em inglês e maiúsculas (NOT, AND, OR, XOR, NAND, NOR); no somador, $s$ para a soma, $c$ para o vai um e $c_{\text{entra}}$, $c_{\text{sai}}$ no somador completo. *(Origem: portas_logicas, v4)*
 
 - Binário com sinal: **complemento de dois**, **sinal e magnitude**, leitura **sem sinal** e **com sinal**, **largura** (quantidade fixa de bits) e **estouro** (*overflow*). A inversão de todos os bits de $x$ é $\neg x$. *(Origem: complemento_de_dois, v1)*
+- Funções: $f: A \to B$ e $f(x)$ (avisando que não é produto), domínio $D(f)$, imagem $\text{Im}(f)$, contradomínio por extenso; **função afim** $f(x) = ax + b$, com **inclinação** $a$ e **valor inicial** $b$; **raiz** ou zero. *(Origem: funcoes, v1)*
 
 ## Números e unidades
 
