@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 490" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Uma curva cortada uma vez por uma reta vertical e um círculo cortado duas vezes</title>
+  <rect width="480" height="490" fill="#ffffff"/>
+  <line x1="30" y1="190" x2="432.0" y2="190.0" stroke="#2d3748" stroke-width="2" />
+  <path d="M440.0,190.0 L429.9,185.7 L429.9,194.3 Z" fill="#2d3748"/>
+  <line x1="50" y1="210" x2="50.0" y2="38.0" stroke="#2d3748" stroke-width="2" />
+  <path d="M50.0,30.0 L45.7,40.1 L54.3,40.1 Z" fill="#2d3748"/>
+  <path d="M70,160 C140,20 200,60 250,120 S370,190 420,60" fill="none" stroke="#2b6cb0" stroke-width="4"/>
+  <line x1="250" y1="35" x2="250" y2="205" stroke="#c05621" stroke-width="2" stroke-dasharray="7 5"/>
+  <circle cx="250" cy="120" r="6" fill="#c05621"/>
+  <text x="245" y="235" font-size="18" fill="#2d3748" text-anchor="middle" >um corte: é função</text>
+  <line x1="30" y1="420" x2="432.0" y2="420.0" stroke="#2d3748" stroke-width="2" />
+  <path d="M440.0,420.0 L429.9,415.7 L429.9,424.3 Z" fill="#2d3748"/>
+  <line x1="50" y1="440" x2="50.0" y2="268.0" stroke="#2d3748" stroke-width="2" />
+  <path d="M50.0,260.0 L45.7,270.1 L54.3,270.1 Z" fill="#2d3748"/>
+  <circle cx="240" cy="340" r="75" fill="none" stroke="#2b6cb0" stroke-width="4"/>
+  <line x1="285" y1="260" x2="285" y2="435" stroke="#c05621" stroke-width="2" stroke-dasharray="7 5"/>
+  <circle cx="285" cy="280" r="6" fill="#c05621"/>
+  <circle cx="285" cy="400" r="6" fill="#c05621"/>
+  <text x="245" y="470" font-size="18" fill="#2d3748" text-anchor="middle" >dois cortes: não é função</text>
+</svg>

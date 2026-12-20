@@ -13,6 +13,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 3 | Por que um número elevado a zero dá 1? Potências e raízes ([#2](https://github.com/joaovitorwitt/articles/issues/2)) | `_2026/potencias_raizes` |
 | 4 | Subiu 10% e caiu 10%: voltou ao mesmo preço? Frações, razão e porcentagem ([#29](https://github.com/joaovitorwitt/articles/issues/29)) | `_2026/fracoes_porcentagem` |
 | 5 | Por que chutar errado dá a resposta certa? Equações e inequações do 1º grau ([#30](https://github.com/joaovitorwitt/articles/issues/30)) | `_2026/equacoes_1grau` |
+| 6 | O que o taxímetro calcula? Funções e gráficos ([#41](https://github.com/joaovitorwitt/articles/issues/41)) | `_2026/funcoes` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -68,3 +69,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** equação, incógnita, solução, raiz, equações equivalentes, coeficiente, equação do 1º grau, falsa posição, inequação, intervalo fechado, aberto, $\pm\infty$.
 - **Python:** uma função `resolve(a, b)` com `Fraction` e os três casos do teorema; `7 * (29 / 7) - 29` dando `3.552713678800501e-15` com `float`.
 - **Fora do escopo, deixado para depois:** sistemas de equações, equação do 2º grau, módulo, gráfico da reta (gancho para funções e gráficos, o próximo da série).
+
+### 6. O que o taxímetro calcula? Funções e gráficos (`_2026/funcoes`)
+
+- **Conceitos:** função de $A$ em $B$ (cada elemento de $A$ com exatamente um em $B$); domínio, contradomínio e imagem; diagrama de flechas; domínio natural de uma fórmula; gráfico como o conjunto dos pontos $(x, f(x))$; teste da reta vertical; função afim $f(x) = ax + b$, valor inicial $b$ e inclinação $a$; crescente, decrescente e constante; raiz (zero) da função; comparar duas funções pelo cruzamento dos gráficos; função pura.
+- **Resultados provados:** $f(x + 1) = f(x) + a$; $\frac{f(x_2) - f(x_1)}{x_2 - x_1} = a$, o que determina a função afim por dois pontos; crescente, decrescente ou constante pelo sinal de $a$; raiz única $-\frac{b}{a}$ quando $a \neq 0$.
+- **Aceito sem prova:** o gráfico da função afim é uma reta.
+- **História:** Oresme (1323–1382); Descartes, *La Géométrie* (1637); Leibniz (1673); Johann Bernoulli (1694); Euler ($f(x)$ em 1734, "expressão analítica" em 1748, dependência em 1755); Fourier (1822); Dirichlet (definição de 1837; a função $0$ nos racionais e $1$ nos irracionais).
+- **Notação:** $f: A \to B$, $f(x)$, $D(f)$, $\text{Im}(f)$; $a$ e $b$ na função afim; $x(t) = x_0 + vt$.
+- **Termos:** função, domínio, contradomínio, imagem, gráfico, função afim, valor inicial, inclinação, crescente, decrescente, constante, raiz, zero.
+- **Python:** `def`, `return`, `global`; função pura; `random.randint`; `ZeroDivisionError`.
+- **Fora do escopo, deixado para depois:** função quadrática (gancho para a equação do 2º grau), exponencial e logaritmo, função inversa e composta, limite.
