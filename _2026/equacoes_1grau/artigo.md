@@ -344,3 +344,4 @@ Até a próxima!
 - [OpenStax, *Elementary Algebra 2e*, seção 2.5](https://openstax.org/books/elementary-algebra-2e/pages/2-5-solve-equations-with-fractions-or-decimals): eliminar as frações multiplicando os dois lados pelo mmc dos denominadores.
 - [OpenStax, *Elementary Algebra 2e*, seção 2.7](https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities): as propriedades das desigualdades, a inversão do sentido ao multiplicar por negativo e a notação de intervalos, com parêntese no infinito.
 - [Documentação do Python, módulo `fractions`](https://docs.python.org/3/library/fractions.html): a classe `Fraction` e o resultado exato das operações com frações de inteiros.
+- Gelson Iezzi e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 1 (Conjuntos e funções), Atual, cap. VI (Função constante, função afim): o zero da função afim e as inequações do 1º grau.

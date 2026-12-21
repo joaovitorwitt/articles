@@ -308,3 +308,4 @@ Até a próxima!
 - [NASA: Moon Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html): a gravidade na superfície da Lua, $1{,}62\ \text{m/s}^2$.
 - [NIST: Standard acceleration of gravity](https://physics.nist.gov/cgi-bin/cuu/Value?gn): o valor padrão $g_n = 9{,}806\,65\ \text{m/s}^2$.
 - [World Athletics: Bolt, 9,58 em Berlim](https://worldathletics.org/news/report/event-report-mens-100m-final-1): o recorde mundial dos $100\ \text{m}$ em 2009.
+- H. Moysés Nussenzveig, *Curso de Física Básica*, vol. 1 (Mecânica), Blucher, cap. 2 (Movimento unidimensional): o movimento em linha reta.

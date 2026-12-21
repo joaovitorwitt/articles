@@ -276,3 +276,4 @@ Até a próxima!
 - [MacTutor: Greek numbers](https://mathshistory.st-andrews.ac.uk/HistTopics/Greek_numbers/): o sistema numérico grego e a miríade.
 - [J. I. Katz, *Fermi at Trinity* (arXiv)](https://arxiv.org/abs/2103.05784): a estimativa de Fermi no teste Trinity.
 - [IBGE, Censo Demográfico 2022](https://biblioteca.ibge.gov.br/visualizacao/periodicos/3102/cd_2022_populacao_idade_sexo_br.pdf): a população do Brasil em 2022.
+- H. Moysés Nussenzveig, *Curso de Física Básica*, vol. 1 (Mecânica), Blucher, cap. 1 (Introdução): ordens de grandeza, algarismos significativos e medidas de comprimento.

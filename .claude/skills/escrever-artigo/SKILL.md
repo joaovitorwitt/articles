@@ -27,6 +27,7 @@ Cada arquivo é lido **uma vez** por sessão: o que já está no contexto não s
 ## 3. Pesquisar
 
 - Cada fato histórico, data, número, constante ou definição vem de fonte confiável: norma (BIPM/SI, IEEE 754), documentação oficial, MacTutor, *Os Elementos* (edição de D. E. Joyce, Clark University), livros-texto, material de universidade. Comece pelas fontes da issue.
+- Livro-texto: se um dos livros do autor (Nussenzveig, *Fundamentos de Matemática Elementar*, Stewart) trata o assunto, ache o sumário online (Google Livros, editora, biblioteca) e acrescente o capítulo como item da seção `## Fontes`, no formato do guia. Não confirme fato com livro que não foi aberto.
 - Abra a página com `py scripts/fontes.py <url> [<url> ...] -t "<termo>" -t "<termo>"`, que lê HTML e PDF e mostra só os trechos. Junte as páginas e os termos numa chamada só. A busca na web serve para achar o endereço; subagente, só quando o script falhar. Não cite de memória.
 - Anote cada fato em `<pasta do artigo>/fatos.md`, uma linha por fato: `| fato | link | trecho da fonte |`, com o trecho curto e literal. Fato sem linha na tabela não entra no texto. A revisão usa essa tabela, e dela saem a lista da v1 e a seção `## Fontes`.
 - Datas incertas: aproximação que valha para todas as fontes (ver "Rigor" no guia).
