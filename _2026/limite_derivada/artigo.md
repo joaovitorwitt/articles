@@ -342,3 +342,5 @@ Até a próxima!
 - [MacTutor, Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/): o método das fluxões e a descoberta independente de Leibniz.
 - [OpenStax, *Calculus*, vol. 1, seção 2.2](https://openstax.org/books/calculus-volume-1/pages/2-2-the-limit-of-a-function): a ideia de limite, as tabelas de valores e os limites que não existem.
 - [OpenStax, *Calculus*, vol. 1, seção 3.1](https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative): secante, tangente, quociente de diferenças, derivada e velocidade instantânea.
+- Gelson Iezzi, Carlos Murakami e Nilson José Machado, *Fundamentos de Matemática Elementar*, vol. 8 (Limites, derivadas e noções de integral), Atual, caps. II (Limite) e VI (Derivadas): a definição de limite, a interpretação geométrica e a interpretação cinemática da derivada.
+- James Stewart, *Cálculo*, vol. 1, Cengage, cap. 2 (Limites e derivadas): o problema da tangente e da velocidade, o limite de uma função e a derivada como função.

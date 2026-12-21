@@ -307,3 +307,4 @@ Até a próxima!
 - [MacTutor, Galileu](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/): a trajetória parabólica, nos estudos a partir de 1602.
 - [Galileu, *Duas Novas Ciências*, quarto dia (tradução em inglês)](https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_244to279.html): a composição dos dois movimentos, o máximo em 45°, os alcances iguais e a fala sobre os artilheiros.
 - OpenStax, *University Physics*, vol. 1: [vetores](https://openstax.org/books/university-physics-volume-1/pages/2-1-scalars-and-vectors), [componentes](https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector) e [lançamento de projéteis](https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion), com o efeito do ar sobre o melhor ângulo.
+- H. Moysés Nussenzveig, *Curso de Física Básica*, vol. 1 (Mecânica), Blucher, cap. 3 (Movimento bidimensional): o movimento no plano.

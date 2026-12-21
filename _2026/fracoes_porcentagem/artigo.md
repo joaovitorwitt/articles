@@ -408,3 +408,4 @@ Até a próxima!
 - [OpenStax, *Prealgebra 2e*, seção 4.5](https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators): a soma de frações com denominadores diferentes pelo mmc dos denominadores.
 - [OpenStax, *Prealgebra 2e*, seções 6.1](https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent) e [6.5](https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications): porcentagem como razão de denominador 100, proporção e a igualdade dos produtos cruzados.
 - [Documentação do Python, módulo `fractions`](https://docs.python.org/3/library/fractions.html): a classe `Fraction`, a forma irredutível com denominador positivo e a diferença entre criar a fração de um `float` e de um texto.
+- Gelson Iezzi e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 1 (Conjuntos e funções), Atual, cap. III (Conjuntos numéricos), seção sobre o conjunto dos números racionais.

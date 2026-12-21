@@ -593,3 +593,4 @@ Até a próxima!
 - [MacTutor: Giuseppe Peano](https://mathshistory.st-andrews.ac.uk/Biographies/Peano/): os axiomas de Peano, publicados em 1889.
 - [MacTutor: Leopold Kronecker](https://mathshistory.st-andrews.ac.uk/Biographies/Kronecker/): a frase "Deus criou os inteiros; todo o resto é obra do homem".
 - [Euclides, *Elementos*, edição de D. E. Joyce (Clark University)](http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html): os cinco postulados e as cinco noções comuns do Livro I. O site está com o certificado HTTPS vencido, por isso o link é HTTP.
+- Gelson Iezzi e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 1 (Conjuntos e funções), Atual, cap. III (Conjuntos numéricos): naturais, inteiros, racionais, reais e intervalos.

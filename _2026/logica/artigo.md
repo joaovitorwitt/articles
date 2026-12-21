@@ -437,3 +437,4 @@ Até a próxima!
 - [Stanford Encyclopedia of Philosophy, a tradição da álgebra da lógica](https://plato.stanford.edu/entries/algebra-logic-tradition/): os livros de Boole e De Morgan em 1847 e a proposta de Jevons, em 1863, de um "ou" inclusivo, recusada por Boole.
 - [Stanford Encyclopedia of Philosophy, lógica proposicional](https://plato.stanford.edu/entries/logic-propositional/): a tabela da implicação, a equivalência com $\neg p \lor q$ e as $2^n$ linhas.
 - [Documentação do Python, operações booleanas](https://docs.python.org/pt-br/3/library/stdtypes.html): `and`, `or` e `not`, o curto-circuito e os valores tratados como falsos.
+- Gelson Iezzi e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 1 (Conjuntos e funções), Atual, cap. I (Noções de lógica): proposições, negação, conectivos, condicionais, tautologias e quantificadores.

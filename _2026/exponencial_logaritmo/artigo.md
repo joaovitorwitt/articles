@@ -366,3 +366,5 @@ Até a próxima!
 - [OpenStax, *College Algebra 2e*, seção 6.5](https://openstax.org/books/college-algebra-2e/pages/6-5-logarithmic-properties): as propriedades e a mudança de base.
 - [OpenStax, *Chemistry 2e*, seção 14.2](https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh): o pH como escala logarítmica e o valor da água pura.
 - [Documentação do Python, módulo `math`](https://docs.python.org/pt-br/3/library/math.html): `log`, `log2`, `log10` e a precisão de cada um.
+- Gelson Iezzi, Osvaldo Dolce e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 2 (Logaritmos), Atual, caps. II (Função exponencial), III (Logaritmos) e IV (Função logarítmica): definição, propriedades, mudança de base e gráficos.
+- James Stewart, *Cálculo*, vol. 1, Cengage, cap. 1 (Funções e modelos), seções sobre a função exponencial e as funções inversas e logaritmos.

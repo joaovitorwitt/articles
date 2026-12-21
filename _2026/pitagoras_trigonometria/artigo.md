@@ -357,3 +357,4 @@ Até a próxima!
 - [Euclides, *Elementos*, VI.4](https://mathcs.clarku.edu/~djoyce/java/elements/bookVI/propVI4.html): triângulos de ângulos iguais têm lados proporcionais.
 - [OpenStax, *Algebra and Trigonometry 2e*, seção 7.2](https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry): as razões no triângulo retângulo, os ângulos notáveis e o ângulo de elevação.
 - [Documentação do Python, módulo `math`](https://docs.python.org/pt-br/3/library/math.html): `sin`, `tan`, `radians` e `hypot`.
+- Gelson Iezzi, *Fundamentos de Matemática Elementar*, vol. 3 (Trigonometria), Atual, caps. II (Razões trigonométricas no triângulo retângulo) e V (Relações fundamentais): seno, cosseno, tangente, os ângulos de 30°, 45° e 60° e a relação fundamental.

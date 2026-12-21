@@ -359,3 +359,5 @@ Até a próxima!
 - [OpenStax, *College Algebra 2e*, seção 3.1](https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation): a definição de função, domínio e imagem, a notação $f(x)$ e o teste da reta vertical.
 - [OpenStax, *College Algebra 2e*, seção 4.1](https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions): a função afim, o valor inicial, a inclinação e o papel do sinal dela.
 - [Documentação do Python, programação funcional](https://docs.python.org/pt-br/3/howto/functional.html): a função pura, sem efeitos colaterais e com saída que depende só da entrada.
+- Gelson Iezzi e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 1 (Conjuntos e funções), Atual, caps. V (Introdução às funções) e VI (Função constante, função afim): definição, domínio, imagem, gráfico e função afim.
+- James Stewart, *Cálculo*, vol. 1, Cengage, cap. 1 (Funções e modelos): funções, gráficos e modelos.

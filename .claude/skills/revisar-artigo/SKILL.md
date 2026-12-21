@@ -47,7 +47,7 @@ Incorpore o resultado: cada erro vira apontamento (ou entra num apontamento exis
 4. **Estrutura e fio condutor:** transições, ordem das seções, se cada parte prepara a seguinte, abertura e fechamento.
 5. **Voz do autor:** compare com a seção "Voz do autor" do `guia-de-estilo.md` e com o `modelo-de-voz.md`. Aponte trecho que soa como IA (vícios listados no guia, frase genérica, entusiasmo artificial, parágrafo longo, lista onde caberia prosa) e trecho que não soaria natural na boca do autor.
 6. **Didática:** onde um leitor do público-alvo travaria (ver `CLAUDE.md`: o leitor menos preparado é do ensino médio) e onde um leitor mais avançado perderia o interesse.
-7. **Fontes e links:** o artigo termina com `## Fontes`, depois do "Até a próxima!", com 4 a 10 itens, link e o que cada um sustenta; nenhum fato apoiado só na Wikipedia; outro artigo da trilha já publicado com link `/articles/<slug>` na primeira menção, e o não publicado sem link (ver "Fontes" e "Links entre artigos" no guia).
+7. **Fontes e links:** o artigo termina com `## Fontes`, depois do "Até a próxima!", com 4 a 10 itens, link e o que cada um sustenta, mais até 2 livros-texto sem link (capítulo conferido no sumário, ver "Fontes" no guia); nenhum fato apoiado só na Wikipedia; outro artigo da trilha já publicado com link `/articles/<slug>` na primeira menção, e o não publicado sem link (ver "Fontes" e "Links entre artigos" no guia).
 8. **Tamanho:** de 2.000 a 3.500 palavras de prosa (sem frontmatter, fórmulas em bloco, código, tabelas, Exercícios e Fontes). Fora disso é apontamento `importante`, não `bloqueante`.
 9. **Português:** concordância, digitação, repetição, "no qual" onde cabe "que" e as demais regras do guia.
 10. **Metadados:** título e descrição (a descrição vira a meta description, até ~160 caracteres).
@@ -94,7 +94,7 @@ Salve em `<pasta do artigo>/revisoes/vN.md`, onde N é o próximo número depois
 
 - [ ] Nenhum apontamento bloqueante aberto (<quantos e quais números>)
 - [ ] Título e descrição preenchidos (descrição até ~160 caracteres)
-- [ ] Seção `## Fontes` no fim, com 4 a 10 itens
+- [ ] Seção `## Fontes` no fim, com 4 a 10 itens (mais até 2 livros)
 - [ ] `scripts/checagens.py` e `scripts/verificar.py` sem erros
 - [ ] <itens específicos deste artigo>
 ```

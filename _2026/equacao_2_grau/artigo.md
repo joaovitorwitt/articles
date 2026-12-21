@@ -415,3 +415,4 @@ Até a próxima!
 - [OpenStax, *Intermediate Algebra 2e*, seção 9.3](https://openstax.org/books/intermediate-algebra-2e/pages/9-3-solve-quadratic-equations-using-the-quadratic-formula): o nome *quadratic formula*, a fórmula e os três casos do discriminante.
 - [OpenStax, *Intermediate Algebra 2e*, seção 9.6](https://openstax.org/books/intermediate-algebra-2e/pages/9-6-graph-quadratic-functions-using-properties): a parábola, a concavidade, a simetria e o vértice.
 - [Goldberg, *What Every Computer Scientist Should Know About Floating-Point Arithmetic*](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html): o cancelamento na fórmula quadrática e a reescrita pelo conjugado.
+- Gelson Iezzi e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 1 (Conjuntos e funções), Atual, cap. VII (Funções quadráticas): forma canônica, zeros, vértice e sinal da função quadrática.

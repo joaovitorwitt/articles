@@ -363,3 +363,4 @@ Até a próxima!
 - [MacTutor: Michael Stifel](https://mathshistory.st-andrews.ac.uk/Biographies/Stifel/): a *Arithmetica integra* (1544) e as progressões estendidas para trás.
 - [MacTutor: René Descartes](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/): *La Géométrie* (1637).
 - [MacTutor: Earliest Uses of Symbols of Operation](https://mathshistory.st-andrews.ac.uk/Miller/mathsym/operation/): a história da notação de expoentes, de Chuquet e Descartes até a carta de Newton de 1676.
+- Gelson Iezzi, Osvaldo Dolce e Carlos Murakami, *Fundamentos de Matemática Elementar*, vol. 2 (Logaritmos), Atual, cap. I (Potências e raízes): os capítulos de potências e de raízes, que o artigo percorre.

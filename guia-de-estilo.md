@@ -52,6 +52,9 @@ Todo artigo termina com a seção `## Fontes`, depois do "Até a próxima!". *(O
 - Entram as fontes que sustentam os fatos, datas, números e definições do artigo, de preferência as oficiais (ver `CLAUDE.md`).
 - A Wikipedia não entra como fonte única de um fato: pode ajudar a achar a fonte, mas o fato precisa de outra que o confirme.
 - A lista completa do que foi consultado fica na revisão v1; a seção do artigo traz só o que o leitor precisa para conferir.
+- **Livros-texto** entram na mesma lista, depois das fontes com link, até 2 por artigo (fora do limite de 10). Formato, sem link porque o livro não abre: `- Autor, *Título*, volume, editora, capítulo (nome do capítulo): o que o capítulo trata.` Os livros de referência do autor: Nussenzveig, *Curso de Física Básica* (Blucher); Iezzi e outros, *Fundamentos de Matemática Elementar* (Atual); Stewart, *Cálculo* (Cengage).
+- O capítulo sai do sumário publicado da editora ou de biblioteca, nunca de memória. A descrição diz o que o capítulo trata, não que ele sustenta um fato do texto: o Claude não lê o livro, e fato só vai para o artigo com fonte que ele abriu. Para um livro sustentar um fato, o autor manda a foto da página.
+- Artigo sem livro que cubra o assunto (computação, divisibilidade) fica só com as fontes com link.
 
 ## Links entre artigos
 
