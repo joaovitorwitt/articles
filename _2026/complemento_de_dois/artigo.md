@@ -1,6 +1,6 @@
 ---
 titulo: "O número que dá a volta: como o computador guarda os negativos"
-slug: o-numero-que-da-a-volta-como-o-computador-guarda-os-negativos
+slug: como-o-computador-guarda-os-negativos
 descricao: "Complemento de dois: por que 11111111 vale -1, como inverter os bits troca o sinal e como o mesmo circuito que soma também subtrai."
 serie: computacao
 ordem: 5

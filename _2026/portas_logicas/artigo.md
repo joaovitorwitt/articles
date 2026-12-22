@@ -313,7 +313,7 @@ A pergunta do começo era como uma chave aprende a somar. A resposta é que ela 
 
 Por trás de tudo está a ideia de Shannon, de que o "e" e o "ou" de Boole são a mesma coisa que chaves em série e em paralelo. E, por De Morgan, basta um tipo de porta, a NAND, para fazer todo o resto.
 
-O nosso somador ainda tem uma limitação séria: só conhece números naturais. Como o computador guarda o $-5$, e como o mesmo circuito faz subtração sem nenhuma peça nova, é o assunto do [artigo sobre o complemento de dois](/articles/o-numero-que-da-a-volta-como-o-computador-guarda-os-negativos).
+O nosso somador ainda tem uma limitação séria: só conhece números naturais. Como o computador guarda o $-5$, e como o mesmo circuito faz subtração sem nenhuma peça nova, é o assunto do [artigo sobre o complemento de dois](/articles/como-o-computador-guarda-os-negativos).
 
 Até a próxima!
 

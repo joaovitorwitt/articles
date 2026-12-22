@@ -242,7 +242,7 @@ As linguagens que algum autômato finito reconhece se chamam **linguagens regula
 
 Quem quer reconhecer mais precisa dar mais memória à máquina. No extremo, está a de Turing, a mesma de 1936.
 
-E o caminho contrário também interessa. Quando um problema cabe num autômato finito, você ganha muito: ele lê a entrada uma vez só, sem voltar, gasta um passo por símbolo e usa sempre a mesma memória. Na notação do [artigo de busca binária](/articles/como-achar-um-nome-entre-um-milhao-em-20-passos-busca-binaria), o tempo é $O(n)$ para uma palavra de $n$ símbolos.
+E o caminho contrário também interessa. Quando um problema cabe num autômato finito, você ganha muito: ele lê a entrada uma vez só, sem voltar, gasta um passo por símbolo e usa sempre a mesma memória. Na notação do [artigo de busca binária](/articles/como-achar-um-nome-entre-um-milhao-em-vinte-passos), o tempo é $O(n)$ para uma palavra de $n$ símbolos.
 
 ## Resumo
 

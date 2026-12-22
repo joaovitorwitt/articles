@@ -1,6 +1,6 @@
 ---
 titulo: "Como achar um nome entre um milhão em 20 passos? Busca binária"
-slug: como-achar-um-nome-entre-um-milhao-em-20-passos-busca-binaria
+slug: como-achar-um-nome-entre-um-milhao-em-vinte-passos
 descricao: "Busca linear e busca binária, contando passos com o log na base 2, a notação O como ideia de crescimento e um erro que ficou escondido por anos."
 serie: computacao
 ordem: 6
@@ -213,7 +213,7 @@ Voltemos à pergunta sobre o meio. A conta que todo mundo escreveria é
 meio = (baixo + alto) / 2
 ```
 
-Matematicamente, está certa. O problema é que em muitas linguagens um inteiro tem **largura fixa**. No [artigo sobre números negativos](/articles/o-numero-que-da-a-volta-como-o-computador-guarda-os-negativos), vimos que um inteiro de $32$ bits com sinal vai até $2^{31} - 1 = 2\,147\,483\,647$, e que passar disso é um **estouro**: a conta dá a volta.
+Matematicamente, está certa. O problema é que em muitas linguagens um inteiro tem **largura fixa**. No [artigo sobre números negativos](/articles/como-o-computador-guarda-os-negativos), vimos que um inteiro de $32$ bits com sinal vai até $2^{31} - 1 = 2\,147\,483\,647$, e que passar disso é um **estouro**: a conta dá a volta.
 
 Suponha que `baixo` seja $1\,200\,000\,000$ e `alto` seja $1\,500\,000\,000$. Os dois cabem. A soma, $2\,700\,000\,000$, não cabe. Numa linguagem que dá a volta, como o Java, o resultado vira
 
