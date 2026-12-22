@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 5
 tags: [matemática]
 requisitos: [os-axiomas-por-tras-da-aritmetica, qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao, subiu-10-e-caiu-10-voltou-ao-mesmo-preco-fracoes-razao-e-porcentagem]
-data: "2026-12-17"
+data: "2026-10-12"
 status: pronto
 ---
 

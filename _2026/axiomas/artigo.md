@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 1
 tags: [matemática]
 requisitos: []
-data: "2026-10-05"
+data: "2026-07-27"
 status: pronto
 ---
 

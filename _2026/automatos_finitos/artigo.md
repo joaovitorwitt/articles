@@ -6,7 +6,7 @@ serie: computacao
 ordem: 7
 tags: [ciência da computação]
 requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, quais-cartas-voce-precisa-virar-logica-e-tabelas-verdade, o-que-o-taximetro-calcula-funcoes-e-graficos]
-data: "2026-12-19"
+data: "2026-11-30"
 status: pronto
 ---
 
@@ -242,7 +242,7 @@ As linguagens que algum autômato finito reconhece se chamam **linguagens regula
 
 Quem quer reconhecer mais precisa dar mais memória à máquina. No extremo, está a de Turing, a mesma de 1936.
 
-E o caminho contrário também interessa. Quando um problema cabe num autômato finito, você ganha muito: ele lê a entrada uma vez só, sem voltar, gasta um passo por símbolo e usa sempre a mesma memória. Na notação do [artigo de busca binária](/articles/como-achar-um-nome-entre-um-milhao-em-20-passos-busca-binaria), o tempo é $O(n)$ para uma palavra de $n$ símbolos.
+E o caminho contrário também interessa. Quando um problema cabe num autômato finito, você ganha muito: ele lê a entrada uma vez só, sem voltar, gasta um passo por símbolo e usa sempre a mesma memória. Na notação do [artigo de busca binária](/articles/como-achar-um-nome-entre-um-milhao-em-vinte-passos), o tempo é $O(n)$ para uma palavra de $n$ símbolos.
 
 ## Resumo
 

@@ -1,12 +1,12 @@
 ---
 titulo: "O número que dá a volta: como o computador guarda os negativos"
-slug: o-numero-que-da-a-volta-como-o-computador-guarda-os-negativos
+slug: como-o-computador-guarda-os-negativos
 descricao: "Complemento de dois: por que 11111111 vale -1, como inverter os bits troca o sinal e como o mesmo circuito que soma também subtrai."
 serie: computacao
 ordem: 5
 tags: [ciência da computação]
 requisitos: [existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, como-uma-chave-aprende-a-somar-portas-logicas-e-o-circuito-que-soma]
-data: "2026-12-19"
+data: "2026-10-19"
 status: pronto
 ---
 

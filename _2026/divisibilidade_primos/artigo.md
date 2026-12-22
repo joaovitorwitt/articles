@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 2
 tags: [matemática]
 requisitos: [os-axiomas-por-tras-da-aritmetica]
-data: "2026-10-12"
+data: "2026-08-03"
 status: pronto
 ---
 

@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 3
 tags: [matemática]
 requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos]
-data: "2026-10-19"
+data: "2026-08-10"
 status: pronto
 ---
 

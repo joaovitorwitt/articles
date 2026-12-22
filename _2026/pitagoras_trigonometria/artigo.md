@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 9
 tags: [matemática]
 requisitos: [por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, subiu-10-e-caiu-10-voltou-ao-mesmo-preco-fracoes-razao-e-porcentagem, por-que-chutar-errado-da-a-resposta-certa-equacoes-e-inequacoes-do-1-grau, o-que-o-taximetro-calcula-funcoes-e-graficos, quando-a-bola-volta-ao-chao-equacao-do-2-grau]
-data: "2026-12-19"
+data: "2026-12-07"
 status: pronto
 ---
 

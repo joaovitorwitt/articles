@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 8
 tags: [matemática]
 requisitos: [por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, subiu-10-e-caiu-10-voltou-ao-mesmo-preco-fracoes-razao-e-porcentagem, o-que-o-taximetro-calcula-funcoes-e-graficos]
-data: "2026-12-19"
+data: "2026-11-16"
 status: pronto
 ---
 

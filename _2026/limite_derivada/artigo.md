@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 10
 tags: [matemática]
 requisitos: [qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao, o-que-o-taximetro-calcula-funcoes-e-graficos, quando-a-bola-volta-ao-chao-equacao-do-2-grau]
-data: "2026-12-19"
+data: "2026-12-21"
 status: pronto
 ---
 

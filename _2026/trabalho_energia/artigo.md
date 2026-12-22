@@ -6,7 +6,7 @@ serie: fisica-basica
 ordem: 4
 tags: [física]
 requisitos: [quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si, qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao, por-que-o-martelo-e-a-pena-caem-juntos-as-leis-de-newton, subiu-10-e-caiu-10-voltou-ao-mesmo-preco-fracoes-razao-e-porcentagem]
-data: "2026-12-19"
+data: "2026-11-09"
 status: pronto
 ---
 

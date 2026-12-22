@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 6
 tags: [matemática]
 requisitos: [os-axiomas-por-tras-da-aritmetica, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao, por-que-chutar-errado-da-a-resposta-certa-equacoes-e-inequacoes-do-1-grau]
-data: "2026-12-19"
+data: "2026-10-26"
 status: pronto
 ---
 
