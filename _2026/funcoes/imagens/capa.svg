@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="'Cambria Math', Cambria, serif">
   <rect width="1920" height="1080" fill="#000"/>
-  <line x1="520" y1="820" x2="1400" y2="820" stroke="#fff" stroke-width="4" />
-  <line x1="620" y1="920" x2="620" y2="200" stroke="#fff" stroke-width="4" />
-  <line x1="620" y1="660" x2="1300" y2="260" stroke="#fff" stroke-width="4" />
-  <circle cx="620" cy="660" r="11" fill="#fff"/>
-  <text x="1330" y="270" font-size="76" fill="#fff" text-anchor="start" ><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>)</text>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round">
+    <line x1="400" y1="800" x2="1500" y2="800"/>
+    <line x1="600" y1="940" x2="600" y2="140"/>
+    <line x1="600" y1="620" x2="1320" y2="260"/>
+  </g>
+  <circle cx="600" cy="620" r="12" fill="#fff"/>
+  <g fill="#fff" font-size="88" font-style="italic">
+    <text x="1530" y="830">x</text>
+    <text x="640" y="190">y</text>
+  </g>
+  <text x="1350" y="285" font-size="104" fill="#fff"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>)</text>
 </svg>
