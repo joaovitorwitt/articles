@@ -66,7 +66,7 @@ Todo artigo termina com a seção `## Fontes`, depois do "Até a próxima!". *(O
 
 ## Capa
 
-Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos finos (cerca de 4 px numa largura de 1920), fonte serifada (Cambria Math nas fórmulas), muito espaço vazio e nenhum título escrito. O PNG tem 1920x1080 e é gerado a partir de um SVG; os dois ficam em `imagens/capa.svg` e `imagens/capa.png`. Uma única ideia do artigo, desenhada de forma mínima (no de axiomas: os conjuntos aninhados e $2 + 3 = 3 + 2$). *(Origem: axiomas, capa)*
+Padrão visual dos artigos do site: fundo preto puro (`#000`), traços brancos finos (cerca de 4 px numa largura de 1920), fonte serifada (Cambria Math nas fórmulas), muito espaço vazio e nenhum título escrito. O PNG tem 1920x1080 e é gerado a partir de um SVG; os dois ficam em `imagens/capa.svg` e `imagens/capa.png`. Uma única ideia do artigo, desenhada de forma mínima (no de axiomas: os conjuntos aninhados e $2 + 3 = 3 + 2$). O card da lista do site corta a capa nas laterais e mostra só a faixa central, de cerca de 4:3 (da coluna 252 à 1668 de 1920). Tudo o que importa fica entre as colunas 300 e 1620, e texto e rótulos têm fonte grande (a legenda de uma função, por exemplo, a 100 px). Gráfico leva os eixos $x$ e $y$ rotulados. *(Origem: axiomas e funções, capas)*
 
 ## Figuras
 
