@@ -6,7 +6,7 @@ serie: matematica-basica
 ordem: 4
 tags: [matemática]
 requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes]
-data: "2026-12-17"
+data: "2026-10-05"
 status: pronto
 ---
 

@@ -6,7 +6,7 @@ serie: computacao
 ordem: 4
 tags: [ciência da computação]
 requisitos: [existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, quais-cartas-voce-precisa-virar-logica-e-tabelas-verdade]
-data: "2026-12-17"
+data: "2026-09-28"
 status: pronto
 ---
 

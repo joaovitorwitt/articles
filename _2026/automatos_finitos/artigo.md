@@ -6,7 +6,7 @@ serie: computacao
 ordem: 7
 tags: [ciência da computação]
 requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, quais-cartas-voce-precisa-virar-logica-e-tabelas-verdade, o-que-o-taximetro-calcula-funcoes-e-graficos]
-data: "2026-12-19"
+data: "2026-11-30"
 status: pronto
 ---
 

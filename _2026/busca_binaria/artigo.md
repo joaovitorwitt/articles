@@ -6,7 +6,7 @@ serie: computacao
 ordem: 6
 tags: [ciência da computação]
 requisitos: [existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, o-que-o-taximetro-calcula-funcoes-e-graficos, em-quanto-tempo-uma-divida-dobra-exponencial-e-logaritmo]
-data: "2026-12-19"
+data: "2026-11-23"
 status: pronto
 ---
 

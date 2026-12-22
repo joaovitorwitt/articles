@@ -6,7 +6,7 @@ serie: fisica-basica
 ordem: 3
 tags: [física]
 requisitos: [os-axiomas-por-tras-da-aritmetica, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes, existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, quantos-graos-de-areia-cabem-no-universo-notacao-cientifica-e-o-si, qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao]
-data: "2026-12-17"
+data: "2026-09-14"
 status: pronto
 ---
 

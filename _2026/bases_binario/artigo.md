@@ -6,7 +6,7 @@ serie: computacao
 ordem: 1
 tags: [ciência da computação]
 requisitos: [os-axiomas-por-tras-da-aritmetica, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, por-que-um-numero-elevado-a-zero-da-1-potencias-e-raizes]
-data: "2026-10-26"
+data: "2026-08-17"
 status: pronto
 ---
 

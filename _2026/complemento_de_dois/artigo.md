@@ -6,7 +6,7 @@ serie: computacao
 ordem: 5
 tags: [ciência da computação]
 requisitos: [existem-10-tipos-de-pessoas-bases-numericas-e-o-sistema-binario, os-atomos-da-aritmetica-divisibilidade-e-numeros-primos, como-uma-chave-aprende-a-somar-portas-logicas-e-o-circuito-que-soma]
-data: "2026-12-19"
+data: "2026-10-19"
 status: pronto
 ---
 

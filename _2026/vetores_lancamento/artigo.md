@@ -6,7 +6,7 @@ serie: fisica-basica
 ordem: 5
 tags: [física]
 requisitos: [qual-cai-primeiro-o-martelo-ou-a-pena-cinematica-em-uma-dimensao, por-que-o-martelo-e-a-pena-caem-juntos-as-leis-de-newton, quando-a-bola-volta-ao-chao-equacao-do-2-grau, como-medir-uma-piramide-sem-subir-nela-pitagoras-e-trigonometria]
-data: "2026-12-19"
+data: "2026-12-14"
 status: pronto
 ---
 
