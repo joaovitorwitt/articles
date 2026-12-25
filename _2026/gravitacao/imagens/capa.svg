@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="'Cambria Math', Cambria, Georgia, serif" role="img" aria-labelledby="t"><title id="t">A Lua em órbita: velocidade tangente e aceleração para o centro</title>
+<rect width="1920" height="1080" fill="#000"/>
+<circle cx="700" cy="560" r="100" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="700" cy="560" r="380" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="14 14" opacity="0.6"/>
+<circle cx="944.3" cy="268.9" r="38" fill="#000" stroke="#fff" stroke-width="4"/>
+<line x1="906.0" y1="236.8" x2="768.1" y2="121.1" stroke="#fff" stroke-width="5"/><polygon points="752.7,108.2 781.4,117.0 766.4,134.9" fill="#fff"/>
+<line x1="912.1" y1="307.2" x2="822.1" y2="414.5" stroke="#fff" stroke-width="5"/><polygon points="809.3,429.8 818.1,401.1 836.0,416.1" fill="#fff"/>
+<text x="782.7" y="118.2" font-size="100" fill="#fff" font-style="italic">v</text>
+<text x="699.3" y="419.8" font-size="100" fill="#fff" font-style="italic">a</text>
+<text x="1060" y="610" font-size="120" fill="#fff" font-style="italic">F = G</text>
+<text x="1500" y="555" font-size="90" fill="#fff" font-style="italic" text-anchor="middle">mM</text>
+<line x1="1425" y1="585" x2="1575" y2="585" stroke="#fff" stroke-width="4"/>
+<text x="1500" y="680" font-size="90" fill="#fff" font-style="italic" text-anchor="middle">r²</text>
+</svg>

@@ -15,6 +15,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 5 | Com que ângulo chutar para a bola ir mais longe? Vetores e lançamento oblíquo ([#63](https://github.com/joaovitorwitt/articles/issues/63)) | `_2026/vetores_lancamento` |
 | 6 | Dois carros de frente ou um carro no muro: qual batida é pior? Quantidade de movimento e colisões ([#88](https://github.com/joaovitorwitt/articles/issues/88)) | `_2026/quantidade_movimento` |
 | 7 | Por que a lâmpada acende na hora se os elétrons quase não andam? Carga, corrente, tensão e a lei de Ohm ([#91](https://github.com/joaovitorwitt/articles/issues/91)) | `_2026/eletricidade` |
+| 8 | A Lua está caindo? Movimento circular e gravitação universal ([#95](https://github.com/joaovitorwitt/articles/issues/95)) | `_2026/gravitacao` |
 
 ## O que cada artigo apresentou
 
@@ -90,3 +91,15 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** carga elétrica, coulomb, carga elementar, conservação da carga, corrente elétrica, ampere, corrente convencional, velocidade de deriva, tensão elétrica, volt, resistência, ohm, lei de Ohm, ôhmico, efeito Joule, fusível, quilowatt-hora, em série, em paralelo, nó, resistência equivalente.
 - **Python:** deriva dos elétrons num fio e a função `paralelo`.
 - **Fora do escopo, deixado para depois:** campo elétrico e magnético, indução, corrente alternada, capacitores e indutores, a definição do ampere pela carga elementar e a balança de Kibble (artigo do quilograma).
+
+### 8. A Lua está caindo? Movimento circular e gravitação universal (`_2026/gravitacao`)
+
+- **Conceitos:** movimento circular uniforme; período, frequência (e hertz) e velocidade angular $\omega = \frac{2\pi}{T}$ em rad/s; $v = \omega r$; aceleração centrípeta $a_c = \frac{v^2}{r} = \omega^2 r$, deduzida com vetores (triângulo isósceles das velocidades); força centrípeta como nome da resultante (atrito, tração, gravidade), não uma força nova; a Lua como corpo em movimento circular; a lei da gravitação universal $F = G\frac{m_1 m_2}{r^2}$, com forças de ação e reação; a constante $G$ e a medida de Cavendish; $g = \frac{GM}{R^2}$ e a massa da Terra; satélite em órbita circular, $v = \sqrt{\frac{GM}{r}}$ e $T = 2\pi\sqrt{\frac{r^3}{GM}}$; satélite como corpo em queda livre (o canhão de Newton) e a ausência de peso na estação; as três leis de Kepler, só enunciadas.
+- **Resultados deduzidos:** $a_c = \frac{v^2}{r}$ (e a direção para o centro); o teste da Lua ($\frac{g}{a_{\text{Lua}}} \approx 60^2$, logo força com o inverso do quadrado); $g = \frac{GM}{R^2}$ independe da massa do corpo; $M = \frac{gR^2}{G}$; velocidade e período da órbita circular; a terceira lei de Kepler para o círculo, $T^2 = \frac{4\pi^2}{GM} r^3$; o inverso do quadrado a partir da terceira lei de Kepler.
+- **Aceito sem prova:** a proporcionalidade com as duas massas (argumento de simetria); que a lei vale para corpos esféricos com $r$ entre os centros; as duas primeiras leis de Kepler (só enunciadas).
+- **História:** a maçã de Newton (relatos de Conduitt e Stukeley, 1665/1666; sem maçã na cabeça); a ideia de 1666 e os *Principia* (1687); o corpo lançado do alto da montanha, do *System of the World*; Cavendish (1798); Kepler (1609 e 1619).
+- **Notação:** $T$ (período) e $f$ (frequência), com aviso de que repetem letras da tração, do atrito e do tempo de voo; $\omega$; $a_c$; $F$ e $G$; $M$ e $R$ para massa e raio de um astro; $GM_T$.
+- **Termos:** movimento circular uniforme, período, frequência, hertz, velocidade angular, aceleração centrípeta, força centrípeta, lei da gravitação universal, constante gravitacional, órbita, satélite, geoestacionário (exercício), leis de Kepler.
+- **Valores que o artigo fixou:** $G = 6{,}674\,30 \times 10^{-11}\ \text{N} \cdot \text{m}^2/\text{kg}^2$ (CODATA 2022); $GM_T = 3{,}986 \times 10^{14}\ \text{m}^3/\text{s}^2$; raio médio da Terra $6371\ \text{km}$; Lua a $384\,400\ \text{km}$ com período de $27{,}3217$ dias; Estação Espacial a $400\ \text{km}$ (faixa de $370$ a $460\ \text{km}$ da NASA), $7{,}67\ \text{km/s}$ e $92{,}4$ minutos.
+- **Python:** a função `orbita(r)`, com a Estação Espacial e a Lua.
+- **Fora do escopo, deixado para depois:** órbitas elípticas, energia orbital e velocidade de escape, a energia potencial gravitacional a grandes distâncias, relatividade geral, três corpos.
