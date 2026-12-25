@@ -23,6 +23,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 13 | O mito do desenvolvedor 10x: de onde vem o número ([#77](https://github.com/joaovitorwitt/articles/issues/77)), avulso | `_2026/mito_10x` |
 | 14 | Código que se explica sozinho: nomes, comentários, commits e documentação ([#78](https://github.com/joaovitorwitt/articles/issues/78)), avulso | `_2026/codigo_legivel` |
 | 15 | O verdadeiro motivo para aprender padrões de projeto ([#79](https://github.com/joaovitorwitt/articles/issues/79)), avulso | `_2026/padroes_projeto` |
+| 16 | A IA já congelou duas vezes: o que a história ensina sobre o hype de hoje ([#80](https://github.com/joaovitorwitt/articles/issues/80)), avulso | `_2026/ia_inverno` |
 
 ## O que cada artigo apresentou
 
@@ -174,4 +175,14 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** padrão de projeto, GoF, padrão de criação, estrutural, de comportamento, Strategy, Observer, assinante, trade-off.
 - **Python:** classes simples, funções como valores, lista de funções, `sorted` com `key`, `str.lower`, exceção que interrompe o laço.
 - **Fora do escopo, deixado para depois:** os outros 21 padrões; Singleton e Factory em detalhe; padrões de arquitetura (MVC e semelhantes).
+
+### 16. A IA já congelou duas vezes: o que a história ensina sobre o hype de hoje (`_2026/ia_inverno`)
+
+- **Conceitos:** hype; IA simbólica (conhecimento como símbolos e regras escritas por pessoas; o robô Shakey); primeiro inverno (ALPAC 1966, Lighthill 1972, explosão combinatória, emenda de 1969); segundo inverno (sistemas especialistas, o XCON na DEC, o painel de 1984, queda de verbas e de empresas no fim dos anos 1980); aprendizado de máquina como aprender com exemplos; parâmetros; dados (ImageNet), GPUs (AlexNet, 2012) e transformer (2017); modelo de linguagem como previsão do que vem a seguir (GPT-3, ChatGPT em 30 nov. 2022); alucinação ("plausível, mas incorreta"); gerar e testar (Codex); casos de uso e de falha (Mata v. Avianca, estudo da METR); tutor contra muleta (Bastani et al. 2025, Kestin et al. 2025); protocolo de estudo com IA (tentar antes, pedir dica, autoteste, verificar, refazer sem a IA).
+- **Resultados justificados:** com 10 jogadas por passo há $10^d$ planos, e um computador 1000 vezes mais rápido olha só 3 passos a mais; o erro da AlexNet caiu 10,9 pontos percentuais (cerca de 41,6%) em relação ao segundo colocado; no estudo da METR, a tarefa de 100 minutos previa 76, parecia 80 e levou 119; um modelo que só olha a última palavra responde "Paris" para qualquer capital depois de "é"; uma mediana que devolve o elemento do meio erra com quantidade par.
+- **História:** proposta de Dartmouth (31 ago. 1955; verão de 1956); ALPAC (comitê de abril de 1964, relatório de 1966, 20 milhões de dólares em dez anos); Lighthill (julho de 1972); XCON na DEC (1980; 17.500 regras e mais de 40 milhões de dólares por ano em 1989, segundo a DEC); painel de 1984 na AAAI; DARPA de 47 para 31 milhões entre 1987 e 1989; AlexNet (2012), transformer (2017), GPT-3 (2020), ChatGPT (2022), Codex (2021); Mata v. Avianca (22 jun. 2023).
+- **Notação:** nada novo de matemática; $10^d$; porcentagens e pontos percentuais.
+- **Termos:** inverno da IA, hype, IA simbólica, explosão combinatória, sistema especialista, aprendizado de máquina, parâmetro, GPU, transformer, modelo de linguagem, token, alucinação, erro top-5, tutor, muleta.
+- **Python:** laço `for` com `print`, lista de pares com `lambda`, `Counter` e `defaultdict`, `most_common`, `sorted` com conjunto, `statistics.median`.
+- **Fora do escopo, deixado para depois:** como se treina uma rede neural (retropropagação), como funciona a atenção do transformer, RLHF, segurança e riscos da IA, impacto no emprego, IA fora da linguagem.
 
