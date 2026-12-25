@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<rect width="400" height="400" fill="#000"/>
+<text x="72.5" y="31" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">1</text>
+<text x="29" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">1</text>
+<text x="127.5" y="31" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">2</text>
+<text x="29" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">2</text>
+<text x="182.5" y="31" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">3</text>
+<text x="29" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">3</text>
+<text x="237.5" y="31" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">4</text>
+<text x="29" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">4</text>
+<text x="292.5" y="31" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">5</text>
+<text x="29" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">5</text>
+<text x="347.5" y="31" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<text x="29" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<rect x="45" y="45" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="72.5" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">2</text>
+<rect x="100" y="45" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="127.5" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">3</text>
+<rect x="155" y="45" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="182.5" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">4</text>
+<rect x="210" y="45" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="237.5" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">5</text>
+<rect x="265" y="45" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="292.5" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<rect x="320" y="45" width="55" height="55" fill="#fff" stroke="#fff" stroke-width="1.5"/>
+<text x="347.5" y="78.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#000" text-anchor="middle">7</text>
+<rect x="45" y="100" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="72.5" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">3</text>
+<rect x="100" y="100" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="127.5" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">4</text>
+<rect x="155" y="100" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="182.5" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">5</text>
+<rect x="210" y="100" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="237.5" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<rect x="265" y="100" width="55" height="55" fill="#fff" stroke="#fff" stroke-width="1.5"/>
+<text x="292.5" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#000" text-anchor="middle">7</text>
+<rect x="320" y="100" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="347.5" y="133.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">8</text>
+<rect x="45" y="155" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="72.5" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">4</text>
+<rect x="100" y="155" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="127.5" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">5</text>
+<rect x="155" y="155" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="182.5" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<rect x="210" y="155" width="55" height="55" fill="#fff" stroke="#fff" stroke-width="1.5"/>
+<text x="237.5" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#000" text-anchor="middle">7</text>
+<rect x="265" y="155" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="292.5" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">8</text>
+<rect x="320" y="155" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="347.5" y="188.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">9</text>
+<rect x="45" y="210" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="72.5" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">5</text>
+<rect x="100" y="210" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="127.5" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<rect x="155" y="210" width="55" height="55" fill="#fff" stroke="#fff" stroke-width="1.5"/>
+<text x="182.5" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#000" text-anchor="middle">7</text>
+<rect x="210" y="210" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="237.5" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">8</text>
+<rect x="265" y="210" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="292.5" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">9</text>
+<rect x="320" y="210" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="347.5" y="243.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">10</text>
+<rect x="45" y="265" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="72.5" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">6</text>
+<rect x="100" y="265" width="55" height="55" fill="#fff" stroke="#fff" stroke-width="1.5"/>
+<text x="127.5" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#000" text-anchor="middle">7</text>
+<rect x="155" y="265" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="182.5" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">8</text>
+<rect x="210" y="265" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="237.5" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">9</text>
+<rect x="265" y="265" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="292.5" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">10</text>
+<rect x="320" y="265" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="347.5" y="298.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">11</text>
+<rect x="45" y="320" width="55" height="55" fill="#fff" stroke="#fff" stroke-width="1.5"/>
+<text x="72.5" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#000" text-anchor="middle">7</text>
+<rect x="100" y="320" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="127.5" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">8</text>
+<rect x="155" y="320" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="182.5" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">9</text>
+<rect x="210" y="320" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="237.5" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">10</text>
+<rect x="265" y="320" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="292.5" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">11</text>
+<rect x="320" y="320" width="55" height="55" fill="#000" stroke="#fff" stroke-width="1.5"/>
+<text x="347.5" y="353.5" font-size="18" font-family="Cambria Math, Cambria, serif" fill="#fff" text-anchor="middle">12</text>
+</svg>

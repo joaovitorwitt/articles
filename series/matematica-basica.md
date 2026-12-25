@@ -22,6 +22,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 12 | Como derivar sem calcular o limite toda vez? Regras de derivação ([#89](https://github.com/joaovitorwitt/articles/issues/89)) | `_2026/regras_derivacao` |
 | 13 | Quantas senhas existem? Análise combinatória e a arte de contar sem listar ([#92](https://github.com/joaovitorwitt/articles/issues/92)) | `_2026/combinatoria` |
 | 14 | Por que uma volta tem 360 graus? Radianos e o círculo trigonométrico ([#94](https://github.com/joaovitorwitt/articles/issues/94)) | `_2026/radianos` |
+| 15 | Por que 23 pessoas bastam para repetir um aniversário? Probabilidade ([#96](https://github.com/joaovitorwitt/articles/issues/96)) | `_2026/probabilidade` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -174,3 +175,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** radiano, arco, ângulo central, círculo trigonométrico, quadrante, periódica, período, amplitude, setor.
 - **Python:** `math.radians`, `math.degrees`, `math.pi`, `math.sin(math.pi)` (resíduo de ponto flutuante), `math.isclose` com `abs_tol`.
 - **Fora do escopo, deixado para depois:** identidades de soma e do arco duplo, lei dos senos e dos cossenos, funções inversas, números complexos, a derivada do seno; movimento circular (próximo artigo).
+
+### 15. Por que 23 pessoas bastam para repetir um aniversário? Probabilidade (`_2026/probabilidade`)
+
+- **Conceitos:** experimento, resultado, espaço amostral e evento como conjuntos (união, interseção, complemento, eventos mutuamente exclusivos); probabilidade clássica $\frac{n(E)}{n(S)}$ com resultados igualmente prováveis, e a hipótese como fonte de erro (soma de dois dados); probabilidade condicional como espaço amostral reduzido; regra do produto; eventos independentes, e exclusivo não é independente; o paradoxo do aniversário (complemento e arranjo); o problema dos três portões (Monty Hall), com simulação; frequência relativa e lei dos grandes números (só a ideia); falácia do apostador; falso positivo em exame, com números inventados; o problema dos pontos numa versão simples.
+- **Resultados provados:** $0 \leq P(E) \leq 1$, $P(S) = 1$ e $P(\varnothing) = 0$; $P(\overline{E}) = 1 - P(E)$; $P(E \cup F) = P(E) + P(F) - P(E \cap F)$, por contagem; a regra do produto, a partir da definição de condicional; $P(\text{alguma repetição}) = 1 - \frac{A(365, n)}{365^n}$, com $n = 23$ dando cerca de $50{,}7\%$; trocar de porta nos três portões ganha com chance $\frac{2}{3}$.
+- **Aceito sem prova:** a lei dos grandes números.
+- **História:** Cardano (1501-1576) e o *Liber de Ludo Aleae* (concluído em 1563 ou antes, publicado em 1663); as cinco cartas de Pascal e Fermat no verão de 1654, o problema dos dados e o problema dos pontos.
+- **Notação:** espaço amostral $S$; $n(E)$; $P(E)$; complemento $\overline{E}$; $P(A \mid B)$ (a barra lê-se "dado que"); $E \cap F$ e $E \cup F$.
+- **Termos:** probabilidade, experimento, espaço amostral, evento, complemento, mutuamente exclusivos, probabilidade condicional, regra do produto, independentes, frequência relativa, lei dos grandes números, falácia do apostador, falso positivo.
+- **Python:** `itertools.product` para o espaço amostral de dois dados; `math.perm` no aniversário; `random.seed`, `random.random`, `random.randrange` nas simulações; gerador Mersenne Twister, determinístico, e `secrets` para segurança.
+- **Fora do escopo, deixado para depois:** variáveis aleatórias, esperança e variância, distribuições binomial e normal, teorema de Bayes em geral, prova da lei dos grandes números; estatística (próximo passo da trilha).
