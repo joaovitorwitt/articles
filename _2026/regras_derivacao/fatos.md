@@ -1,0 +1,11 @@
+# Fatos e fontes
+
+| fato | link | trecho da fonte |
+|---|---|---|
+| Em 21/11/1675 Leibniz escreveu pela primeira vez o símbolo da integral; no mesmo manuscrito aparece a regra do produto | https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/ | "On 21 November 1675 he wrote a manuscript using the ∫ f(x)dx notation for the first time. In the same manuscript the product rule for differentiation is given." |
+| No outono de 1676 Leibniz descobriu d(x^n) = n x^(n-1) dx para n inteiro e fracionário | https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/ | "By autumn 1676 Leibniz discovered the familiar d(x^n) = nx^(n-1)dx for both integral and fractional n." |
+| Em 1684 Leibniz publicou as regras para potências, produtos e quocientes, sem provas; Jacob Bernoulli chamou o texto de enigma | https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/ | "The paper contained the familiar d notation, the rules for computing the derivatives of powers, products and quotients. However it contained no proofs and Jacob Bernoulli called it an enigma rather than an explanation." |
+| Calcular derivadas pela definição pode ser longo e difícil; a derivada do produto não é o produto das derivadas; a do quociente não é o quociente das derivadas | https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules | "Finding derivatives of functions by using the definition of the derivative can be a lengthy and, for certain functions, a rather challenging process." ; "the derivative of the quotient is not the quotient of the derivatives" |
+| Regra da potência: f(x)=x^10 dá f'(x)=10x^9 | https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules | "Find the derivative of the function f(x)=x^10 by applying the power rule ... f'(x) = 10 x^(10−1) = 10 x^9." |
+| Regra da cadeia: se y é função de u e u é função de x, dy/dx = dy/du · du/dx; derivada de (g(x))^n usa cadeia com potência | https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule | "If y is a function of u, and u is a function of x, then dy/dx = dy/du · du/dx." |
+| Capítulo 3 do Stewart vol. 1 chama-se "Regras de derivação" | https://issuu.com/cengagebrasil/docs/c__lculo_volume_1 | descrição do volume 1: funções e modelos, limites e derivadas, regras de derivação, aplicações da derivação |

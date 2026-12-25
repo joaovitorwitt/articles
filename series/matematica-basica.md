@@ -19,6 +19,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 9 | Como medir uma pirâmide sem subir nela? Pitágoras e trigonometria ([#61](https://github.com/joaovitorwitt/articles/issues/61)) | `_2026/pitagoras_trigonometria` |
 | 10 | O que o velocímetro mede num instante? Limite e derivada ([#65](https://github.com/joaovitorwitt/articles/issues/65)) | `_2026/limite_derivada` |
 | 11 | Como somar de 1 a 100 sem somar cem vezes? Progressões aritméticas e geométricas ([#86](https://github.com/joaovitorwitt/articles/issues/86)) | `_2026/progressoes` |
+| 12 | Como derivar sem calcular o limite toda vez? Regras de derivação ([#89](https://github.com/joaovitorwitt/articles/issues/89)) | `_2026/regras_derivacao` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -139,3 +140,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** sequência, termo, índice, termo geral, progressão aritmética, progressão geométrica, razão, soma dos termos, soma infinita.
 - **Python:** `sum(range(...))`, a fórmula `n * (n + 1) // 2`, `sum(2**k for k in range(8))`, e a soma de $0{,}5^k$ que arredonda para `2.0`.
 - **Fora do escopo, deixado para depois:** sequências recorrentes em geral (Fibonacci), séries de potências, convergência formal ($\varepsilon$-$N$), a derivada de $x^n$ pela soma da PG (regras de derivação), $2^n$ como número de subconjuntos (combinatória).
+
+### 12. Como derivar sem calcular o limite toda vez? Regras de derivação (`_2026/regras_derivacao`)
+
+- **Conceitos:** regras de derivação como atalho da definição; linearidade (soma e múltiplo); regra da potência para $n$ natural; derivar polinômios termo a termo; reta tangente de um polinômio; regra do produto (com a figura do retângulo); regra do quociente, via $\frac{1}{g}$; regra da potência com expoente inteiro negativo; composição e regra da cadeia (taxas que se multiplicam); pontos onde a derivada zera, com análise de sinal; otimização (a caixa de volume máximo).
+- **Resultados provados:** $(f + g)' = f' + g'$; $(c \cdot f)' = c \cdot f'$; $(x^n)' = n x^{n-1}$ pela soma da PG de razão $\frac{a}{x}$; $(f \cdot g)' = f' g + f g'$; $\left(\frac{1}{g}\right)' = -\frac{g'}{g^2}$ e a regra do quociente; $(x^{-n})' = -n x^{-n-1}$; regra da cadeia no caso intuitivo ($\Delta u \neq 0$); $V(x) = x(30 - 2x)^2$ tem máximo $2000\ \text{cm}^3$ em $x = 5$.
+- **Aceito sem prova:** limite da soma, do produto e do quociente como soma, produto e quociente dos limites; o caso $\Delta u = 0$ da cadeia.
+- **História:** Leibniz (regra do produto em 21/11/1675, regra da potência no outono de 1676, artigo de 1684 sem demonstrações, opinião de Jacob Bernoulli); Fermat (máximos e mínimos).
+- **Notação:** $(f \cdot g)'$, $f'$, $g'$; $f(g(x))$ para composição; $p'(x)$; $V(x)$; $x \neq 0$.
+- **Termos:** linear (derivada linear), composição, regra da cadeia, diferença central.
+- **Python:** diferença à frente e diferença central, comparadas na derivada do volume da caixa; erro de ponto flutuante com `h` muito pequeno.
+- **Fora do escopo, deixado para depois:** derivadas de seno, cosseno, exponencial e logaritmo (precisam do número $e$ e dos radianos), derivação implícita, integral.
