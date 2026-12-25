@@ -20,6 +20,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 10 | O que o velocímetro mede num instante? Limite e derivada ([#65](https://github.com/joaovitorwitt/articles/issues/65)) | `_2026/limite_derivada` |
 | 11 | Como somar de 1 a 100 sem somar cem vezes? Progressões aritméticas e geométricas ([#86](https://github.com/joaovitorwitt/articles/issues/86)) | `_2026/progressoes` |
 | 12 | Como derivar sem calcular o limite toda vez? Regras de derivação ([#89](https://github.com/joaovitorwitt/articles/issues/89)) | `_2026/regras_derivacao` |
+| 13 | Quantas senhas existem? Análise combinatória e a arte de contar sem listar ([#92](https://github.com/joaovitorwitt/articles/issues/92)) | `_2026/combinatoria` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -151,3 +152,13 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** linear (derivada linear), composição, regra da cadeia, diferença central.
 - **Python:** diferença à frente e diferença central, comparadas na derivada do volume da caixa; erro de ponto flutuante com `h` muito pequeno.
 - **Fora do escopo, deixado para depois:** derivadas de seno, cosseno, exponencial e logaritmo (precisam do número $e$ e dos radianos), derivação implícita, integral.
+
+### 13. Quantas senhas existem? Análise combinatória e a arte de contar sem listar (`_2026/combinatoria`)
+
+- **Conceitos:** análise combinatória; árvore de possibilidades; princípio multiplicativo e princípio aditivo (com a condição de casos sem sobreposição e o erro de contar duas vezes); $n^k$ para escolhas que repetem; fatorial, permutação, $0! = 1$ e o crescimento de $n!$ (custo $O(n!)$ de testar todas as ordens); arranjo; combinação; simetria $\binom{n}{k} = \binom{n}{n-k}$; dupla contagem; triângulo de Pascal e relação de Stifel; soma de cada linha igual a $2^n$ (subconjuntos e sequências de bits); binômio de Newton e coeficientes binomiais.
+- **Resultados provados:** $\binom{n}{k} = \frac{n!}{k!(n-k)!}$ por dupla contagem dos arranjos; relação de Stifel por casos (a pessoa está ou não no grupo); $\sum_k \binom{n}{k} = 2^n$ contando subconjuntos de dois jeitos; $(a+b)^n = \sum_k \binom{n}{k} a^{n-k} b^k$ escolhendo em quais fatores sai o $b$; $\binom{n}{2} = 1 + 2 + \dots + (n-1)$ (exercício).
+- **História:** Pascal (1623-1662), o *Tratado do triângulo aritmético* e as cartas com Fermat em 1654; Yang Hui (1261) e Jia Xian; Pingala, segundo a OpenStax; Wallis e Newton.
+- **Notação:** $n!$; $A(n, k)$ para o arranjo; $\binom{n}{k}$ ("$n$ escolhe $k$"); $\sum_{k=0}^{n}$; $\cdots$.
+- **Termos:** análise combinatória, árvore de possibilidades, princípio multiplicativo, princípio aditivo, fatorial, permutação, arranjo, combinação, dupla contagem, triângulo de Pascal, relação de Stifel, binômio de Newton, coeficiente binomial.
+- **Python:** `math.factorial`, `math.perm`, `math.comb`; `itertools.product`, `permutations` e `combinations`; tempo de força bruta de uma senha de 8 caracteres.
+- **Fora do escopo, deixado para depois:** inclusão e exclusão, permutação com elementos repetidos em geral, funções geradoras, partições; probabilidade (próximo artigo da série).
