@@ -18,6 +18,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 8 | Como duas portas conseguem lembrar de um bit? Latch e flip-flop ([#87](https://github.com/joaovitorwitt/articles/issues/87)) | `_2026/latch_flipflop` |
 | 9 | Como o site sabe que isso parece um e-mail? Linguagens regulares e expressões regulares ([#90](https://github.com/joaovitorwitt/articles/issues/90)) | `_2026/regulares` |
 | 10 | O que uma CPU faz quando você escreve a = b + c? Instruções e o ciclo de busca ([#93](https://github.com/joaovitorwitt/articles/issues/93)) | `_2026/cpu` |
+| 11 | Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve ([#97](https://github.com/joaovitorwitt/articles/issues/97)) | `_2026/maquina_turing` |
 
 ## O que cada artigo apresentou
 
@@ -120,3 +121,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** CPU, palavra, endereço, registrador, contador de programa (PC), ULA, controle, arquitetura, microarquitetura, instrução, operando, flag, linguagem de montagem, código de máquina, programa armazenado, busca, decodificação, execução, desvio, laço.
 - **Python:** deslocamentos `<<` e `>>` e máscaras `&` para montar e decodificar campos; funções `dados`, `memoria` e `desvio` (montador); `passo` e `rodar` (a CPU de brinquedo); `hex` e formatação `:08X`.
 - **Fora do escopo, deixado para depois:** pipeline, cache, memória virtual, interrupções e vários núcleos (só citados); flags $N$, $C$ e $V$; imediato com rotação, deslocamentos de bits, `BL` e funções; o montador com rótulos.
+
+### 11. Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve (`_2026/maquina_turing`)
+
+- **Conceitos:** a pergunta de Hilbert (o *Entscheidungsproblem*) e a necessidade de definir "método"; máquina de Turing (estados, fita infinita, cabeça que lê, escreve e anda, tabela de transição, estados aceita e rejeita, branco); versão dos livros de hoje contra a de 1936; reconhecer $0^n 1^n$ com marcas `X` e `Y`; somar em unário; simulador em Python com freio de passos; tese de Church-Turing (cálculo lambda e funções recursivas só citados, variantes da máquina, tese e não teorema, memória finita do computador real); máquina universal e programa armazenado; problema da parada e a prova por absurdo com o programa `contrario`; diagonalização; o que "não computável" não quer dizer (falta de potência, ninguém ter achado, não saber de nenhum programa; esperar não resolve); Goldbach como exemplo do poder de uma `para` hipotética.
+- **Resultados justificados:** o problema da parada não é decidível (prova por absurdo, com a diagonal numa tabela); a máquina de $0^n 1^n$ confere $n = 1$ a $4$ em $5$, $13$, $25$ e $41$ passos; a soma em unário.
+- **História:** Hilbert e Ackermann (1928) e o *Entscheidungsproblem*; Church e Turing em 1936, independentes; o artigo de Turing (recebido em 28 mai. 1936, lido em 12 nov. 1936) e o apoio de Newman; Turing em Princeton sob Church; o nome "máquina de Turing", dado por Church (1937); a máquina universal e a diagonal na seção 8 do artigo; Gödel só aceita a tese depois de Turing (Kleene); Strachey (1965) e a prova em forma de programa; décimo problema de Hilbert (1900) resolvido por Matijasevič em 1970.
+- **Notação:** $\delta(q, s) = (s', M, q')$ com $M$ igual a $E$ ou $D$; $q_0$ a $q_3$; `_` para o branco; `X` e `Y` como marcas; $0^n 1^n$.
+- **Termos:** máquina de Turing, fita, cabeça, branco, tabela de transição, aceita, rejeita, unário, tese de Church-Turing, máquina universal, número de descrição, programa armazenado, problema da parada, decidir, parar e travar, diagonalização, Entscheidungsproblem.
+- **Python:** `rodar` (simulador com `max_passos` e `mostrar`), dicionário de transições, `carregar` (tabela a partir de texto).
+- **Fora do escopo, deixado para depois:** classes P e NP, redução em geral, teorema de Rice, linguagens livres de contexto, complexidade.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" font-family="Cambria Math, Cambria, serif" font-size="100">
+  <title>Fita de uma máquina de Turing com a cabeça sobre uma casa</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
+  <g fill="none" stroke="#fff" stroke-width="4">
+    <rect x="460" y="520" width="200" height="200"/>
+    <rect x="660" y="520" width="200" height="200"/>
+    <rect x="860" y="520" width="200" height="200"/>
+    <rect x="1060" y="520" width="200" height="200"/>
+    <rect x="1260" y="520" width="200" height="200"/>
+    <rect x="810" y="260" width="300" height="120"/>
+    <path d="M960 380V506" marker-end="url(#p)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle">
+    <text x="560" y="650">0</text>
+    <text x="760" y="650">0</text>
+    <text x="960" y="650">1</text>
+    <text x="1160" y="650">1</text>
+    <text x="1360" y="650" fill-opacity="0.45">_</text>
+    <text x="380" y="650">…</text>
+    <text x="1540" y="650">…</text>
+    <text x="960" y="340" font-style="italic">q</text>
+  </g>
+</svg>
