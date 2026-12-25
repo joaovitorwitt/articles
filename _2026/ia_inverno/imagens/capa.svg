@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 200V860H1580"/>
+    <path d="M360 840C440 820 500 340 600 340C700 340 740 740 820 740C900 740 960 440 1060 440C1160 440 1200 780 1290 780C1380 780 1420 360 1500 300" />
+    <path d="M1500 300C1530 278 1555 262 1580 250" stroke-dasharray="4 22"/>
+  </g>
+  <g fill="#fff" font-family="Cambria, 'Times New Roman', serif" font-size="80">
+    <text x="1240" y="950">tempo</text>
+    <text x="372" y="240">expectativa</text>
+  </g>
+</svg>
