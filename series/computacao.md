@@ -20,6 +20,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 10 | O que uma CPU faz quando você escreve a = b + c? Instruções e o ciclo de busca ([#93](https://github.com/joaovitorwitt/articles/issues/93)) | `_2026/cpu` |
 | 11 | Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve ([#97](https://github.com/joaovitorwitt/articles/issues/97)) | `_2026/maquina_turing` |
 | 12 | Pare de estudar programação (e comece a construir) ([#76](https://github.com/joaovitorwitt/articles/issues/76)), avulso | `_2026/pare_estudar` |
+| 13 | O mito do desenvolvedor 10x: de onde vem o número ([#77](https://github.com/joaovitorwitt/articles/issues/77)), avulso | `_2026/mito_10x` |
 
 ## O que cada artigo apresentou
 
@@ -141,3 +142,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** tutorial hell, aula ativa, aula expositiva, desvio padrão, autoteste, prática distribuída, aprendizagem ativa, exemplo resolvido, muleta, estratégia gulosa.
 - **Python:** `while`, `for`, `def`, `return`, listas e `append`, `len`; função `troco`.
 - **Fora do escopo, deixado para depois:** como achar o mínimo de moedas para qualquer conjunto de moedas; algoritmos gulosos em geral.
+
+### 13. O mito do desenvolvedor 10x: de onde vem o número (`_2026/mito_10x`)
+
+- **Conceitos:** a origem do "10x" (Sackman, Erikson e Grant, 1968, um estudo sobre online contra offline; Brooks, 1975); razão entre o melhor e o pior e por que ela cresce com o tamanho do grupo; medidas por percentil (P90 sobre P10), metade de cima sobre metade de baixo e coeficiente de variação (Jørgensen); distribuição assimétrica à direita e lognormal; oscilação do mesmo desenvolvedor (cerca de 30% da variação) e regressão à média; fator de equipe do COCOMO II; linhas de código como "linhas gastas" (Dijkstra); atividade contra produtividade (SPACE); três leituras da frase "10x".
+- **Resultados justificados:** num modelo lognormal com P90/P10 igual a $3{,}98$ ($\sigma \approx 0{,}54$), a razão típica entre o melhor e o pior é $4{,}0$, $8{,}3$, $16{,}1$ e $34{,}7$ para $n = 5, 20, 100, 1000$, e chega a $9{,}9$ com $n = 30$; no exemplo de Ana e Beto, as duas gastam $8$ horas do time por tarefa pronta.
+- **História:** o estudo de 1968 (CACM 11(1), System Development Corporation) e o capítulo 3 de *The Mythical Man-Month* (1975); Dijkstra, EWD 1036 (2 dez. 1988).
+- **Notação:** $\sigma$ (`sigma` no código) para a dispersão da lognormal; razões escritas "20 para 1".
+- **Termos:** desenvolvedor 10x, online e offline, razão entre extremos, percentil, mediana, coeficiente de variação, desvio padrão, assimétrica à direita, lognormal, regressão à média.
+- **Python:** `NormalDist().inv_cdf`, `exp` e `log` de `math`.
+- **Fora do escopo, deixado para depois:** outras métricas de produtividade (DORA, SPACE em detalhe), efeito de IA na produtividade, teste de habilidade em recrutamento.

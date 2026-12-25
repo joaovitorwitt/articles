@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" width="480" height="330" role="img" font-family="Cambria Math, Cambria, serif" font-size="17">
+  <title>Razão entre o melhor e o pior cresce com o tamanho do grupo, enquanto o percentil 90 sobre o 10 fica parado</title>
+  <rect width="480" height="330" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <path d="M70 20V260H460"/>
+    <path d="M70 234.5H460" stroke-dasharray="6 6" stroke="#777"/>
+    <path d="M108 234L195 207L296 157L440 38"/>
+  </g>
+  <g fill="#111">
+    <circle cx="108" cy="234" r="5"/>
+    <circle cx="195" cy="207" r="5"/>
+    <circle cx="296" cy="157" r="5"/>
+    <circle cx="440" cy="38" r="5"/>
+  </g>
+  <g fill="#111" text-anchor="middle">
+    <text x="108" y="282">5</text>
+    <text x="195" y="282">20</text>
+    <text x="296" y="282">100</text>
+    <text x="430" y="282">1000</text>
+    <text x="108" y="218" text-anchor="start" dx="-4">4,0</text>
+    <text x="195" y="190">8,3</text>
+    <text x="296" y="140">16,1</text>
+    <text x="410" y="40">34,7</text>
+    <text x="270" y="310">n, tamanho do grupo</text>
+  </g>
+  <g fill="#555">
+    <text x="300" y="256" text-anchor="middle">percentil 90 ÷ 10 = 3,98</text>
+  </g>
+  <text x="20" y="150" fill="#111" text-anchor="middle" transform="rotate(-90 20 150)">melhor ÷ pior</text>
+</svg>
