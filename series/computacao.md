@@ -24,6 +24,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 14 | Código que se explica sozinho: nomes, comentários, commits e documentação ([#78](https://github.com/joaovitorwitt/articles/issues/78)), avulso | `_2026/codigo_legivel` |
 | 15 | O verdadeiro motivo para aprender padrões de projeto ([#79](https://github.com/joaovitorwitt/articles/issues/79)), avulso | `_2026/padroes_projeto` |
 | 16 | A IA já congelou duas vezes: o que a história ensina sobre o hype de hoje ([#80](https://github.com/joaovitorwitt/articles/issues/80)), avulso | `_2026/ia_inverno` |
+| 17 | Um mapa da ciência da computação: teoria, sistemas e aplicações ([#81](https://github.com/joaovitorwitt/articles/issues/81)), avulso | `_2026/mapa_cc` |
 
 ## O que cada artigo apresentou
 
@@ -186,3 +187,12 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Python:** laço `for` com `print`, lista de pares com `lambda`, `Counter` e `defaultdict`, `most_common`, `sorted` com conjunto, `statistics.median`.
 - **Fora do escopo, deixado para depois:** como se treina uma rede neural (retropropagação), como funciona a atenção do transformer, RLHF, segurança e riscos da IA, impacto no emprego, IA fora da linguagem.
 
+### 17. Um mapa da ciência da computação: teoria, sistemas e aplicações (`_2026/mapa_cc`)
+
+- **Conceitos:** ciência da computação em três partes (teoria, sistemas, aplicações) como mapa, divisão didática e não oficial; 18 áreas, cada uma com um problema clássico: computabilidade (Entscheidungsproblem, Turing 1936, problema da parada), algoritmos e estruturas de dados (caminho mais curto, Dijkstra 1959), complexidade (P versus NP, Cook e Levin 1971), grafos (pontes de Königsberg, Euler, critério dos graus), linguagens formais e autômatos (e-mail, regex, Thompson e o QED), teoria da informação (Shannon 1948, bit), criptografia (Diffie e Hellman 1976, RSA 1977), arquitetura (gargalo de von Neumann, Backus), sistemas operacionais (jantar dos filósofos, deadlock), linguagens e compiladores (Fortran, 1957), redes e sistemas distribuídos (generais bizantinos, 1982), bancos de dados (Codd 1970), engenharia de software (OTAN, Garmisch 1968), IA (Dartmouth 1955), visão computacional (AlexNet, 2012), linguagem natural (ALPAC 1966, Transformer 2017), computação científica (Patriot, 1991) e interação humano-computador (Engelbart, 1968).
+- **Resultados justificados:** as pontes de Königsberg (graus $5, 3, 3, 3$, quatro vértices ímpares, sem percurso); com uma oitava ponte entre $B$ e $C$ sobram dois ímpares (percurso aberto, sem ciclo); $2^{19} < 10^6 < 2^{20}$; com $m$ traidores, $n > 3m$ generais ($4$ para $m = 1$, $7$ para $m = 2$).
+- **História:** Turing (1936); Dijkstra (1959, *Numerische Mathematik*); Euler (escrito em 1735, publicado em 1741); Shannon (1948); Diffie e Hellman (1976); Rivest, Shamir e Adleman (1977); Backus (palestra do Prêmio Turing de 1977) e Fortran (1957); Lamport, Shostak e Pease (1982); Codd (1970); conferência da OTAN em Garmisch (outubro de 1968); Dartmouth (31 ago. 1955); Engelbart (9 dez. 1968).
+- **Notação:** nada novo de matemática; graus dos vértices, $A$, $B$, $C$, $D$ para as regiões.
+- **Termos:** ciência da computação, problema clássico, problema da parada, algoritmo, estrutura de dados, complexidade, P versus NP, grafo, vértice, aresta, grau, grafo conexo, autômato finito, expressão regular, bit, sistema operacional, deadlock, compilador, banco de dados, engenharia de software, erro top-5.
+- **Python:** dicionário com `get` para contar graus, `sum` com expressão booleana.
+- **Fora do escopo, deixado para depois:** o desenvolvimento de cada área (só o mapa); prova do problema da parada; classes P e NP em detalhe.
