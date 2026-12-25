@@ -14,6 +14,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 4 | Por que dobrar a velocidade quadruplica a freada? Trabalho e energia ([#45](https://github.com/joaovitorwitt/articles/issues/45)) | `_2026/trabalho_energia` |
 | 5 | Com que ângulo chutar para a bola ir mais longe? Vetores e lançamento oblíquo ([#63](https://github.com/joaovitorwitt/articles/issues/63)) | `_2026/vetores_lancamento` |
 | 6 | Dois carros de frente ou um carro no muro: qual batida é pior? Quantidade de movimento e colisões ([#88](https://github.com/joaovitorwitt/articles/issues/88)) | `_2026/quantidade_movimento` |
+| 7 | Por que a lâmpada acende na hora se os elétrons quase não andam? Carga, corrente, tensão e a lei de Ohm ([#91](https://github.com/joaovitorwitt/articles/issues/91)) | `_2026/eletricidade` |
 
 ## O que cada artigo apresentou
 
@@ -78,3 +79,14 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** quantidade de movimento (momento linear, só citado), impulso, sistema fechado, conservação, colisão elástica, inelástica, perfeitamente inelástica, recuo.
 - **Python:** a função `elastica` conferida pela conservação de $p$ e da energia.
 - **Fora do escopo, deixado para depois:** centro de massa, momento angular, colisões em 3D, a equação do foguete.
+
+### 7. Por que a lâmpada acende na hora se os elétrons quase não andam? Carga, corrente, tensão e a lei de Ohm (`_2026/eletricidade`)
+
+- **Conceitos:** carga elétrica (dois tipos, atração e repulsão), coulomb, carga elementar $e$, conservação da carga; força entre cargas só como proporcionalidade (produto das cargas, inverso do quadrado da distância); corrente $I = \frac{\Delta Q}{\Delta t}$ e ampere; corrente convencional; velocidade de deriva contra velocidade do sinal, $I = n q A v_d$; tensão como energia potencial por carga, volt; resistência, lei de Ohm $V = R \cdot I$ (empírica), ohm, materiais ôhmicos e não ôhmicos, o resistor como reta no gráfico $V \times I$; potência elétrica e efeito Joule; fusível; quilowatt-hora; resistores em série e em paralelo, resistência equivalente.
+- **Resultados deduzidos:** $I = n q A v_d$ (contando as cargas num cilindro de fio); $P_{\text{ot}} = V \cdot I = R \cdot I^2 = \frac{V^2}{R}$; em série $I$ igual, tensões somam, $R = R_1 + R_2$; em paralelo $V$ igual, correntes somam, $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$.
+- **Exemplos:** fio de cobre de 2,053 mm com 20 A (deriva de cerca de $0{,}45\ \text{mm/s}$, 37 minutos por metro); bateria de celular de 4000 mAh e 3,7 V ($14\,400\ \text{C}$, $53\,280\ \text{J}$); chuveiro de 5500 W em 220 V ($25\ \text{A}$, $8{,}8\ \Omega$, $1{,}375\ \text{kW} \cdot \text{h}$ em 15 min); fusível.
+- **História:** Galvani e a "eletricidade animal"; Volta, a pilha de discos e a carta de 20/03/1800 a Joseph Banks; Nicholson e Carlisle (eletrólise); Ohm, Fourier e o livro de 1827; Joule e a lei de 1840.
+- **Notação:** $Q$ e $q$ para carga, $e$ para a carga elementar, $I$, $V$, $R$, $\Omega$, $n$ e $v_d$; $\Delta E_p$ para a energia potencial elétrica; $P_{\text{ot}}$ para a potência; $\text{C}$, $\text{A}$, $\text{V}$, $\Omega$.
+- **Termos:** carga elétrica, coulomb, carga elementar, conservação da carga, corrente elétrica, ampere, corrente convencional, velocidade de deriva, tensão elétrica, volt, resistência, ohm, lei de Ohm, ôhmico, efeito Joule, fusível, quilowatt-hora, em série, em paralelo, nó, resistência equivalente.
+- **Python:** deriva dos elétrons num fio e a função `paralelo`.
+- **Fora do escopo, deixado para depois:** campo elétrico e magnético, indução, corrente alternada, capacitores e indutores, a definição do ampere pela carga elementar e a balança de Kibble (artigo do quilograma).
