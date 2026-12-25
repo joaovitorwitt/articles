@@ -18,6 +18,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 8 | Em quanto tempo uma dívida dobra? Exponencial e logaritmo ([#47](https://github.com/joaovitorwitt/articles/issues/47)) | `_2026/exponencial_logaritmo` |
 | 9 | Como medir uma pirâmide sem subir nela? Pitágoras e trigonometria ([#61](https://github.com/joaovitorwitt/articles/issues/61)) | `_2026/pitagoras_trigonometria` |
 | 10 | O que o velocímetro mede num instante? Limite e derivada ([#65](https://github.com/joaovitorwitt/articles/issues/65)) | `_2026/limite_derivada` |
+| 11 | Como somar de 1 a 100 sem somar cem vezes? Progressões aritméticas e geométricas ([#86](https://github.com/joaovitorwitt/articles/issues/86)) | `_2026/progressoes` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -127,3 +128,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** limite, secante, tangente, quociente de diferenças, derivada.
 - **Python:** derivada numérica, diferença central, erro por cancelamento.
 - **Fora do escopo, deixado para depois:** definição formal de limite, regras do produto, quociente e cadeia, integral, o número $e$.
+
+### 11. Como somar de 1 a 100 sem somar cem vezes? Progressões aritméticas e geométricas (`_2026/progressoes`)
+
+- **Conceitos:** sequência como função dos naturais positivos; termo, índice e termo geral; progressão aritmética (PA) e razão $r$, a PA como a função afim vista nos naturais; progressão geométrica (PG) e razão $q$, a PG como a exponencial vista nos naturais; PG crescente, decrescente, alternada e constante; soma dos $n$ primeiros termos da PA e da PG; soma infinita da PG com $-1 < q < 1$, vista como aproximação (retoma o limite); dízima periódica como soma de PG; juros compostos com depósito mensal.
+- **Resultados provados:** $a_n = a_1 + (n - 1) \cdot r$ e $a_n = a_1 \cdot q^{n-1}$ (contagem de passos); $a_k + a_{n+1-k} = a_1 + a_n$ e $S_n = \frac{n \cdot (a_1 + a_n)}{2}$ (soma de Gauss, a prova geral); $1 + 3 + \dots + (2n - 1) = n^2$; $S_n = a_1 \cdot \frac{q^n - 1}{q - 1}$ para $q \neq 1$ (multiplicar por $q$ e subtrair), e $S_n = n \cdot a_1$ para $q = 1$; $S = \frac{a_1}{1 - q}$ para $-1 < q < 1$ (pelo limite de $q^n$, sem formalismo); $0{,}999\dots = 1$ e $0{,}333\dots = \frac{1}{3}$.
+- **Aceito sem prova:** que $q^n$ se aproxima de zero quando $-1 < q < 1$ (tabela de valores); o critério de que a soma infinita da PG só existe nesse caso.
+- **História:** Gauss aos sete anos e a soma de 1 a 100 (MacTutor); Arquimedes e a *Quadratura da parábola*, o segmento de parábola vale $\frac{4}{3}$ do triângulo, com a Proposição 23 (tradução de Heath).
+- **Notação:** $a_n$ com índice (avisando que $a_3$ não é $a$ vezes $3$); $r$ e $q$ para as razões; $S_n$ e $S$; $\sum_{k=1}^{n} a_k$; $2^n - 1$.
+- **Termos:** sequência, termo, índice, termo geral, progressão aritmética, progressão geométrica, razão, soma dos termos, soma infinita.
+- **Python:** `sum(range(...))`, a fórmula `n * (n + 1) // 2`, `sum(2**k for k in range(8))`, e a soma de $0{,}5^k$ que arredonda para `2.0`.
+- **Fora do escopo, deixado para depois:** sequências recorrentes em geral (Fibonacci), séries de potências, convergência formal ($\varepsilon$-$N$), a derivada de $x^n$ pela soma da PG (regras de derivação), $2^n$ como número de subconjuntos (combinatória).

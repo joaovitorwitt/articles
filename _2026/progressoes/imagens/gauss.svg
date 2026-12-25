@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" width="360" height="330">
+<rect width="360" height="330" fill="#000"/>
+<circle cx="78" cy="40" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="118" cy="40" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="158" cy="40" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="40" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="238" cy="40" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="278" cy="40" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="78" cy="80" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="118" cy="80" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="158" cy="80" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="80" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="238" cy="80" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="278" cy="80" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="78" cy="120" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="118" cy="120" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="158" cy="120" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="120" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="238" cy="120" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="278" cy="120" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="78" cy="160" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="118" cy="160" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="158" cy="160" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="160" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="238" cy="160" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="278" cy="160" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<circle cx="78" cy="200" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="118" cy="200" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="158" cy="200" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="200" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="238" cy="200" r="13" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="278" cy="200" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<text x="180" y="262" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="18" text-anchor="middle">bolinhas cheias: 1 + 2 + 3 + 4 + 5 = S</text>
+<text x="180" y="287" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="18" text-anchor="middle">bolinhas vazias: de novo S</text>
+<text x="180" y="316" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="20" text-anchor="middle">2S = 5 · 6, logo S = 15</text>
+</svg>
