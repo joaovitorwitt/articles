@@ -22,6 +22,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 12 | Pare de estudar programação (e comece a construir) ([#76](https://github.com/joaovitorwitt/articles/issues/76)), avulso | `_2026/pare_estudar` |
 | 13 | O mito do desenvolvedor 10x: de onde vem o número ([#77](https://github.com/joaovitorwitt/articles/issues/77)), avulso | `_2026/mito_10x` |
 | 14 | Código que se explica sozinho: nomes, comentários, commits e documentação ([#78](https://github.com/joaovitorwitt/articles/issues/78)), avulso | `_2026/codigo_legivel` |
+| 15 | O verdadeiro motivo para aprender padrões de projeto ([#79](https://github.com/joaovitorwitt/articles/issues/79)), avulso | `_2026/padroes_projeto` |
 
 ## O que cada artigo apresentou
 
@@ -163,3 +164,14 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** docstring, número mágico, commit, assunto e corpo da mensagem, Conventional Commits, escopo, versionamento semântico, README, doctest, teste de regressão.
 - **Python:** `def`, `for` com desempacotamento de par, `sum` com expressão geradora, `__doc__`, `doctest`, `assert`.
 - **Fora do escopo, deixado para depois:** padrões de projeto, revisão de código, documentação de API gerada por ferramentas, ADRs.
+
+### 15. O verdadeiro motivo para aprender padrões de projeto (`_2026/padroes_projeto`)
+
+- **Conceitos:** padrão de projeto (nome, problema, solução e consequências); origem em Alexander (1977), Beck e Cunningham (1987) e o livro dos quatro autores (1994); os 23 padrões em criação (5), estruturais (7) e de comportamento (11); Strategy (frete, versão com classes e versão com funções); Observer (assinantes de uma entrega, e o custo de um assinante que falha); Norvig e os padrões que desaparecem em linguagens com funções de primeira classe; as críticas aos padrões; roteiro para achar o padrão pelo problema.
+- **Resultados justificados:** `frete("expresso", 2)` dá $25 + 3 \cdot 2 = 31$; o frete econômico de $4\ \text{kg}$ dá $5 + 1 \cdot 4 = 9$; num Observer sem tratamento de erro, o assinante que falha impede os seguintes de serem avisados.
+- **História:** Alexander, *A Pattern Language* (Oxford University Press, 1977); Beck e Cunningham, relatório de 17 set. 1987 para o workshop do OOPSLA-87, com cinco padrões para janelas em Smalltalk; Gamma, Helm, Johnson e Vlissides, 1994 (o "livro da gangue dos quatro", GoF); Norvig, Object World, 5 maio 1996.
+- **Notação:** nada novo de matemática; nomes dos padrões em inglês e com maiúscula (Strategy, Observer).
+- **Termos:** padrão de projeto, GoF, padrão de criação, estrutural, de comportamento, Strategy, Observer, assinante, trade-off.
+- **Python:** classes simples, funções como valores, lista de funções, `sorted` com `key`, `str.lower`, exceção que interrompe o laço.
+- **Fora do escopo, deixado para depois:** os outros 21 padrões; Singleton e Factory em detalhe; padrões de arquitetura (MVC e semelhantes).
+
