@@ -21,6 +21,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 11 | Como somar de 1 a 100 sem somar cem vezes? Progressões aritméticas e geométricas ([#86](https://github.com/joaovitorwitt/articles/issues/86)) | `_2026/progressoes` |
 | 12 | Como derivar sem calcular o limite toda vez? Regras de derivação ([#89](https://github.com/joaovitorwitt/articles/issues/89)) | `_2026/regras_derivacao` |
 | 13 | Quantas senhas existem? Análise combinatória e a arte de contar sem listar ([#92](https://github.com/joaovitorwitt/articles/issues/92)) | `_2026/combinatoria` |
+| 14 | Por que uma volta tem 360 graus? Radianos e o círculo trigonométrico ([#94](https://github.com/joaovitorwitt/articles/issues/94)) | `_2026/radianos` |
 
 A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axiomas → divisibilidade (#1) → potências (#2) → bases numéricas (#3) → notação científica e SI (#4) → ponto flutuante (#5). Um artigo pode usar o que qualquer artigo anterior da trilha apresentou.
 
@@ -162,3 +163,14 @@ A série se intercala com `fisica-basica` e `computacao` numa trilha linear: axi
 - **Termos:** análise combinatória, árvore de possibilidades, princípio multiplicativo, princípio aditivo, fatorial, permutação, arranjo, combinação, dupla contagem, triângulo de Pascal, relação de Stifel, binômio de Newton, coeficiente binomial.
 - **Python:** `math.factorial`, `math.perm`, `math.comb`; `itertools.product`, `permutations` e `combinations`; tempo de força bruta de uma senha de 8 caracteres.
 - **Fora do escopo, deixado para depois:** inclusão e exclusão, permutação com elementos repetidos em geral, funções geradoras, partições; probabilidade (próximo artigo da série).
+
+### 14. Por que uma volta tem 360 graus? Radianos e o círculo trigonométrico (`_2026/radianos`)
+
+- **Conceitos:** o grau como convenção histórica (Hiparco, origem incerta do 360); ângulo central e arco; radiano como $\theta = \frac{s}{r}$, independente do raio; $s = r\theta$; $2\pi\ \text{rad} = 360°$ e conversão entre graus e radianos; o radiano como unidade derivada do SI de valor $1$; círculo trigonométrico (raio $1$), seno e cosseno como ordenada e abscissa do ponto, para qualquer ângulo (obtuso, negativo, maior que uma volta); quadrantes e sinais; redução ao primeiro quadrante por simetria; $\text{sen}^2\theta + \cos^2\theta = 1$ como equação do círculo; gráfico do seno e do cosseno, domínio, imagem, período e amplitude; $\text{sen}\,\theta \approx \theta$ para ângulo pequeno.
+- **Resultados provados:** $2\pi\ \text{rad} = 360°$; as regras $\text{sen}(\pi - \theta)$, $\text{sen}(\pi + \theta)$, $\text{sen}(-\theta)$ e as de cosseno, por simetria; $\cos x = \text{sen}(x + \frac{\pi}{2})$; período de $A\,\text{sen}(bx)$ igual a $\frac{2\pi}{b}$; $\text{sen}\,\theta < \theta < \text{tg}\,\theta$ por áreas e $\lim_{\theta \to 0} \frac{\text{sen}\,\theta}{\theta} = 1$ pelo argumento do espremido.
+- **Aceito sem prova:** a área do círculo $\pi r^2$; que o setor cobre o triângulo pequeno e cabe no grande (pelo desenho); que $\cos\theta$ tende a $1$ quando $\theta$ tende a zero.
+- **História:** Hiparco (por volta de 140 a.C.), a tabela de cordas e o 360 levado à Grécia; Ptolomeu; a origem incerta do 360 (triângulo equilátero e ano de 360 dias, hipóteses); Roger Cotes (1682 a 1716) e a medida em radianos; o nome "radian", James Thomson (5/6/1873), Thomas Muir e a disputa de 1910.
+- **Notação:** $	heta$ em radianos sem unidade; $	ext{rad}$; $(\cos	heta,\ \text{sen}\,\theta)$; $\text{sen}(\pi - \theta)$; $A\,\text{sen}(bx)$; $s = r\theta$; $\mathbb{R}$ como domínio; $[-1, 1]$.
+- **Termos:** radiano, arco, ângulo central, círculo trigonométrico, quadrante, periódica, período, amplitude, setor.
+- **Python:** `math.radians`, `math.degrees`, `math.pi`, `math.sin(math.pi)` (resíduo de ponto flutuante), `math.isclose` com `abs_tol`.
+- **Fora do escopo, deixado para depois:** identidades de soma e do arco duplo, lei dos senos e dos cossenos, funções inversas, números complexos, a derivada do seno; movimento circular (próximo artigo).
