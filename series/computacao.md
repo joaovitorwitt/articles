@@ -19,6 +19,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 9 | Como o site sabe que isso parece um e-mail? Linguagens regulares e expressões regulares ([#90](https://github.com/joaovitorwitt/articles/issues/90)) | `_2026/regulares` |
 | 10 | O que uma CPU faz quando você escreve a = b + c? Instruções e o ciclo de busca ([#93](https://github.com/joaovitorwitt/articles/issues/93)) | `_2026/cpu` |
 | 11 | Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve ([#97](https://github.com/joaovitorwitt/articles/issues/97)) | `_2026/maquina_turing` |
+| 12 | Pare de estudar programação (e comece a construir) ([#76](https://github.com/joaovitorwitt/articles/issues/76)), avulso | `_2026/pare_estudar` |
 
 ## O que cada artigo apresentou
 
@@ -131,3 +132,12 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** máquina de Turing, fita, cabeça, branco, tabela de transição, aceita, rejeita, unário, tese de Church-Turing, máquina universal, número de descrição, programa armazenado, problema da parada, decidir, parar e travar, diagonalização, Entscheidungsproblem.
 - **Python:** `rodar` (simulador com `max_passos` e `mostrar`), dicionário de transições, `carregar` (tabela a partir de texto).
 - **Fora do escopo, deixado para depois:** classes P e NP, redução em geral, teorema de Rice, linguagens livres de contexto, complexidade.
+
+### 12. Pare de estudar programação (e comece a construir) (`_2026/pare_estudar`)
+
+- **Conceitos:** a diferença entre entender um código e saber escrevê-lo; tutorial hell; sensação de aprender contra aprendizado real (Deslauriers et al., 2019); autoteste e prática distribuída (Dunlosky); aprendizagem ativa (Freeman et al., 2014); ensino guiado e exemplo resolvido (Kirschner, Sweller e Clark, 2006); IA como muleta (Bastani et al., 2025); o ciclo tentar, travar, pesquisar, pedir pista; primeiro projeto (troco) com variável, condição, laço e função; estratégia gulosa e um caso em que ela falha (moedas 4, 3 e 1).
+- **Resultados justificados:** o troco de 289 com moedas 100, 50, 25, 10, 5 e 1 usa 9 moedas; com a lista em ordem crescente usa 289; com moedas 4, 3 e 1 o valor 6 sai com 3 moedas e o mínimo é 2, o único valor de 1 a 9 em que isso acontece.
+- **Notação:** nada novo de matemática; $0{,}47$ desvio padrão, porcentagens.
+- **Termos:** tutorial hell, aula ativa, aula expositiva, desvio padrão, autoteste, prática distribuída, aprendizagem ativa, exemplo resolvido, muleta, estratégia gulosa.
+- **Python:** `while`, `for`, `def`, `return`, listas e `append`, `len`; função `troco`.
+- **Fora do escopo, deixado para depois:** como achar o mínimo de moedas para qualquer conjunto de moedas; algoritmos gulosos em geral.
