@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t"><title id="t">Dois instantes do movimento circular e a variação da velocidade, que aponta para o centro</title>
+<rect width="480" height="290" fill="#ffffff"/>
+<circle cx="140" cy="160" r="95" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<circle cx="140" cy="160" r="4" fill="#2d3748"/>
+<line x1="140" y1="160" x2="187.5" y2="77.7" stroke="#a0aec0" stroke-width="2" stroke-dasharray="5 4"/><line x1="140" y1="160" x2="92.5" y2="77.7" stroke="#a0aec0" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="187.5" cy="77.7" r="5" fill="#2d3748"/>
+<circle cx="92.5" cy="77.7" r="5" fill="#2d3748"/>
+<line x1="187.5" y1="77.7" x2="147.7" y2="54.7" stroke="#c05621" stroke-width="3"/><polygon points="142.5,51.7 153.4,52.5 148.7,60.8" fill="#c05621"/>
+<line x1="92.5" y1="77.7" x2="52.7" y2="100.7" stroke="#c05621" stroke-width="3"/><polygon points="47.5,103.7 53.7,94.6 58.4,102.9" fill="#c05621"/>
+<text x="195.5" y="47.7" font-size="18" fill="#2d3748" text-anchor="start" font-style="italic">A</text>
+<text x="84.5" y="65.7" font-size="18" fill="#2d3748" text-anchor="end" font-style="italic">B</text>
+<text x="162.5" y="45.7" font-size="17" fill="#c05621" text-anchor="middle" font-style="italic">v₁</text>
+<text x="43.5" y="129.7" font-size="17" fill="#c05621" text-anchor="middle" font-style="italic">v₂</text>
+<text x="140.0" y="186.0" font-size="16" fill="#2d3748" text-anchor="middle" font-style="italic">centro</text>
+<line x1="380.0" y1="140.0" x2="322.1" y2="106.6" stroke="#c05621" stroke-width="3"/><polygon points="317.0,103.6 327.9,104.4 323.1,112.7" fill="#c05621"/>
+<line x1="380.0" y1="140.0" x2="322.1" y2="173.4" stroke="#c05621" stroke-width="3"/><polygon points="317.0,176.4 323.1,167.3 327.9,175.6" fill="#c05621"/>
+<line x1="317.0" y1="103.6" x2="317.0" y2="170.4" stroke="#2d3748" stroke-width="4"/><polygon points="317.0,176.4 312.2,166.5 321.7,166.5" fill="#2d3748"/>
+<text x="394.0" y="107.6" font-size="17" fill="#c05621" text-anchor="start" font-style="italic">v₁</text>
+<text x="394.0" y="180.4" font-size="17" fill="#c05621" text-anchor="start" font-style="italic">v₂</text>
+<text x="305.0" y="146.0" font-size="18" fill="#2d3748" text-anchor="end" font-style="italic">Δv</text>
+<text x="330.0" y="245.0" font-size="16" fill="#2d3748" text-anchor="middle" font-style="normal">Δv aponta para o centro</text>
+<text x="330.0" y="266.0" font-size="16" fill="#2d3748" text-anchor="middle" font-style="normal">quando B está perto de A</text>
+</svg>

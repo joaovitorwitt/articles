@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 455" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t"><title id="t">Corpo lançado do alto de uma montanha com velocidades cada vez maiores</title>
+<rect width="480" height="455" fill="#ffffff"/>
+<circle cx="240" cy="255" r="135" fill="#edf2f7" stroke="#2d3748" stroke-width="2.5"/>
+<circle cx="240" cy="255" r="165" fill="none" stroke="#c05621" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="240" y1="120" x2="240" y2="90" stroke="#2d3748" stroke-width="5"/>
+<path d="M 240 90 Q 264.5 90 272.7 124.0" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+<path d="M 240 90 Q 302.3 90 323.1 148.6" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+<path d="M 240 90 Q 335.1 90 366.9 208.8" fill="none" stroke="#2d3748" stroke-width="2.5"/>
+<text x="230.0" y="82.0" font-size="16" fill="#2d3748" text-anchor="end" font-style="normal">lançamento</text>
+<text x="470.0" y="34.0" font-size="16" fill="#2d3748" text-anchor="end" font-style="normal">mais rápido, cai mais longe</text>
+<text x="470.0" y="56.0" font-size="15" fill="#2d3748" text-anchor="end" font-style="normal">(linhas escuras)</text>
+<text x="240.0" y="261.0" font-size="18" fill="#2d3748" text-anchor="middle" font-style="normal">Terra</text>
+<text x="10.0" y="446.0" font-size="16" fill="#c05621" text-anchor="start" font-style="normal">linha tracejada: velocidade orbital, dá a volta</text>
+</svg>
