@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img" font-family="Cambria Math, Cambria, Georgia, serif">
+<title>A CPU e a memória: o contador de programa manda o endereço, a memória devolve a instrução ao controle, o controle comanda a ULA, e os registradores trocam dados com a memória</title>
+<rect width="480" height="340" fill="#fff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3748"/></marker></defs>
+<g fill="none" stroke="#2d3748" stroke-width="2" stroke-linejoin="round">
+<rect x="20" y="10" width="440" height="80" fill="#fff"/>
+<rect x="34" y="42" width="226" height="38"/>
+<rect x="280" y="42" width="166" height="38"/>
+<rect x="20" y="130" width="440" height="200" fill="#fff"/>
+<rect x="40" y="170" width="90" height="40"/>
+<rect x="160" y="170" width="180" height="40"/>
+<rect x="40" y="250" width="150" height="60"/>
+<rect x="280" y="250" width="160" height="60"/>
+<polyline points="70,170 70,82" marker-end="url(#p)"/>
+<polyline points="240,82 240,168" marker-end="url(#p)"/>
+<polyline points="400,82 400,248" marker-start="url(#p)" marker-end="url(#p)"/>
+<polyline points="175,212 175,248" marker-end="url(#p)"/>
+<polyline points="192,280 278,280" marker-start="url(#p)" marker-end="url(#p)"/>
+</g>
+<g fill="#2d3748" stroke="none" font-size="18" font-style="italic">
+<text x="240" y="32" text-anchor="middle">memória</text>
+<text x="147" y="67" text-anchor="middle">instruções</text>
+<text x="363" y="67" text-anchor="middle">dados</text>
+<text x="84" y="152" text-anchor="start">CPU</text>
+<text x="85" y="196" text-anchor="middle">PC</text>
+<text x="250" y="196" text-anchor="middle">controle</text>
+<text x="115" y="287" text-anchor="middle">ULA</text>
+<text x="360" y="287" text-anchor="middle">registradores</text>
+</g>
+<g fill="#2b6cb0" stroke="none" font-size="16">
+<text x="78" y="118" text-anchor="start">endereço</text>
+<text x="248" y="118" text-anchor="start">instrução</text>
+<text x="392" y="232" text-anchor="end">dados</text>
+<text x="183" y="236" text-anchor="start">ordens</text>
+</g>
+</svg>

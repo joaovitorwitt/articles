@@ -17,6 +17,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 7 | O que uma catraca consegue lembrar? Autômatos finitos ([#59](https://github.com/joaovitorwitt/articles/issues/59)) | `_2026/automatos_finitos` |
 | 8 | Como duas portas conseguem lembrar de um bit? Latch e flip-flop ([#87](https://github.com/joaovitorwitt/articles/issues/87)) | `_2026/latch_flipflop` |
 | 9 | Como o site sabe que isso parece um e-mail? Linguagens regulares e expressões regulares ([#90](https://github.com/joaovitorwitt/articles/issues/90)) | `_2026/regulares` |
+| 10 | O que uma CPU faz quando você escreve a = b + c? Instruções e o ciclo de busca ([#93](https://github.com/joaovitorwitt/articles/issues/93)) | `_2026/cpu` |
 
 ## O que cada artigo apresentou
 
@@ -109,3 +110,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** linguagem, união, concatenação, estrela (de Kleene), expressão regular, teorema de Kleene (só citado), lema do bombeamento, backtracking, referência anterior.
 - **Python:** módulo `re` (`fullmatch`, `search`, classes `[ ]`, `+`, `?`, `{n}`, `|`), `datetime.date`, `time.perf_counter`.
 - **Fora do escopo, deixado para depois:** gramáticas livres de contexto, autômato de pilha, prova formal do lema do bombeamento, prova geral do teorema de Kleene.
+
+### 10. O que uma CPU faz quando você escreve a = b + c? Instruções e o ciclo de busca (`_2026/cpu`)
+
+- **Conceitos:** programa armazenado (instruções e dados são números na mesma memória); memória como fila de palavras de 32 bits com endereço, e endereçamento por byte (palavras de 4 em 4); registradores $R0$ a $R15$; contador de programa (PC, o $R15$); ULA (somador com inversor na entrada $B$, mais AND e OR, e aviso de resultado zero); controle (lógica combinacional no processador mais simples); arquitetura e microarquitetura; linguagem de montagem, montador e compilador (só citados); instrução de 32 bits com campos $cond$, $op$, $I$, $cmd$, $S$, $R_n$, $R_d$, $Src2$; três formatos (dados, memória, desvio); instruções `MOV`, `ADD`, `SUB`, `CMP`, `LDR`, `STR` e `B` (ARM); flag $Z$ (as outras só citadas); execução condicional com $cond$ (`NE`, `EQ`); ciclo de busca, decodificação e execução; desvio como troca do PC e laço como salto para trás; simulador de CPU em Python; instrução e dado na mesma memória.
+- **Resultados justificados:** a codificação de `ADD R0, R0, R1` (`0xE0800001`) e de `SUB R5, R7, R1` (`0xE0475001`) campo a campo; deslocamento do desvio em instruções a partir de endereço + 8 ($-5$ no `BNE`, $-2$ no `B` final); o programa de soma de $1$ a $10$ termina com $55$ em $R0$ e na memória, em $45$ instruções ($3 + 4 \cdot 10 + 2$), e com $n = 100$ dá $5050$ em $405$ instruções; uma palavra zerada decodifica como `ANDEQ R0, R0, R0`.
+- **História:** o ENIAC e a montagem trabalhosa do programa (Computer History Museum); o rascunho de von Neumann sobre o EDVAC (30 jun. 1945), com a memória tratada como um só órgão; o Baby de Manchester e o programa de Kilburn, de 17 instruções, em 21 jun. 1948.
+- **Notação:** $R0$ a $R15$ em itálico; $Rd$, $Rn$, $Rm$ nas instruções e $R_d$, $R_n$ nos campos; campos em itálico ($cond$, $op$, $cmd$, $Src2$); hexadecimal de máquina com `0x` em código e `\text{0x..}` em fórmulas; instruções em `código`; $Z$ para a flag.
+- **Termos:** CPU, palavra, endereço, registrador, contador de programa (PC), ULA, controle, arquitetura, microarquitetura, instrução, operando, flag, linguagem de montagem, código de máquina, programa armazenado, busca, decodificação, execução, desvio, laço.
+- **Python:** deslocamentos `<<` e `>>` e máscaras `&` para montar e decodificar campos; funções `dados`, `memoria` e `desvio` (montador); `passo` e `rodar` (a CPU de brinquedo); `hex` e formatação `:08X`.
+- **Fora do escopo, deixado para depois:** pipeline, cache, memória virtual, interrupções e vários núcleos (só citados); flags $N$, $C$ e $V$; imediato com rotação, deslocamentos de bits, `BL` e funções; o montador com rótulos.
