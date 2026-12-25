@@ -18,6 +18,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 8 | Como duas portas conseguem lembrar de um bit? Latch e flip-flop ([#87](https://github.com/joaovitorwitt/articles/issues/87)) | `_2026/latch_flipflop` |
 | 9 | Como o site sabe que isso parece um e-mail? Linguagens regulares e expressões regulares ([#90](https://github.com/joaovitorwitt/articles/issues/90)) | `_2026/regulares` |
 | 10 | O que uma CPU faz quando você escreve a = b + c? Instruções e o ciclo de busca ([#93](https://github.com/joaovitorwitt/articles/issues/93)) | `_2026/cpu` |
+| 11 | Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve ([#97](https://github.com/joaovitorwitt/articles/issues/97)) | `_2026/maquina_turing` |
 
 ## O que cada artigo apresentou
 
@@ -120,3 +121,5 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** CPU, palavra, endereço, registrador, contador de programa (PC), ULA, controle, arquitetura, microarquitetura, instrução, operando, flag, linguagem de montagem, código de máquina, programa armazenado, busca, decodificação, execução, desvio, laço.
 - **Python:** deslocamentos `<<` e `>>` e máscaras `&` para montar e decodificar campos; funções `dados`, `memoria` e `desvio` (montador); `passo` e `rodar` (a CPU de brinquedo); `hex` e formatação `:08X`.
 - **Fora do escopo, deixado para depois:** pipeline, cache, memória virtual, interrupções e vários núcleos (só citados); flags $N$, $C$ e $V$; imediato com rotação, deslocamentos de bits, `BL` e funções; o montador com rótulos.
+
+### 11. Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve (`_2026/maquina_turing`), ainda não publicado
