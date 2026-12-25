@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" font-family="Cambria Math, Cambria, Georgia, serif">
+<title>Flip-flop D: dois latches D em série; o mestre recebe o clock invertido por uma porta NOT e o escravo recebe o clock direto</title>
+<rect width="480" height="230" fill="#fff"/>
+<g fill="none" stroke="#2d3748" stroke-width="2" stroke-linejoin="round">
+<rect x="90" y="40" width="110" height="90" fill="#fff"/>
+<rect x="290" y="40" width="110" height="90" fill="#fff"/>
+<polyline points="20,70 90,70"/>
+<polyline points="200,70 290,70"/>
+<polyline points="400,70 460,70"/>
+<polyline points="20,205 345,205"/>
+<polyline points="345,205 345,130"/>
+<polyline points="140,205 140,178"/>
+<path d="M125,178 L155,178 L140,152 z" fill="#fff"/>
+<circle cx="140" cy="146" r="6" fill="#fff"/>
+<polyline points="140,140 140,130"/>
+<circle cx="140" cy="205" r="3.5" fill="#2d3748" stroke="none"/>
+<g fill="#2d3748" stroke="none"><text x="24" y="60" text-anchor="start" font-size="18" font-style="italic">D</text><text x="240" y="60" text-anchor="middle" font-size="18" font-style="italic">N</text><text x="456" y="60" text-anchor="end" font-size="18" font-style="italic">Q</text><text x="24" y="195" text-anchor="start" font-size="18" font-style="italic">CLK</text><text x="145" y="30" text-anchor="middle" font-size="18" font-style="italic">mestre</text><text x="345" y="30" text-anchor="middle" font-size="18" font-style="italic">escravo</text><text x="104" y="88" text-anchor="start" font-size="18" font-style="italic">D</text><text x="186" y="88" text-anchor="end" font-size="18" font-style="italic">Q</text><text x="145" y="122" text-anchor="middle" font-size="18" font-style="italic">E</text><text x="304" y="88" text-anchor="start" font-size="18" font-style="italic">D</text><text x="386" y="88" text-anchor="end" font-size="18" font-style="italic">Q</text><text x="345" y="122" text-anchor="middle" font-size="18" font-style="italic">E</text></g><g fill="#2b6cb0" stroke="none"><text x="145" y="66" text-anchor="middle" font-size="16">latch D</text><text x="345" y="66" text-anchor="middle" font-size="16">latch D</text></g>
+</g>
+</svg>

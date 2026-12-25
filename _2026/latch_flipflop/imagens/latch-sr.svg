@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" role="img" font-family="Cambria Math, Cambria, Georgia, serif">
+<title>Latch SR: duas portas NOR, cada uma recebendo a saída da outra; as entradas são R em cima e S embaixo, e as saídas são Q e ¬Q</title>
+<rect width="480" height="220" fill="#fff"/>
+<g fill="none" stroke="#2d3748" stroke-width="2" stroke-linejoin="round">
+<path d="M180,30 Q208,60 180,90 Q228,90 260,60 Q228,30 180,30 z" fill="#fff"/><circle cx="266" cy="60" r="6" fill="#fff"/>
+<path d="M180,150 Q208,180 180,210 Q228,210 260,180 Q228,150 180,150 z" fill="#fff"/><circle cx="266" cy="180" r="6" fill="#fff"/>
+<polyline points="40,48 192,48"/>
+<polyline points="40,192 192,192"/>
+<polyline points="272,60 420,60"/>
+<polyline points="272,180 420,180"/>
+<polyline points="300,60 300,105 140,105 140,168 192,168"/>
+<polyline points="320,180 320,125 120,125 120,72 192,72"/>
+<circle cx="300" cy="60" r="3.5" fill="#2d3748" stroke="none"/>
+<circle cx="320" cy="180" r="3.5" fill="#2d3748" stroke="none"/>
+<g fill="#2d3748" stroke="none"><text x="24" y="54" text-anchor="middle" font-size="18" font-style="italic">R</text>
+<text x="24" y="198" text-anchor="middle" font-size="18" font-style="italic">S</text>
+<text x="432" y="66" text-anchor="start" font-size="18" font-style="italic">Q</text>
+<text x="432" y="186" text-anchor="start" font-size="18" font-style="italic">¬Q</text></g>
+<g fill="#2b6cb0" stroke="none"><text x="226" y="22" text-anchor="middle" font-size="16">NOR</text><text x="226" y="142" text-anchor="middle" font-size="16">NOR</text></g>
+</g>
+</svg>

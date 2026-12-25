@@ -15,6 +15,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 5 | O número que dá a volta: como o computador guarda os negativos ([#39](https://github.com/joaovitorwitt/articles/issues/39)) | `_2026/complemento_de_dois` |
 | 6 | Como achar um nome entre um milhão em 20 passos? Busca binária ([#57](https://github.com/joaovitorwitt/articles/issues/57)) | `_2026/busca_binaria` |
 | 7 | O que uma catraca consegue lembrar? Autômatos finitos ([#59](https://github.com/joaovitorwitt/articles/issues/59)) | `_2026/automatos_finitos` |
+| 8 | Como duas portas conseguem lembrar de um bit? Latch e flip-flop ([#87](https://github.com/joaovitorwitt/articles/issues/87)) | `_2026/latch_flipflop` |
 
 ## O que cada artigo apresentou
 
@@ -87,3 +88,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** estado, transição, alfabeto, palavra, palavra vazia, produto cartesiano, autômato finito determinístico, estado inicial, estado de aceitação, linguagem, linguagem regular, princípio da casa dos pombos.
 - **Python:** dicionário com tuplas como chaves, `all`, `%`, fatiar `bin(n)[2:]`.
 - **Fora do escopo, deixado para depois:** não determinismo (só citado), expressões regulares, gramáticas, lema do bombeamento, máquina de Turing (só citada).
+
+### 8. Como duas portas conseguem lembrar de um bit? Latch e flip-flop (`_2026/latch_flipflop`)
+
+- **Conceitos:** circuito combinacional e sequencial; estado; realimentação; elemento biestável (dois NOT em laço, sem entrada); latch SR com duas portas NOR (tabela dos quatro casos, o estado proibido $S = R = 1$ e a soltura simultânea que não estabiliza no modelo); latch D (D diz o quê, E diz quando; transparente e opaco); problema do latch no laço (o bit que vira sem parar); clock e borda de subida; flip-flop D mestre-escravo (dois latches D, o mestre com o clock invertido); registrador de $n$ bits; contador binário (registrador mais uma fila de meios somadores somando $1$).
+- **Resultados justificados:** a tabela do latch SR, caso a caso; $S = D \land E$ e $R = \neg D \land E$ nunca dão $S = R = 1$; o flip-flop copia $D$ na borda e guarda nos outros instantes, porque nunca há um caminho aberto de $D$ a $Q$; $n$ bits dão um contador que volta a $0$ a cada $2^n$ pulsos.
+- **História:** Eccles e Jordan, patente GB 148.582 (pedida em 21 jun. 1918, publicada em 1920), um relé com um par de válvulas e uma ligação de volta, pensado para telegrafia e telefonia; a nota de setembro de 1919 na *The Electrician*; o "circuito de disparo" de Eccles-Jordan.
+- **Notação:** $S$, $R$, $D$, $E$, $Q$ e $\neg Q$; $Q$ e $Q'$ (antes e depois) nas tabelas; $\text{CLK}$; $N$ para o fio entre mestre e escravo; $0$ e $1$ como nos circuitos anteriores.
+- **Termos:** circuito combinacional, circuito sequencial, estado, realimentação, elemento biestável, latch (trinco), $S$ de *set* e $R$ de *reset*, estado proibido, latch D, habilitação (*enable*), transparente, opaco, clock, borda de subida, flip-flop D, mestre e escravo, registrador, contador, circuito de disparo (*trigger*).
+- **Python:** simulação por passos de um circuito com realimentação (`passo`, `estabilizar`, que devolve `None` quando não estabiliza); `latch_d`, `flip_flop` e um contador de 4 bits; `^`, `&` e `<<` como nos artigos anteriores.
+- **Fora do escopo, deixado para depois:** metaestabilidade, tempo de preparação e de retenção (*setup* e *hold*), memória RAM e cache, máquinas de estados completas, flip-flops JK e T.

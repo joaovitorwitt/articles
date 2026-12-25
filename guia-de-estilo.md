@@ -117,6 +117,7 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Trigonometria: $\text{sen}\,\theta$, $\cos\theta$, $\text{tg}\,\theta$ no texto (o código e a calculadora usam `sin` e `tan`); ângulos com letras gregas e em graus ($35°$); **cateto oposto**, **cateto adjacente**, **hipotenusa**. *(Origem: pitagoras_trigonometria, v1)*
 - Vetores: $\vec{v}$, com o módulo na mesma letra sem a seta; componentes $v_x$ e $v_y$; **módulo**, **direção** e **sentido**; no lançamento, $T$ (tempo de voo), $H$ (altura máxima) e $R$ (alcance). *(Origem: vetores_lancamento, v1)*
 - Cálculo: $\lim_{h \to 0}$ (lê-se "quando $h$ tende a zero"), $h$ para o intervalo, derivada $f'(x)$; **secante**, **tangente**, **quociente de diferenças**, **derivada**. *(Origem: limite_derivada, v1)*
+- Circuitos sequenciais: **latch** (SR e D) e **flip-flop** (D) sem tradução; entradas $S$, $R$, $D$, $E$ e $\text{CLK}$; saídas $Q$ e $\neg Q$; nas tabelas, $Q$ é o valor antes e $Q'$ o valor depois; **borda de subida**, **mestre** e **escravo**, **registrador**, **contador**. *(Origem: latch_flipflop, v1)*
 
 ## Números e unidades
 

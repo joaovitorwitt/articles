@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" role="img" font-family="Cambria Math, Cambria, Georgia, serif">
+<title>Latch D: uma porta NOT, duas portas AND e um latch SR; E habilita e D traz o dado, de modo que S é D e E, e R é não D e E</title>
+<rect width="480" height="220" fill="#fff"/>
+<g fill="none" stroke="#2d3748" stroke-width="2" stroke-linejoin="round">
+<path d="M150,30 h30 a30,30 0 0 1 0,60 h-30 z" fill="#fff"/>
+<path d="M150,130 h30 a30,30 0 0 1 0,60 h-30 z" fill="#fff"/>
+<polyline points="40,48 135,48 135,148 150,148"/>
+<polyline points="135,48 150,48"/>
+<circle cx="135" cy="48" r="3.5" fill="#2d3748" stroke="none"/>
+<circle cx="135" cy="148" r="3.5" fill="#2d3748" stroke="none"/>
+<polyline points="40,72 150,72"/>
+<polyline points="60,72 60,172"/>
+<circle cx="60" cy="72" r="3.5" fill="#2d3748" stroke="none"/>
+<path d="M72,157 L72,187 L102,172 z" fill="#fff"/>
+<circle cx="108" cy="172" r="6" fill="#fff"/>
+<polyline points="114,172 150,172"/>
+<polyline points="60,172 72,172"/>
+<polyline points="210,60 290,60"/>
+<polyline points="210,160 290,160"/>
+<rect x="290" y="30" width="100" height="160" fill="#fff"/>
+<polyline points="390,60 420,60"/>
+<polyline points="390,160 420,160"/>
+<g fill="#2d3748" stroke="none"><text x="24" y="54" text-anchor="middle" font-size="18" font-style="italic">E</text><text x="24" y="78" text-anchor="middle" font-size="18" font-style="italic">D</text><text x="250" y="52" text-anchor="middle" font-size="18" font-style="italic">S</text><text x="250" y="152" text-anchor="middle" font-size="18" font-style="italic">R</text><text x="302" y="66" text-anchor="start" font-size="18" font-style="italic">S</text><text x="302" y="166" text-anchor="start" font-size="18" font-style="italic">R</text><text x="378" y="66" text-anchor="end" font-size="18" font-style="italic">Q</text><text x="378" y="166" text-anchor="end" font-size="18" font-style="italic">¬Q</text><text x="432" y="66" text-anchor="start" font-size="18" font-style="italic">Q</text><text x="432" y="166" text-anchor="start" font-size="18" font-style="italic">¬Q</text></g><g fill="#2b6cb0" stroke="none"><text x="340" y="100" text-anchor="middle" font-size="16">latch SR</text><text x="180" y="24" text-anchor="middle" font-size="16">AND</text><text x="180" y="124" text-anchor="middle" font-size="16">AND</text></g>
+</g>
+</svg>
