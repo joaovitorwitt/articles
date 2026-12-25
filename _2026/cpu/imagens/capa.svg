@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" font-family="Cambria Math, Cambria, serif">
+<title>Três instruções em fila na memória e o contador de programa apontando para a do meio</title>
+<rect width="1920" height="1080" fill="#000"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+<rect x="840" y="250" width="640" height="170"/>
+<rect x="840" y="460" width="640" height="170"/>
+<rect x="840" y="670" width="640" height="170"/>
+<polyline points="560,545 810,545"/>
+<polyline points="770,505 810,545 770,585"/>
+</g>
+<g fill="#fff" stroke="none" font-size="96" text-anchor="middle">
+<text x="1160" y="360">E3A02040</text>
+<text x="1160" y="570">E0800001</text>
+<text x="1160" y="780">E2411001</text>
+<text x="400" y="575" font-style="italic" font-size="120">PC</text>
+</g>
+</svg>
