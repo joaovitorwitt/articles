@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" font-family="Cambria Math, Cambria, serif" font-size="260">
+  <title>A expressão regular (0 ou 1) com estrela</title>
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="#fff" text-anchor="middle">
+    <text x="960" y="620">(0 ∪ 1)<tspan dy="-70" font-size="200">*</tspan></text>
+  </g>
+</svg>

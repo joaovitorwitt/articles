@@ -16,6 +16,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 6 | Como achar um nome entre um milhão em 20 passos? Busca binária ([#57](https://github.com/joaovitorwitt/articles/issues/57)) | `_2026/busca_binaria` |
 | 7 | O que uma catraca consegue lembrar? Autômatos finitos ([#59](https://github.com/joaovitorwitt/articles/issues/59)) | `_2026/automatos_finitos` |
 | 8 | Como duas portas conseguem lembrar de um bit? Latch e flip-flop ([#87](https://github.com/joaovitorwitt/articles/issues/87)) | `_2026/latch_flipflop` |
+| 9 | Como o site sabe que isso parece um e-mail? Linguagens regulares e expressões regulares ([#90](https://github.com/joaovitorwitt/articles/issues/90)) | `_2026/regulares` |
 
 ## O que cada artigo apresentou
 
@@ -98,3 +99,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** circuito combinacional, circuito sequencial, estado, realimentação, elemento biestável, latch (trinco), $S$ de *set* e $R$ de *reset*, estado proibido, latch D, habilitação (*enable*), transparente, opaco, clock, borda de subida, flip-flop D, mestre e escravo, registrador, contador, circuito de disparo (*trigger*).
 - **Python:** simulação por passos de um circuito com realimentação (`passo`, `estabilizar`, que devolve `None` quando não estabiliza); `latch_d`, `flip_flop` e um contador de 4 bits; `^`, `&` e `<<` como nos artigos anteriores.
 - **Fora do escopo, deixado para depois:** metaestabilidade, tempo de preparação e de retenção (*setup* e *hold*), memória RAM e cache, máquinas de estados completas, flip-flops JK e T.
+
+### 9. Como o site sabe que isso parece um e-mail? Linguagens regulares e expressões regulares (`_2026/regulares`)
+
+- **Conceitos:** linguagem como conjunto de palavras; as três operações (união, concatenação, estrela); expressão regular e sua precedência; equivalência entre autômato finito e expressão regular, vista por exemplos nos dois sentidos; abreviações (`+`, `?`, `[ ]`, `.`, `{n}`); linguagens que não são regulares ($0^n 1^n$); ideia do lema do bombeamento por contagem de estados; backtracking e o caso exponencial; referência anterior como recurso além da teoria.
+- **Resultados justificados:** a expressão $(0 \cup 1(0 1^* 0)^* 1)^*$ descreve os binários múltiplos de $3$ (lida a partir do autômato de restos); $\{0^n 1^n\}$ não é regular (bombeamento, em ideia).
+- **História:** Kleene (RAND, 1951); Thompson (CACM, 1968) e o editor QED; ferramentas do Unix no fim dos anos 1970.
+- **Notação:** $L \cup M$, $L \cdot M$, $L^*$ (e $\Sigma^*$); expressões regulares com $\cup$ no texto e `|` no código; $0^n 1^n$ com o expoente como repetição.
+- **Termos:** linguagem, união, concatenação, estrela (de Kleene), expressão regular, teorema de Kleene (só citado), lema do bombeamento, backtracking, referência anterior.
+- **Python:** módulo `re` (`fullmatch`, `search`, classes `[ ]`, `+`, `?`, `{n}`, `|`), `datetime.date`, `time.perf_counter`.
+- **Fora do escopo, deixado para depois:** gramáticas livres de contexto, autômato de pilha, prova formal do lema do bombeamento, prova geral do teorema de Kleene.
