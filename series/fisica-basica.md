@@ -13,6 +13,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 3 | Por que o martelo e a pena caem juntos? As leis de Newton ([#26](https://github.com/joaovitorwitt/articles/issues/26)) | `_2026/leis_newton` |
 | 4 | Por que dobrar a velocidade quadruplica a freada? Trabalho e energia ([#45](https://github.com/joaovitorwitt/articles/issues/45)) | `_2026/trabalho_energia` |
 | 5 | Com que ângulo chutar para a bola ir mais longe? Vetores e lançamento oblíquo ([#63](https://github.com/joaovitorwitt/articles/issues/63)) | `_2026/vetores_lancamento` |
+| 6 | Dois carros de frente ou um carro no muro: qual batida é pior? Quantidade de movimento e colisões ([#88](https://github.com/joaovitorwitt/articles/issues/88)) | `_2026/quantidade_movimento` |
 
 ## O que cada artigo apresentou
 
@@ -67,3 +68,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** escalar, vetor, módulo, direção, sentido, componentes, lançamento oblíquo, tempo de voo, altura máxima, alcance, triângulo de forças.
 - **Python:** simulação do lançamento em passos `dt`.
 - **Fora do escopo, deixado para depois:** resistência do ar, produto escalar e vetorial, três dimensões, arco duplo; plano inclinado, batidas e órbitas; limite e derivada (o próximo da trilha).
+
+### 6. Dois carros de frente ou um carro no muro: qual batida é pior? Quantidade de movimento e colisões (`_2026/quantidade_movimento`)
+
+- **Conceitos:** quantidade de movimento $\vec{p} = m\vec{v}$ (vetor, com sinal numa reta); segunda lei na forma $\sum F = \frac{\Delta p}{\Delta t}$ (vale com massa variável; força média); impulso $J = F \cdot \Delta t = \Delta p$; airbag e joelho dobrado (mesmo $\Delta p$, mais $\Delta t$); conservação num sistema fechado; colisão elástica, inelástica e perfeitamente inelástica; colisão em uma dimensão; recuo (canhão) e foguete como sistema que começa parado; duas dimensões, conservando em cada componente.
+- **Resultados provados:** $\Delta p_1 = -\Delta p_2$ pela terceira lei, logo $p_1 + p_2$ constante; $v = \frac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$ quando grudam; na elástica, a rapidez de afastamento é igual à de aproximação, e com o alvo parado $u_1 = \frac{m_1 - m_2}{m_1 + m_2} v_1$ e $u_2 = \frac{2 m_1}{m_1 + m_2} v_1$; dois carros iguais de frente equivalem, para cada um, a bater num muro.
+- **História:** Descartes (sem o sinal, já citado em `trabalho_energia`); a pergunta da Royal Society sobre o choque; Huygens (memória de 1668, erros nas regras de Descartes), Wallis e Wren; a Definição II, a segunda lei original e o Corolário III de Newton.
+- **Notação:** $\vec{p}$, $p$ com sinal numa reta; $J$; $u_1$ e $u_2$ para as velocidades depois da colisão; $\Delta p$.
+- **Termos:** quantidade de movimento (momento linear, só citado), impulso, sistema fechado, conservação, colisão elástica, inelástica, perfeitamente inelástica, recuo.
+- **Python:** a função `elastica` conferida pela conservação de $p$ e da energia.
+- **Fora do escopo, deixado para depois:** centro de massa, momento angular, colisões em 3D, a equação do foguete.
