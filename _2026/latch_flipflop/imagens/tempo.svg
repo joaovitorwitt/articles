@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img" font-family="Cambria Math, Cambria, Georgia, serif">
+<title>Diagrama de tempo: o clock sobe três vezes; Q copia o valor de D em cada borda de subida e ignora a mudança de D que acontece com o clock em 1</title>
+<rect width="480" height="260" fill="#fff"/>
+<g fill="none" stroke="#2d3748" stroke-width="2" stroke-linejoin="round">
+<polyline points="70,76 70,76 120,76 120,36 170,36 170,76 270,76 270,36 320,36 320,76 420,76 420,36 470,36"/>
+<polyline points="70,156 70,156 95,156 95,116 145,116 145,156 345,156 345,116 470,116"/>
+<polyline points="70,236 70,236 120,236 120,196 270,196 270,236 420,236 420,196 470,196"/>
+<g stroke-dasharray="5 5" stroke="#2b6cb0" stroke-width="1.5"><polyline points="120,20 120,250"/><polyline points="270,20 270,250"/><polyline points="420,20 420,250"/></g>
+<g fill="#2d3748" stroke="none"><text x="8" y="62" text-anchor="start" font-size="18" font-style="italic">CLK</text><text x="8" y="142" text-anchor="start" font-size="18" font-style="italic">D</text><text x="8" y="222" text-anchor="start" font-size="18" font-style="italic">Q</text></g>
+</g>
+</svg>
