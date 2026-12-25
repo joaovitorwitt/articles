@@ -5,16 +5,16 @@ descricao: "Em 1936, Turing provou que nenhum programa decide se outro vai parar
 serie: computacao
 ordem: 11
 tags: [ciência da computação]
-requisitos: [o-que-uma-catraca-consegue-lembrar-automatos-finitos, como-o-site-sabe-que-isso-parece-um-email-linguagens-regulares-e-expressoes-regulares, o-que-uma-cpu-faz-quando-voce-escreve-a-b-c-instrucoes-e-o-ciclo-de-busca]
-data: ""
-status: em-revisao
+requisitos: [o-que-uma-catraca-consegue-lembrar-automatos-finitos, quais-cartas-voce-precisa-virar-logica-e-tabelas-verdade, como-o-site-sabe-que-isso-parece-um-email-linguagens-regulares-e-expressoes-regulares, o-que-uma-cpu-faz-quando-voce-escreve-a-b-c-instrucoes-e-o-ciclo-de-busca]
+data: "2027-03-22"
+status: pronto
 ---
 
 Você roda o programa e a tela congela. A ventoinha acelera, o cursor não mexe, e você descobre, tarde demais, que escreveu um laço que nunca termina.
 
 Seria ótimo ter um verificador para isso. Você entrega o código a ele, e ele responde "este programa para" ou "este programa fica rodando para sempre", sem rodar nada. Editores já avisam de variável sem uso e de parêntese aberto. Por que não avisariam disso?
 
-A resposta é que esse verificador não existe, e não é questão de ninguém ter conseguido ainda. Em 1936, o inglês Alan Turing provou que ele **não pode** existir, qualquer que seja o computador e por mais tempo que se dê a ele. A prova cabe numa página, e vamos segui-la.
+A resposta é que esse verificador não existe, e não é questão de ninguém ter conseguido ainda. Em 1936, o inglês Alan Turing provou o primeiro resultado desse tipo, e dele sai que esse verificador **não pode** existir, qualquer que seja o computador e por mais tempo que se dê a ele. A prova cabe numa página, e vamos segui-la na forma que se ensina hoje (mais adiante, uma nota conta em que ela difere da original).
 
 Para chegar lá, precisamos de duas coisas. A primeira é uma máquina simples o bastante para a gente raciocinar sobre ela, e poderosa o bastante para ser, a rigor, qualquer computador. A segunda é um truque de lógica, o de um programa que se pergunta sobre si mesmo. No fim, uma máquina de Turing escrita em Python vai rodar de verdade, e o mesmo Python vai nos mostrar onde o verificador desaba.
 
@@ -24,13 +24,13 @@ Então pegue papel e caneta, e vamos lá.
 
 A pergunta de Turing não nasceu da informática, que ainda nem existia. Nasceu da lógica.
 
-Em 1928, David Hilbert e Ackermann chamaram de "problema principal da lógica matemática" o *Entscheidungsproblem*, palavra alemã para "problema de decisão". A pergunta era: dá para escrever um método mecânico que, recebendo **qualquer** fórmula da lógica de primeira ordem (a lógica com "para todo" e "existe"), diga se ela é demonstrável ou não? Eles esperavam que sim. Escreveram que um tratamento sistemático e, por assim dizer, "computacional" das fórmulas era de se esperar.
+Em 1928, David Hilbert e seu assistente Ackermann chamaram de "problema principal da lógica matemática" o *Entscheidungsproblem*, palavra alemã para "problema de decisão". A pergunta era: dá para escrever um método mecânico que, recebendo **qualquer** fórmula da lógica de primeira ordem (a lógica com "para todo" e "existe"), diga se ela é demonstrável ou não? Eles esperavam que sim. Escreveram que um tratamento sistemático e, por assim dizer, "computacional" das fórmulas era de se esperar.
 
 Para provar que um método existe, basta mostrá-lo. Para provar que **nenhum** método existe, é preciso saber exatamente o que é um método, e naquela época ninguém sabia dizer isso com precisão matemática. A palavra "algoritmo" era só uma ideia intuitiva.
 
 Em 1936, dois trabalhos independentes deram a definição que faltava. O americano Alonzo Church usou um sistema de notação chamado cálculo lambda. Turing, que estudava em Cambridge, imaginou uma máquina. Os dois chegaram à mesma conclusão: o método que Hilbert queria não existe.
 
-O artigo de Turing, *On Computable Numbers, with an Application to the Entscheidungsproblem*, traz no alto as datas: recebido em 28 de maio de 1936, lido em 12 de novembro. Publicá-lo não foi simples. O resultado de Church já tinha saído, e Max Newman, de Cambridge, precisou defender que as duas abordagens eram diferentes o bastante para justificar um segundo artigo. Turing foi então estudar em Princeton, sob orientação do próprio Church, que, aliás, batizou a máquina: numa resenha de 1937, chamou-a de "máquina de Turing".
+O artigo de Turing, *On Computable Numbers, with an Application to the Entscheidungsproblem*, traz no alto as datas: recebido em 28 de maio de 1936, lido em 12 de novembro. Publicá-lo não foi simples. O resultado de Church já tinha saído, e Max Newman, de Cambridge, precisou defender que as duas abordagens eram diferentes o bastante para justificar um segundo artigo. Das conversas com Church, Turing acabou indo estudar em Princeton, sob a orientação dele, que, aliás, batizou a máquina: numa resenha de 1937, chamou-a de "máquina de Turing".
 
 ## A máquina
 
@@ -46,11 +46,13 @@ A fita é uma fileira de casas, cada uma com um símbolo. O que a máquina não 
 
 ![Fita com os símbolos X, 0, Y, 1 e brancos, e a cabeça sobre a segunda casa, no estado q0](imagens/fita.svg)
 
+A figura mostra a fita no meio de um trabalho, o da próxima seção: a máquina já riscou um zero e um um, e voltou a $q_0$.
+
 A cada passo, a máquina olha o estado $q$ e o símbolo $s$ da casa sob a cabeça e consulta a **tabela de transição**, que diz três coisas: qual símbolo $s'$ escrever no lugar de $s$, para onde a cabeça anda (para a esquerda, $E$, ou para a direita, $D$) e qual o novo estado $q'$. Em símbolos:
 
 $$\delta(q, s) = (s',\ M,\ q')$$
 
-onde $M$ é $E$ ou $D$. É o mesmo $\delta$ do autômato finito, agora com uma saída a mais. Dois estados são especiais: **aceita** e **rejeita**. Ao chegar a um deles, a máquina para. Se nunca chegar, ela roda para sempre. E se a cabeça tentar sair pela esquerda da primeira casa, fica onde está.
+onde $M$ é $E$ ou $D$. É o mesmo $\delta$ do autômato finito, agora com duas saídas a mais, o símbolo escrito e a direção. Dois estados são especiais: **aceita** e **rejeita**. Ao chegar a um deles, a máquina para. (Essa é a versão dos livros de hoje. A de Turing, de 1936, era um pouco diferente, mas equivalente.) Se nunca chegar, ela roda para sempre. E se a cabeça tentar sair pela esquerda da primeira casa, fica onde está.
 
 ## Contar zeros e uns
 
@@ -127,7 +129,7 @@ q3      XY[_]
 ('aceita', 'XY', 5)
 ```
 
-Repare no vaivém: a cabeça vai até o um, volta ao último zero riscado e recomeça. Para $n = 1, 2, 3$, são $5$, $13$ e $25$ passos. O número de passos cresce com o quadrado de $n$, porque a cabeça faz $n$ viagens de ida e volta pela palavra. Um autômato gastaria $n$ passos, mas não acertaria nem uma vez.
+Repare no vaivém: a cabeça vai até o um, volta ao último zero riscado e recomeça. Para $n = 1, 2, 3$, são $5$, $13$ e $25$ passos. O número de passos cresce com o quadrado de $n$, porque a cabeça faz $n$ viagens de ida e volta pela palavra. Um autômato gastaria um passo por símbolo, $2n$ no total, mas erraria alguma palavra, por maior que fosse.
 
 Um segundo exemplo, mais curto, mostra a máquina **calculando**, e não só respondendo "sim" ou "não". Vamos somar em **unário**, em que o número $n$ se escreve com $n$ uns: $2$ é `11` e $3$ é `111`. Para somar `11+111`, a máquina troca o `+` por `1`, junta os dois blocos e apaga um `1` do fim, para compensar o que acabou de escrever.
 
@@ -141,13 +143,13 @@ Um segundo exemplo, mais curto, mostra a máquina **calculando**, e não só res
 ('aceita', '11111', 8)
 ```
 
-O resultado fica na fita: cinco uns, $2 + 3 = 5$.
+O resultado fica na fita: cinco uns, $2 + 3 = 5$. Aqui, `aceita` só quer dizer que a máquina terminou.
 
 ## A máquina que "é" o computador
 
 Isso parece pouco para um computador. Sem memória de acesso aleatório, sem aritmética, só uma fita e vaivém. Mas a afirmação central da teoria é que **nada mais é preciso**. O que se consegue calcular por um método passo a passo, desses que se descrevem com exatidão, uma máquina de Turing também calcula. É a **tese de Church-Turing**.
 
-Ela vem de duas fontes. Turing mostrou que a máquina dele equivale ao cálculo lambda de Church: o que um dos modelos calcula, o outro também. Church e Kleene tinham mostrado que o cálculo lambda equivale às *funções recursivas*, a terceira definição da época, bastante associada a Kurt Gödel. Três caminhos diferentes, a mesma classe de funções. E as variantes da própria máquina, como uma fita infinita dos dois lados ou só dois símbolos, também calculam nem mais nem menos que a original.
+A tese tem várias raízes. Turing mostrou que a máquina dele equivale ao cálculo lambda de Church: o que um dos modelos calcula, o outro também. Church e Kleene tinham mostrado que o cálculo lambda equivale às *funções recursivas*, um terceiro modelo, bastante associado a Kurt Gödel. (São dois nomes que aqui servem só como nomes: não vamos usá-los.) Três caminhos diferentes, a mesma classe de funções. E as variantes da própria máquina, como uma fita infinita dos dois lados ou só dois símbolos, também calculam nem mais nem menos que a original.
 
 Repare que é uma **tese**, e não um teorema. "Algoritmo", no sentido intuitivo, não tem definição matemática, e sem ela não há o que provar. O que se pode provar são as equivalências entre os modelos precisos. A tese diz que o conceito intuitivo coincide com eles. Gödel não se convenceu com a proposta de Church e, segundo Kleene, só aceitou a tese depois de ver a formulação de Turing.
 
@@ -157,9 +159,9 @@ A tese não diz que o seu computador é uma máquina de Turing, e sim que uma m�
 
 Quantas máquinas de Turing existem? Uma para cada tabela, e cada tabela é uma lista finita de linhas de texto. Isso sugere uma ideia: a tabela também pode ser escrita **na fita**, como dado, e uma segunda máquina pode lê-la e imitar o que a primeira faria.
 
-Foi o que Turing fez na seção 6 do artigo. Ele mostra que é possível inventar "uma única máquina que pode ser usada para calcular qualquer sequência calculável": basta escrever no início da fita a descrição da máquina que se quer imitar. A máquina universal então calcula o mesmo que ela. Para escrever uma tabela como dado, Turing a codificou em letras e depois em um número, o **número de descrição**.
+Foi o que Turing fez na seção 6 do artigo. Ele mostra, em tradução livre, que é possível inventar "uma única máquina que pode ser usada para calcular qualquer sequência calculável": basta escrever no início da fita a descrição da máquina que se quer imitar. A máquina universal então calcula o mesmo que ela. Para escrever uma tabela como dado, Turing a codificou em letras e depois em um número, o **número de descrição**.
 
-Você já tem uma máquina universal em casa. A função `rodar` que escrevemos recebe a tabela como argumento. Basta uma função que converta o texto de uma tabela para o dicionário:
+Você já tem algo parecido em casa. A função `rodar` que escrevemos recebe a tabela como argumento, e faz o papel da máquina universal. (A de Turing é uma tabela que lê a descrição na fita; o `rodar` é um programa em Python, mas, pela tese de Church-Turing, o que ele faz também cabe numa tabela.) Basta uma função que converta o texto de uma tabela para o dicionário:
 
 ```python
 >>> def carregar(descricao):
@@ -185,11 +187,11 @@ Guarde essa ideia, porque é ela que torna a pergunta do começo precisa: se um 
 
 ## O problema da parada
 
-Vamos precisar dar nome à pergunta. O **problema da parada** é este: dado um programa $p$ e uma entrada $x$, decidir se $p$ **para** (termina em algum momento) quando rodado com $x$, ou se **trava** (fica num laço para sempre). Em Python, queremos uma função `para(p, x)` que sempre responda `True` ou `False`, e sempre acerte.
+Vamos precisar dar nome à pergunta. O **problema da parada** é este: dado um programa $p$ e uma entrada $x$, decidir se $p$ **para** (termina em algum momento) quando rodado com $x$, ou se **trava** (fica num laço para sempre). Em Python, queremos uma função `para(p, x)` que sempre responda `True` ou `False`, sempre acerte e termine sempre, sem ficar pensando para sempre.
 
 Há casos fáceis. Um programa que só imprime uma frase para. Um `while True: pass` trava. A pergunta é se existe **uma** função que acerte para **todo** programa e **toda** entrada, inclusive os programas esquisitos.
 
-Vamos supor que existe, e chegar a um absurdo, como na prova de que $\sqrt{2}$ é irracional. Suponha que a função `para(p, x)` exista. Se existe, podemos usá-la para escrever outro programa:
+Vamos supor que existe, e chegar a um absurdo, numa prova por absurdo como as do [artigo de lógica](/articles/quais-cartas-voce-precisa-virar-logica-e-tabelas-verdade). Suponha que a função `para(p, x)` exista. Se existe, podemos usá-la para escrever outro programa:
 
 ```text
 def contrario(p):
@@ -215,7 +217,7 @@ Por que isso se chama diagonalização? Imagine uma tabela infinita. Cada linha 
 
 Na figura, a linha de $C$ tem o oposto da diagonal em cada coluna. Ela difere de $P_1$ na primeira casa, de $P_2$ na segunda, e assim por diante. Sobra a casa onde $C$ encontra $C$: ali o valor teria de ser o oposto dele mesmo, e não há tal valor.
 
-A diagonalização é uma técnica descoberta por Georg Cantor, que a usou para comparar o tamanho de conjuntos infinitos. Turing a aplicou na seção 8 do artigo de 1936, à lista das sequências calculáveis. O problema que ele resolveu ali não é exatamente o da parada: trata de máquinas que escrevem uma quantidade infinita de zeros e uns, e a *Stanford Encyclopedia of Philosophy* o descreve como muito próximo do problema da parada. A prova em forma de programa, como a de cima, é uma variante informal que Christopher Strachey publicou numa carta de 1965, "An Impossible Program".
+A diagonalização é uma técnica descoberta por Georg Cantor, que a usou para comparar o tamanho de conjuntos infinitos. Turing a aplicou na seção 8 do artigo de 1936, à lista das sequências calculáveis. O problema que ele resolveu ali não é o da parada: é o de decidir se uma máquina escreve uma quantidade infinita de zeros e uns. A *Stanford Encyclopedia of Philosophy* observa que ele não é bem o da parada, mas que um problema aparentado, derivado dele, está muito próximo. A prova em forma de programa, como a de cima, é uma variante informal que Christopher Strachey publicou numa carta de 1965, "An Impossible Program".
 
 ## O que "não dá" quer dizer
 
@@ -223,7 +225,7 @@ A diagonalização é uma técnica descoberta por Georg Cantor, que a usou para 
 
 **Não é falta de potência.** Nenhum computador mais rápido, nem com mais memória, nem com uma linguagem melhor resolve. A prova não olha para o hardware: vale para qualquer coisa que se comporte como uma máquina de Turing, e, pela tese de Church-Turing, é isso que um procedimento passo a passo é. O problema da parada é, nas palavras de Sipser, uma limitação de computadores "de uma maneira muito fundamental".
 
-**Não é "ninguém achou ainda".** Há problemas em aberto, como a conjectura de Goldbach, que afirma que todo número par maior ou igual a $4$ é a soma de dois primos. Ninguém sabe se ela é verdadeira. Aqui, um programa de poucas linhas procura o primeiro contraexemplo:
+**Seria poderoso demais para existir.** Há problemas em aberto, como a conjectura de Goldbach, que afirma que todo número par maior ou igual a $4$ é a soma de dois primos. Ninguém sabe se ela é verdadeira. Um programa de poucas linhas procura o primeiro contraexemplo, usando `eh_primo`, uma função que diz se um número é primo:
 
 ```text
 def busca_goldbach(entrada):
@@ -234,9 +236,9 @@ def busca_goldbach(entrada):
         n += 2
 ```
 
-Esse programa **para** exatamente quando a conjectura é falsa. Logo, se `para` existisse, uma única chamada, `para(busca_goldbach, 0)`, resolveria a conjectura de uma vez. É um bom indício de que um verificador tão poderoso não podia existir, e a prova de Turing confirma.
+Esse programa **para** exatamente quando a conjectura é falsa. Logo, se `para` existisse, uma única chamada, `para(busca_goldbach, 0)`, resolveria a conjectura de uma vez. Já dá para desconfiar que `para` é pedir demais, e a prova de Turing confirma.
 
-**Não é "nunca dá para saber de nenhum programa".** `print("oi")` para, e `while True: pass` trava, e saber isso é fácil. O que não existe é um método geral que acerte todos. Existem verificadores que respondem "para", "trava" ou "não sei", e eles são úteis. Só não existe um que nunca diga "não sei".
+**Não é "nunca dá para saber de nenhum programa".** `print("oi")` para, e `while True: pass` trava, e saber isso é fácil. O que não existe é um método geral que acerte todos. Um verificador que responde "para", "trava" ou "não sei" é possível (o `max_passos` do nosso simulador é um, como vamos ver). O que não existe é um que nunca diga "não sei".
 
 **Esperar não resolve.** Há uma assimetria aqui. Para saber se um programa para, basta rodá-lo: se parar, a resposta é "sim". O que não dá para fazer é responder "não". Você pode esperar mil passos, um milhão, e nada garante que o próximo não seria o último. No nosso simulador, é o que o `max_passos` faz: desiste depois de um tempo.
 
@@ -262,7 +264,7 @@ A mesma limitação aparece em outros problemas, e vale a pena saber disso. Mich
 | Máquina de Turing | estados, fita infinita e uma cabeça que lê, escreve e anda; a tabela $\delta(q, s) = (s', M, q')$ diz o que fazer |
 | Tese de Church-Turing | o que um procedimento passo a passo calcula, uma máquina de Turing também calcula (é uma tese, não um teorema) |
 | Máquina universal | uma máquina que lê a tabela de outra como dado e a imita; é a ideia do programa armazenado |
-| Problema da parada | decidir se um programa para com uma entrada; Turing provou, em 1936, que nenhum programa o resolve |
+| Problema da parada | decidir se um programa para com uma entrada; Turing provou, em 1936, um resultado muito próximo; a prova que seguimos é a de hoje |
 | Diagonalização | construir um objeto que difere de cada item da lista na casa da diagonal |
 
 ## Exercícios
@@ -276,7 +278,7 @@ A mesma limitação aparece em outros problemas, e vale a pena saber disso. Mich
 2. Quantos passos a máquina `zeros_e_uns` dá com a palavra `00001111`? Antes de rodar, tente adivinhar pela sequência $5$, $13$, $25$ de $n = 1, 2, 3$.
 
    ::: resposta
-   Os saltos entre um valor e o seguinte são $8$ e $12$, e o próximo é $16$, de modo que para $n = 4$ a conta dá $25 + 16 = 41$ passos. É isso que o simulador devolve: `rodar(zeros_e_uns, "00001111")` termina em `('aceita', 'XXXXYYYY', 41)`. A fórmula que fecha com todos os valores é $2n^2 + 2n + 1$.
+   Os saltos entre um valor e o seguinte são $8$ e $12$, e o próximo é $16$, de modo que para $n = 4$ a conta dá $25 + 16 = 41$ passos. É isso que o simulador devolve: `rodar(zeros_e_uns, "00001111")` termina em `('aceita', 'XXXXYYYY', 41)`. Uma fórmula que concorda com os quatro valores, e com o simulador até $n = 39$, é $2n^2 + 2n + 1$.
    :::
 
 3. Escreva a tabela de uma máquina que, dada uma fila de `1`s, acrescenta mais um `1` no fim. Teste com `111`.
@@ -310,9 +312,9 @@ A mesma limitação aparece em outros problemas, e vale a pena saber disso. Mich
 
 A pergunta do começo era se existe um programa que diga se outro programa trava. Não existe, e a razão não está no hardware nem na pressa. Está em que um programa pode receber a si mesmo como entrada, e quem tentar prever o comportamento dele sempre pode ser contrariado por um programa que faz o oposto da previsão.
 
-Do autômato finito à máquina de Turing, ganhamos fita infinita, e com ela a força de calcular tudo o que um computador calcula. Pagamos com a certeza: perdemos a garantia de que a máquina para, e a de que alguém consegue dizer, de fora, se ela vai parar.
+Do autômato finito à máquina de Turing, ganhamos fita infinita, e com ela a força de calcular tudo o que um computador calcula. Pagamos com a certeza: perdemos a garantia de que a máquina para, e ninguém consegue dizer de fora, para todas elas, se vão parar.
 
-O que sobra a seguir é uma pergunta mais fina. Entre os problemas que um programa **resolve**, quais ele resolve em um tempo razoável? É essa pergunta, e não a de saber se existe uma solução, que ocupa grande parte da teoria da computação daqui para a frente.
+O que sobra a seguir é uma pergunta mais fina. Entre os problemas que um programa **resolve**, quais ele resolve em um tempo razoável? Essa pergunta, a da complexidade, fica para outra hora.
 
 Até a próxima!
 

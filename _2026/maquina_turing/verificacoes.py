@@ -99,7 +99,7 @@ def test_exercicio_5_laco():
     assert rodar(laco, "", max_passos=1_000_000) is None
 
 
-def test_exercicio_4_autômato_sempre_para():
+def test_exercicio_4_automato_sempre_para():
     """Um autômato finito gasta um passo por símbolo: n passos para n símbolos."""
     delta = {("a", "0"): "b", ("a", "1"): "a", ("b", "0"): "a", ("b", "1"): "b"}
     for tamanho in range(8):
@@ -133,12 +133,15 @@ def test_diagonal_derrota_qualquer_verificador():
     candidatos = [
         lambda p, x: True,
         lambda p, x: False,
-        lambda p, x: "while True" not in p,
-        lambda p, x: len(p) % 2 == 0,
+        lambda p, x: "while True" not in repr(p),
+        lambda p, x: p is x,
     ]
     for para in candidatos:
-        # o texto de 'contrario' depende do candidato; o que importa é o que ele faz com a previsão
-        texto = "contrario"
-        previsao = para(texto, texto)
-        comportamento_real = "trava" if previsao else "para"
-        assert (comportamento_real == "para") != previsao
+
+        def contrario(p, para=para):
+            """Devolve o que o programa faria: 'trava' se a previsão é que p(p) para."""
+            return "trava" if para(p, p) else "para"
+
+        previsao = para(contrario, contrario)
+        real = contrario(contrario) == "para"
+        assert previsao != real
