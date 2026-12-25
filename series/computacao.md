@@ -21,6 +21,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 11 | Existe um programa que descobre se outro programa trava? A máquina de Turing e o que nenhum programa resolve ([#97](https://github.com/joaovitorwitt/articles/issues/97)) | `_2026/maquina_turing` |
 | 12 | Pare de estudar programação (e comece a construir) ([#76](https://github.com/joaovitorwitt/articles/issues/76)), avulso | `_2026/pare_estudar` |
 | 13 | O mito do desenvolvedor 10x: de onde vem o número ([#77](https://github.com/joaovitorwitt/articles/issues/77)), avulso | `_2026/mito_10x` |
+| 14 | Código que se explica sozinho: nomes, comentários, commits e documentação ([#78](https://github.com/joaovitorwitt/articles/issues/78)), avulso | `_2026/codigo_legivel` |
 
 ## O que cada artigo apresentou
 
@@ -152,3 +153,13 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Termos:** desenvolvedor 10x, online e offline, razão entre extremos, percentil, mediana, coeficiente de variação, desvio padrão, assimétrica à direita, lognormal, regressão à média.
 - **Python:** `NormalDist().inv_cdf`, `exp` e `log` de `math`.
 - **Fora do escopo, deixado para depois:** outras métricas de produtividade (DORA, SPACE em detalhe), efeito de IA na produtividade, teste de habilidade em recrutamento.
+
+### 14. Código que se explica sozinho: nomes, comentários, commits e documentação (`_2026/codigo_legivel`)
+
+- **Conceitos:** o leitor do código (SICP: programas escritos para pessoas lerem); nomes que dizem o que a coisa é, com unidade e no padrão da linguagem (PEP 8); comentário que explica o porquê e não o quê, número mágico e constante nomeada; docstring (PEP 257); mensagem de commit (assunto de até 50 caracteres, linha em branco, corpo com o quê e o porquê); Conventional Commits 1.0.0 (`tipo(escopo): descrição`, `feat`, `fix`, `!` e `BREAKING CHANGE`, tipos do Angular como `perf` e `refactor`, relação com o versionamento semântico); README mínimo; testes e doctest como documentação.
+- **Resultados justificados:** a função renomeada `total_do_pedido([(50, 2), (20, 1)], 10)` dá $108{,}0$ (soma $120$, desconto de $10\%$); `desconto(200, 25)` dá $150{,}0$.
+- **História:** só a frase do prefácio da primeira edição de SICP; nenhuma data histórica.
+- **Notação:** nenhuma nova; nomes e código em `monoespaçado`.
+- **Termos:** docstring, número mágico, commit, assunto e corpo da mensagem, Conventional Commits, escopo, versionamento semântico, README, doctest, teste de regressão.
+- **Python:** `def`, `for` com desempacotamento de par, `sum` com expressão geradora, `__doc__`, `doctest`, `assert`.
+- **Fora do escopo, deixado para depois:** padrões de projeto, revisão de código, documentação de API gerada por ferramentas, ADRs.
