@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<rect width="1920" height="1080" fill="#000"/>
+<path d="M600,300 H800 M960,300 H1320 V680 H600 V520 M600,440 V300" stroke="#fff" stroke-width="4" fill="none"/>
+<path d="M800,300 L830,250 L880,350 L930,250 L960,300" stroke="#fff" stroke-width="4" fill="none" stroke-linejoin="miter"/>
+<path d="M540,440 H660" stroke="#fff" stroke-width="4"/><path d="M570,520 H630" stroke="#fff" stroke-width="4"/>
+<text x="960" y="880" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="150" text-anchor="middle" font-style="italic">V = R · I</text>
+</svg>

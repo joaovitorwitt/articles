@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340">
+<rect width="440" height="340" fill="#000"/>
+<path d="M70,300 V20" stroke="#fff" stroke-width="3"/><path d="M70,12 L63,28 L77,28 Z" fill="#fff"/>
+<path d="M70,300 H420" stroke="#fff" stroke-width="3"/><path d="M428,300 L412,293 L412,307 Z" fill="#fff"/>
+<text x="84" y="24" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="18" font-style="italic">V (volts)</text>
+<text x="428" y="330" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="18" font-style="italic" text-anchor="end">I (amperes)</text>
+<path d="M70,300 L350,40" stroke="#fff" stroke-width="3"/>
+<path d="M70,300 L196,40" stroke="#fff" stroke-width="3"/>
+<path d="M70,128 H162 V300" stroke="#fff" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+<circle cx="162" cy="128" r="5" fill="#fff"/>
+<text x="62" y="134" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="16" text-anchor="end">8</text>
+<text x="162" y="322" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="16" text-anchor="middle">2</text>
+<text x="206" y="62" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="18" font-style="italic">R = 4 Ω</text>
+<text x="358" y="62" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="18" font-style="italic">R = 2 Ω</text>
+</svg>
