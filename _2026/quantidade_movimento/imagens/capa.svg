@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<rect width="1920" height="1080" fill="#000"/>
+<rect x="380" y="330" width="320" height="190" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="1220" y="330" width="320" height="190" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M740,425 H880" stroke="#fff" stroke-width="4"/><path d="M920,425 L870,398 L870,452 Z" fill="#fff"/>
+<path d="M1180,425 H1040" stroke="#fff" stroke-width="4"/><path d="M1000,425 L1050,398 L1050,452 Z" fill="#fff"/>
+<text x="960" y="790" font-family="Cambria Math, Cambria, serif" fill="#fff" font-size="150" text-anchor="middle" font-style="italic">p₁ + p₂ = 0</text>
+</svg>
