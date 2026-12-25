@@ -16,6 +16,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 6 | Dois carros de frente ou um carro no muro: qual batida é pior? Quantidade de movimento e colisões ([#88](https://github.com/joaovitorwitt/articles/issues/88)) | `_2026/quantidade_movimento` |
 | 7 | Por que a lâmpada acende na hora se os elétrons quase não andam? Carga, corrente, tensão e a lei de Ohm ([#91](https://github.com/joaovitorwitt/articles/issues/91)) | `_2026/eletricidade` |
 | 8 | A Lua está caindo? Movimento circular e gravitação universal ([#95](https://github.com/joaovitorwitt/articles/issues/95)) | `_2026/gravitacao` |
+| 9 | Qual é a nota da humanidade na escala de Kardashev? A conta da energia até as estrelas ([#82](https://github.com/joaovitorwitt/articles/issues/82), avulso) | `_2026/kardashev` |
 
 ## O que cada artigo apresentou
 
@@ -103,3 +104,15 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Valores que o artigo fixou:** $G = 6{,}674\,30 \times 10^{-11}\ \text{N} \cdot \text{m}^2/\text{kg}^2$ (CODATA 2022); $GM_T = 3{,}986 \times 10^{14}\ \text{m}^3/\text{s}^2$; raio médio da Terra $6371\ \text{km}$; Lua a $384\,400\ \text{km}$ com período de $27{,}3217$ dias; Estação Espacial a $400\ \text{km}$ (faixa de $370$ a $460\ \text{km}$ da NASA), $7{,}67\ \text{km/s}$ e $92{,}4$ minutos.
 - **Python:** a função `orbita(r)`, com a Estação Espacial e a Lua.
 - **Fora do escopo, deixado para depois:** órbitas elípticas, energia orbital e velocidade de escape, a energia potencial gravitacional a grandes distâncias, relatividade geral, três corpos.
+
+### 9. Qual é a nota da humanidade na escala de Kardashev? A conta da energia até as estrelas (`_2026/kardashev`)
+
+- **Conceitos:** a escala de Kardashev (1964) e seus três tipos; potência como energia por segundo, aplicada ao consumo mundial; a interpolação logarítmica de Sagan $K = \frac{\log P_{\text{ot}} - 6}{10}$ e a nota da humanidade ($0{,}73$ em 2025); escala logarítmica (de $0{,}73$ a $1$ são $\approx 525$ vezes a potência); luz do Sol interceptada pela Terra; crescimento exponencial com taxa fixa e o tempo até $K = 1$ (extrapolação, não previsão); tipos II e III, esferas (enxames) de Dyson; energia cinética para ir às estrelas, a Estação Espacial a $15\%$ da velocidade da luz e a sonda de um grama do Breakthrough Starshot; correção relativística só citada.
+- **Resultados deduzidos:** $P_{\text{ot}} \approx 1{,}9 \times 10^{13}\ \text{W}$ a partir de $600{,}3$ EJ; $1361 \cdot \pi R^2 \approx 1{,}74 \times 10^{17}\ \text{W}$; $t = \frac{\log 525}{\log(1 + r)}$; $E_c \approx 4{,}2 \times 10^{20}\ \text{J}$ para a estação (cerca de $70\%$ do consumo mundial de um ano, $11{,}6$ horas de potência $K = 1$).
+- **História:** Kardashev (1964); Dyson (1960) e a busca no infravermelho; Sagan; a Voyager 1 e o dia-luz (18/11/2026).
+- **Notação:** $K$ para a nota; $P_{\text{ot}}$ para a potência; $\log$ na base $10$ (primeira aparição na trilha de física, avisado no texto).
+- **Termos:** escala de Kardashev, tipo I, II e III, nota $K$, logaritmo (só como expoente da potência de dez), dia-luz, energia primária, esfera de Dyson, limite de luminosidade.
+- **Valores que o artigo fixou:** $600{,}3$ EJ em 2025 (Energy Institute, via IEEJ); $1361\ \text{W/m}^2$, $3{,}828 \times 10^{26}\ \text{W}$ e $6{,}3781 \times 10^6\ \text{m}$ (IAU 2015); $17{,}0\ \text{km/s}$ da Voyager 1; Proxima Centauri a $1{,}3008\ \text{pc}$ ($\approx 4{,}24$ anos-luz); massa da ISS $419\,725\ \text{kg}$.
+- **Python:** a função `kardashev(potencia)`.
+- **Fora do escopo, deixado para depois:** exponencial e logaritmo em geral, relatividade, propulsão de foguetes, a equação de Drake e o paradoxo de Fermi.
+
