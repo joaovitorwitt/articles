@@ -120,6 +120,7 @@ No celular a figura fica com cerca de 360 px de largura, e nenhuma letra pode pa
 - Circuitos sequenciais: **latch** (SR e D) e **flip-flop** (D) sem tradução; entradas $S$, $R$, $D$, $E$ e $\text{CLK}$; saídas $Q$ e $\neg Q$; nas tabelas, $Q$ é o valor antes e $Q'$ o valor depois; **borda de subida**, **mestre** e **escravo**, **registrador**, **contador**. *(Origem: latch_flipflop, v1)*
 - Combinatória: fatorial $n!$, arranjo $A(n, k)$ e combinação $\binom{n}{k}$ ("$n$ escolhe $k$"), nunca $C(n, k)$ no texto; **princípio multiplicativo** e **princípio aditivo**; **permutação** para ordenar todos os itens. *(Origem: combinatoria, v1)*
 - CPU: **instrução**, **operando**, **flag** (a $Z$), **contador de programa** (PC) e **ULA**; registradores $R0$ a $R15$ em itálico; instruções ARM em `código` (`ADD R0, R0, R1`), com $Rd$, $Rn$, $Rm$ no texto e $R_d$, $R_n$ nos campos da instrução; hexadecimal de máquina `0x...` em código e `\text{0x..}` dentro de fórmulas. *(Origem: cpu, v1)*
+- Probabilidade: espaço amostral $S$, $n(E)$ para o número de elementos de um evento, $P(E)$, complemento $\overline{E}$, condicional $P(A \mid B)$ (a barra lê-se "dado que", avisando que não é a de divisibilidade), $E \cap F$ e $E \cup F$ para "e" e "ou"; **eventos mutuamente exclusivos** e **independentes** nunca confundidos. *(Origem: probabilidade, v1)*
 
 ## Números e unidades
 
