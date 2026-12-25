@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Círculo de raio 1 com um ponto no segundo quadrante: abscissa é o cosseno, ordenada é o seno</title>
+  <rect width="480" height="480" fill="#ffffff"/>
+  <line x1="35" y1="250" x2="446.0" y2="250.0" stroke="#2d3748" stroke-width="2"/>
+  <path d="M455,250 L446.0,254.5 L446.0,245.5 Z" fill="#2d3748"/>
+  <line x1="240" y1="455" x2="240.0" y2="44.0" stroke="#2d3748" stroke-width="2"/>
+  <path d="M240,35 L244.5,44.0 L235.5,44.0 Z" fill="#2d3748"/>
+  <circle cx="240" cy="250" r="170" fill="none" stroke="#a0aec0" stroke-width="2"/>
+  <line x1="240" y1="250" x2="119.8" y2="129.8" stroke="#2d3748" stroke-width="3"/>
+  <line x1="119.8" y1="129.8" x2="119.8" y2="250" stroke="#c05621" stroke-width="3" stroke-dasharray="6 4"/>
+  <line x1="119.8" y1="250" x2="240" y2="250" stroke="#2b6cb0" stroke-width="4"/>
+  <polyline points="280.0,250.0 279.7,245.3 278.9,240.7 277.5,236.2 275.6,231.8 273.3,227.8 270.4,224.0 267.2,220.6 263.5,217.6 259.5,215.1 255.3,213.0 250.9,211.5 246.3,210.5 241.6,210.0 236.9,210.1 232.2,210.8 227.6,212.0 223.3,213.7 219.1,215.9 215.2,218.6 211.7,221.7" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <circle cx="119.8" cy="129.8" r="5" fill="#2d3748"/>
+  <text x="292" y="214" font-size="19" fill="#2d3748" text-anchor="middle" font-style="italic">θ</text>
+  <text x="149.79184719828692" y="115.79184719828692" font-size="16" fill="#2d3748" text-anchor="end" >(cos θ, sen θ)</text>
+  <text x="402" y="272" font-size="17" fill="#2d3748" text-anchor="middle" >1</text>
+  <text x="162" y="272" font-size="16" fill="#2b6cb0" text-anchor="middle" >cos θ</text>
+  <text x="109.79184719828693" y="194.89592359914346" font-size="16" fill="#c05621" text-anchor="end" >sen θ</text>
+  <text x="445" y="272" font-size="17" fill="#2d3748" text-anchor="middle" font-style="italic">x</text>
+  <text x="254" y="45" font-size="17" fill="#2d3748" text-anchor="start" font-style="italic">y</text>
+  <text x="290" y="135" font-size="19" fill="#a0aec0" text-anchor="middle" >I</text>
+  <text x="190" y="135" font-size="19" fill="#a0aec0" text-anchor="middle" >II</text>
+  <text x="190" y="380" font-size="19" fill="#a0aec0" text-anchor="middle" >III</text>
+  <text x="290" y="380" font-size="19" fill="#a0aec0" text-anchor="middle" >IV</text>
+</svg>
