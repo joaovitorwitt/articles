@@ -61,8 +61,8 @@ MILHAR_COM_PONTO = re.compile(r"(?<![\d.,])[1-9]\d{0,2}(?:(?:\.|\{\.\})\d{3})+(?
 DATA = re.compile(r"(\d{4}-\d{2}-\d{2})(?:[T ]([01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?(?:Z|[+-]\d{2}:?\d{2})?)?")
 LINHA_DA_SERIE = re.compile(r"^\|\s*(\d+)\s*\|.*\|\s*`(_[^`]+)`\s*\|\s*$")
 VIZINHO = re.compile(r"\b(pr[óo]xim[oa]s? artigos?|artigos? (anterior(es)?|passados?))\b", re.IGNORECASE)
-# Sites sem certificado válido: o link http é o único que abre. Conferido em 19/12/2026.
-SEM_HTTPS = ("http://aleph0.clarku.edu/",)
+# Sites sem certificado válido: o link http é o único que abre. Conferido em 19/12/2026 (clarku) e 25/12/2026 (ncl: o https falha na verificação do certificado).
+SEM_HTTPS = ("http://aleph0.clarku.edu/", "http://homepages.cs.ncl.ac.uk/")
 MINIMO_PALAVRAS, MAXIMO_PALAVRAS = 2000, 3500
 # No celular a figura fica com cerca de 360 px de largura, e letra menor que 11 px não se lê.
 LARGURA_CELULAR, MINIMO_LETRA = 360, 11
