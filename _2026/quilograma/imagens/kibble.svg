@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 740" font-family="Cambria, 'Times New Roman', serif" role="img" aria-labelledby="t">
+  <title id="t">Balança de Kibble em dois modos. No modo força, uma massa m pendurada na bobina puxa para baixo com m g e a corrente I faz a bobina subir com B L I. No modo velocidade, sem massa, a bobina sobe com velocidade v e um voltímetro mede a tensão induzida V = B L v.</title>
+  <defs>
+    <marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d3748"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker>
+  </defs>
+  <rect width="480" height="740" fill="#fff"/>
+  <g fill="#2d3748" font-size="20">
+    <text x="16" y="28" font-weight="bold">Modo força</text>
+    <text x="16" y="408" font-weight="bold">Modo velocidade</text>
+  </g>
+  <!-- painel 1 -->
+  <rect x="30" y="90" width="420" height="110" fill="none" stroke="#718096" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="42" y="118" font-size="18" fill="#718096">campo <tspan font-style="italic">B</tspan></text>
+  <rect x="150" y="135" width="180" height="22" rx="4" fill="#edf2f7" stroke="#2d3748" stroke-width="3"/>
+  <text x="240" y="152" font-size="16" fill="#2d3748" text-anchor="middle">bobina</text>
+  <line x1="240" y1="157" x2="240" y2="225" stroke="#2d3748" stroke-width="3"/>
+  <rect x="200" y="225" width="80" height="54" rx="4" fill="#edf2f7" stroke="#2d3748" stroke-width="3"/>
+  <text x="240" y="260" font-size="22" font-style="italic" fill="#2d3748" text-anchor="middle">m</text>
+  <line x1="240" y1="135" x2="240" y2="52" stroke="#c05621" stroke-width="5" marker-end="url(#o)"/>
+  <text x="256" y="72" font-size="20" fill="#c05621"><tspan font-style="italic">B L I</tspan></text>
+  <line x1="240" y1="279" x2="240" y2="345" stroke="#2d3748" stroke-width="5" marker-end="url(#e)"/>
+  <text x="256" y="330" font-size="20" fill="#2d3748"><tspan font-style="italic">m g</tspan></text>
+  <text x="240" y="372" font-size="18" fill="#2d3748" text-anchor="middle">equilíbrio: <tspan font-style="italic">B L I = m g</tspan></text>
+  <!-- painel 2 -->
+  <rect x="30" y="470" width="420" height="110" fill="none" stroke="#718096" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="42" y="498" font-size="18" fill="#718096">campo <tspan font-style="italic">B</tspan></text>
+  <rect x="150" y="515" width="180" height="22" rx="4" fill="#edf2f7" stroke="#2d3748" stroke-width="3"/>
+  <text x="240" y="532" font-size="16" fill="#2d3748" text-anchor="middle">bobina</text>
+  <line x1="240" y1="515" x2="240" y2="432" stroke="#c05621" stroke-width="5" marker-end="url(#o)"/>
+  <text x="256" y="452" font-size="20" fill="#c05621" font-style="italic">v</text>
+  <path d="M330 526H410V600" fill="none" stroke="#2d3748" stroke-width="3"/>
+  <path d="M410 652V700H80V526H150" fill="none" stroke="#2d3748" stroke-width="3"/>
+  <circle cx="410" cy="626" r="26" fill="#fff" stroke="#2d3748" stroke-width="3"/>
+  <text x="410" y="634" font-size="22" font-style="italic" fill="#2d3748" text-anchor="middle">V</text>
+  <text x="240" y="728" font-size="18" fill="#2d3748" text-anchor="middle">tensão induzida: <tspan font-style="italic">V = B L v</tspan></text>
+</svg>
