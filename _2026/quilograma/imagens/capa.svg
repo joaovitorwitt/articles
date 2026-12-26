@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="620" cy="440" rx="150" ry="44"/>
+    <path d="M470 440V650"/>
+    <path d="M770 440V650"/>
+    <path d="M470 650A150 44 0 0 0 770 650"/>
+    <path d="M900 545H1120"/>
+    <path d="M1070 495L1120 545L1070 595"/>
+  </g>
+  <g fill="#fff" font-family="Cambria Math, Cambria, 'Times New Roman', serif" text-anchor="middle">
+    <text x="1380" y="680" font-size="360" font-style="italic">h</text>
+  </g>
+</svg>

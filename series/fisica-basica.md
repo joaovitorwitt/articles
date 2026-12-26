@@ -17,6 +17,7 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 | 7 | Por que a lâmpada acende na hora se os elétrons quase não andam? Carga, corrente, tensão e a lei de Ohm ([#91](https://github.com/joaovitorwitt/articles/issues/91)) | `_2026/eletricidade` |
 | 8 | A Lua está caindo? Movimento circular e gravitação universal ([#95](https://github.com/joaovitorwitt/articles/issues/95)) | `_2026/gravitacao` |
 | 9 | Qual é a nota da humanidade na escala de Kardashev? A conta da energia até as estrelas ([#82](https://github.com/joaovitorwitt/articles/issues/82), avulso) | `_2026/kardashev` |
+| 10 | Como se define um quilograma? Do cilindro de Paris à balança de Kibble ([#83](https://github.com/joaovitorwitt/articles/issues/83), avulso) | `_2026/quilograma` |
 
 ## O que cada artigo apresentou
 
@@ -116,3 +117,11 @@ O revisor usa este arquivo para apontar conceito usado antes de ser apresentado 
 - **Python:** a função `kardashev(potencia)`.
 - **Fora do escopo, deixado para depois:** exponencial e logaritmo em geral, relatividade, propulsão de foguetes, a equação de Drake e o paradoxo de Fermi.
 
+### 10. Como se define um quilograma? Do cilindro de Paris à balança de Kibble (`_2026/quilograma`)
+
+- **Conceitos:** por que um padrão feito de objeto falha (o protótipo é exato por definição; as cópias divergiram, mediana de cerca de $25\ \mu\text{g}$ nas verificações até 1989-1991; a incerteza cresce de $1\ \text{kg}$ para $1\ \text{mg}$); metro e segundo, do meridiano e do dia solar até a luz e o césio; $E = h\nu$ e $E = mc^2$ ligando massa a $h$; a unidade de $h$ ($\text{J s} = \text{kg m}^2/\text{s}$) como o jeito de definir o quilograma com $c$ e $\Delta\nu_{\text{Cs}}$ já fixados; $1\ \text{kg} \approx 1{,}4755214 \times 10^{40}\ h\,\Delta\nu_{\text{Cs}}/c^2$; a balança de Kibble (modo força $BLI = mg$, modo velocidade $V = BLv$, $IV = mgv$); onde entra $h$ (efeito Josephson e Hall quântico, modelo de brinquedo $mgv = \frac{f_1 f_2}{4}h$, e $mgv = Ch$ na balança real); por que a redefinição de 2019 não mudou o valor do quilograma.
+- **História:** meridiano (1791), padrões de platina (1799), protótipo de 1889, deriva medida em 1946 e 1989-1991, Kibble (1975), proposta de Mohr e Taylor (1999), votação de 2018 e vigência em 20 de maio de 2019.
+- **Notação:** $\nu$ e $f$ para frequência (com aviso de que $f$ era atrito); $B$, $L$, $I$, $V$; $K_{\text{J}}$ e $R_{\text{K}}$; $V_1$, $V_2$, $f_1$, $f_2$ no modelo de brinquedo; $P_{\text{ot}} = I \cdot V$.
+- **Termos:** quilograma, protótipo internacional (Le Grand K), CGPM, BIPM, constante de Planck, balança de Kibble (balança de watt), modo força, modo velocidade, bobina, campo magnético, efeito Josephson, efeito Hall quântico, realização de uma unidade, esfera de silício (só citada), gravímetro absoluto.
+- **Valores que o artigo fixou:** $h = 6{,}626\,070\,15 \times 10^{-34}\ \text{J s}$ (exato); $\Delta\nu_{\text{Cs}} = 9\,192\,631\,770\ \text{Hz}$; $c = 299\,792\,458\ \text{m/s}$; incerteza relativa de $1 \times 10^{-8}$ na escolha de $h$.
+- **Ficou para o artigo de eletricidade:** carga, corrente, tensão e potência elétrica a fundo; aqui só o mínimo, sem requisito.
