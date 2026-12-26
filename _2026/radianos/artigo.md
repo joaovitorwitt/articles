@@ -26,7 +26,7 @@ Por que os babilônios, ou quem quer que tenha começado, escolheram 360? O livr
 
 Nenhuma das duas está provada, e eu não vou escolher uma. O que dá para afirmar é uma vantagem prática: o número $360$ tem $24$ divisores, entre eles $2$, $3$, $4$, $5$, $6$, $8$, $9$, $10$ e $12$. Muitas divisões da volta em partes iguais dão um número inteiro de graus.
 
-O ponto importante é este: 360 é uma convenção histórica. A mesma fonte diz que o número não é fundamental para o círculo: se as civilizações antigas tivessem escolhido outro, usaríamos outro, e a matemática não notaria.
+Fica a lição: 360 é uma convenção histórica. A mesma fonte diz que o número não é fundamental para o círculo: se as civilizações antigas tivessem escolhido outro número de graus para a volta, provavelmente usaríamos esse outro hoje.
 
 ## Medir o ângulo pelo arco
 
@@ -174,11 +174,11 @@ $$\lim_{\theta \to 0} \frac{\text{sen}\,\theta}{\theta} = 1$$
 
 É a aproximação $\text{sen}\,\theta \approx \theta$ da tabela, agora com motivo. (O argumento do "espremido" fica sem formalismo, no espírito do [artigo sobre limite](/articles/o-que-o-velocimetro-mede-num-instante-limite-e-derivada).)
 
-E o que isso tem a ver com o radiano? Em graus, um ângulo de $1°$ vale $\frac{\pi}{180}$ radianos, então $\text{sen}\,1° \approx \frac{\pi}{180} \approx 0{,}017453$, e a aproximação ganha uma constante que atrapalha. Em radianos ela some. O mesmo acontece com $s = r\theta$. Em graus, a constante $\frac{\pi}{180}$ aparece em toda fórmula em que o ângulo entra, e em radianos ela some. Mais adiante na série, quando formos derivar o seno, esse limite será o passo principal, e ele só vale como está escrito, com $\theta$ em radianos.
+E o que isso tem a ver com o radiano? Em graus, um ângulo de $1°$ vale $\frac{\pi}{180}$ radianos, então $\text{sen}\,1° \approx \frac{\pi}{180} \approx 0{,}017453$, e a aproximação ganha uma constante que atrapalha. Em radianos ela some. O mesmo acontece com $s = r\theta$: em graus, a constante $\frac{\pi}{180}$ apareceria em toda fórmula em que o ângulo entra. Mais adiante na série, quando formos derivar o seno, esse limite será o passo principal, e ele só vale como está escrito, com $\theta$ em radianos.
 
 > **Para programadores: radianos por padrão**
 >
-> No Python, e em quase toda linguagem, `sin`, `cos` e `tan` esperam radianos. Para converter, existem `math.radians` e `math.degrees`:
+> No Python, `math.sin`, `math.cos` e `math.tan` esperam o ângulo em radianos. Para converter, existem `math.radians` e `math.degrees`:
 >
 > ```python
 > >>> import math
@@ -290,6 +290,7 @@ Até a próxima!
 - [Yoshiwara, *Trigonometry*, cap. 6 (LibreTexts)](https://math.libretexts.org/Bookshelves/Precalculus/Trigonometry_(Yoshiwara)/06%3A_Radians): a origem incerta do 360 e as duas hipóteses.
 - [OpenStax, *Precalculus 2e*, seção 5.1](https://openstax.org/books/precalculus-2e/pages/5-1-angles): a definição de radiano, $s = r\theta$ e $\pi\ \text{rad} = 180°$.
 - [OpenStax, *Precalculus 2e*, seção 5.2](https://openstax.org/books/precalculus-2e/pages/5-2-unit-circle-sine-and-cosine-functions): o círculo de raio $1$, as coordenadas $(\cos t, \text{sen}\,t)$ e a identidade pitagórica.
+- [Python, módulo `math`](https://docs.python.org/3/library/math.html): `sin`, `cos` e `tan` em radianos e as conversões `radians` e `degrees`.
 - [BIPM, *The International System of Units* (9ª edição)](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf): o radiano como unidade derivada, de valor $1$.
 - [MacTutor, Roger Cotes](https://mathshistory.st-andrews.ac.uk/Biographies/Cotes/): Cotes e a medida de ângulos em radianos.
 - [MacTutor, Earliest Known Uses of Some of the Words of Mathematics (R)](https://mathshistory.st-andrews.ac.uk/Miller/mathword/r/): o nome "radiano", James Thomson em 1873 e a disputa com Muir.
