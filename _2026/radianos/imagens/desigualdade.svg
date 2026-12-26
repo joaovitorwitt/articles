@@ -11,6 +11,6 @@
   <text x="185" y="276" font-size="19" fill="#2d3748" text-anchor="middle" font-style="italic">θ</text>
   <text x="235.4024920676661" y="197.08413629656457" font-size="16" fill="#2b6cb0" text-anchor="end" >sen θ</text>
   <text x="350" y="137.4802228062076" font-size="16" fill="#c05621" text-anchor="start" >tg θ</text>
-  <text x="241.0" y="314" font-size="17" fill="#2d3748" text-anchor="middle" >1</text>
+  <text x="340" y="314" font-size="17" fill="#2d3748" text-anchor="middle" >1</text>
   <text x="215.4024920676661" y="82.16827259312916" font-size="16" fill="#2d3748" text-anchor="end" >arco θ</text>
 </svg>
